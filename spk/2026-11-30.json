@@ -24,7 +24,7 @@
       "name": "API расписания СПК",
       "url": "https://surpk.ru/api/schedule"
     },
-    "retrievedAt": "2026-12-01T10:24:18+05:00"
+    "retrievedAt": "2026-12-01T14:24:23+05:00"
   },
   "buildings": [
     {
@@ -28120,11 +28120,12 @@
       "buildingId": "0ae1878c-1532-11e1-a851-0024bed8d4e7",
       "groups": [
         {
-          "groupId": "bcc36127-0552-11f0-b9db-9ad6c0e2f389"
+          "groupId": "bcc36127-0552-11f0-b9db-9ad6c0e2f389",
+          "subgroup": 1
         }
       ],
       "subjectId": "df58a774-d4c5-11e7-b9d7-00155d009401",
-      "lessonTypeId": "c07b4180-3cb4-11e9-8909-00155d009401",
+      "lessonTypeId": "60d755cf-5cf3-46a0-a128-1f2271fde25e",
       "teachers": [
         {
           "teacherId": "e3790c61-1b0d-11e1-80be-00167641f657"
@@ -30427,11 +30428,12 @@
       "buildingId": "0ae1878c-1532-11e1-a851-0024bed8d4e7",
       "groups": [
         {
-          "groupId": "bcc36127-0552-11f0-b9db-9ad6c0e2f389"
+          "groupId": "bcc36127-0552-11f0-b9db-9ad6c0e2f389",
+          "subgroup": 1
         }
       ],
       "subjectId": "df58a774-d4c5-11e7-b9d7-00155d009401",
-      "lessonTypeId": "c07b4180-3cb4-11e9-8909-00155d009401",
+      "lessonTypeId": "60d755cf-5cf3-46a0-a128-1f2271fde25e",
       "teachers": [
         {
           "teacherId": "e3790c61-1b0d-11e1-80be-00167641f657"
@@ -30439,7 +30441,7 @@
       ],
       "rooms": [
         {
-          "roomId": "3a6aecd4-1bef-11e1-801c-001d608894f0"
+          "roomId": "3a6aecbc-1bef-11e1-801c-001d608894f0"
         }
       ]
     },
@@ -32930,11 +32932,12 @@
       "buildingId": "0ae1878c-1532-11e1-a851-0024bed8d4e7",
       "groups": [
         {
-          "groupId": "bcc36127-0552-11f0-b9db-9ad6c0e2f389"
+          "groupId": "bcc36127-0552-11f0-b9db-9ad6c0e2f389",
+          "subgroup": 1
         }
       ],
       "subjectId": "df58a774-d4c5-11e7-b9d7-00155d009401",
-      "lessonTypeId": "c07b4180-3cb4-11e9-8909-00155d009401",
+      "lessonTypeId": "60d755cf-5cf3-46a0-a128-1f2271fde25e",
       "teachers": [
         {
           "teacherId": "e3790c61-1b0d-11e1-80be-00167641f657"
@@ -32942,7 +32945,7 @@
       ],
       "rooms": [
         {
-          "roomId": "3a6aecd4-1bef-11e1-801c-001d608894f0"
+          "roomId": "3a6aecbc-1bef-11e1-801c-001d608894f0"
         }
       ]
     },
@@ -36670,6 +36673,29 @@
       "buildingId": "0ae1878c-1532-11e1-a851-0024bed8d4e7",
       "groups": [
         {
+          "groupId": "bcc36127-0552-11f0-b9db-9ad6c0e2f389",
+          "subgroup": 2
+        }
+      ],
+      "subjectId": "df58a774-d4c5-11e7-b9d7-00155d009401",
+      "lessonTypeId": "60d755cf-5cf3-46a0-a128-1f2271fde25e",
+      "teachers": [
+        {
+          "teacherId": "e3790c61-1b0d-11e1-80be-00167641f657"
+        }
+      ],
+      "rooms": [
+        {
+          "roomId": "3a6aecd4-1bef-11e1-801c-001d608894f0"
+        }
+      ]
+    },
+    {
+      "date": "2026-12-02",
+      "period": 5,
+      "buildingId": "0ae1878c-1532-11e1-a851-0024bed8d4e7",
+      "groups": [
+        {
           "groupId": "cb7e61e1-0552-11f0-b9db-9ad6c0e2f389",
           "subgroup": 2
         }
@@ -37817,6 +37843,29 @@
       "buildingId": "0ae1878c-1532-11e1-a851-0024bed8d4e7",
       "groups": [
         {
+          "groupId": "bcc36127-0552-11f0-b9db-9ad6c0e2f389",
+          "subgroup": 2
+        }
+      ],
+      "subjectId": "df58a774-d4c5-11e7-b9d7-00155d009401",
+      "lessonTypeId": "60d755cf-5cf3-46a0-a128-1f2271fde25e",
+      "teachers": [
+        {
+          "teacherId": "e3790c61-1b0d-11e1-80be-00167641f657"
+        }
+      ],
+      "rooms": [
+        {
+          "roomId": "3a6aecbc-1bef-11e1-801c-001d608894f0"
+        }
+      ]
+    },
+    {
+      "date": "2026-12-02",
+      "period": 6,
+      "buildingId": "0ae1878c-1532-11e1-a851-0024bed8d4e7",
+      "groups": [
+        {
           "groupId": "cb7e61e1-0552-11f0-b9db-9ad6c0e2f389",
           "subgroup": 2
         }
@@ -38296,6 +38345,29 @@
       "rooms": [
         {
           "roomId": "85f3df89-8296-11ec-a2eb-ac1f6bba5385"
+        }
+      ]
+    },
+    {
+      "date": "2026-12-02",
+      "period": 7,
+      "buildingId": "0ae1878c-1532-11e1-a851-0024bed8d4e7",
+      "groups": [
+        {
+          "groupId": "bcc36127-0552-11f0-b9db-9ad6c0e2f389",
+          "subgroup": 2
+        }
+      ],
+      "subjectId": "df58a774-d4c5-11e7-b9d7-00155d009401",
+      "lessonTypeId": "60d755cf-5cf3-46a0-a128-1f2271fde25e",
+      "teachers": [
+        {
+          "teacherId": "e3790c61-1b0d-11e1-80be-00167641f657"
+        }
+      ],
+      "rooms": [
+        {
+          "roomId": "3a6aecbc-1bef-11e1-801c-001d608894f0"
         }
       ]
     },
@@ -60916,11 +60988,12 @@
       "buildingId": "0ae1878c-1532-11e1-a851-0024bed8d4e7",
       "groups": [
         {
-          "groupId": "a3730ed5-0552-11f0-b9db-9ad6c0e2f389"
+          "groupId": "a3730ed5-0552-11f0-b9db-9ad6c0e2f389",
+          "subgroup": 1
         }
       ],
       "subjectId": "df58a774-d4c5-11e7-b9d7-00155d009401",
-      "lessonTypeId": "c07b4180-3cb4-11e9-8909-00155d009401",
+      "lessonTypeId": "60d755cf-5cf3-46a0-a128-1f2271fde25e",
       "teachers": [
         {
           "teacherId": "1f1906ae-1b13-11e1-80be-00167641f657"
@@ -61360,11 +61433,12 @@
       "buildingId": "0ae1878c-1532-11e1-a851-0024bed8d4e7",
       "groups": [
         {
-          "groupId": "a3730ed5-0552-11f0-b9db-9ad6c0e2f389"
+          "groupId": "a3730ed5-0552-11f0-b9db-9ad6c0e2f389",
+          "subgroup": 1
         }
       ],
       "subjectId": "df58a774-d4c5-11e7-b9d7-00155d009401",
-      "lessonTypeId": "c07b4180-3cb4-11e9-8909-00155d009401",
+      "lessonTypeId": "60d755cf-5cf3-46a0-a128-1f2271fde25e",
       "teachers": [
         {
           "teacherId": "1f1906ae-1b13-11e1-80be-00167641f657"
@@ -61849,11 +61923,12 @@
       "buildingId": "0ae1878c-1532-11e1-a851-0024bed8d4e7",
       "groups": [
         {
-          "groupId": "a3730ed5-0552-11f0-b9db-9ad6c0e2f389"
+          "groupId": "a3730ed5-0552-11f0-b9db-9ad6c0e2f389",
+          "subgroup": 1
         }
       ],
       "subjectId": "df58a774-d4c5-11e7-b9d7-00155d009401",
-      "lessonTypeId": "c07b4180-3cb4-11e9-8909-00155d009401",
+      "lessonTypeId": "60d755cf-5cf3-46a0-a128-1f2271fde25e",
       "teachers": [
         {
           "teacherId": "1f1906ae-1b13-11e1-80be-00167641f657"
@@ -62362,6 +62437,29 @@
     {
       "date": "2026-12-05",
       "period": 5,
+      "buildingId": "0ae1878c-1532-11e1-a851-0024bed8d4e7",
+      "groups": [
+        {
+          "groupId": "a3730ed5-0552-11f0-b9db-9ad6c0e2f389",
+          "subgroup": 2
+        }
+      ],
+      "subjectId": "df58a774-d4c5-11e7-b9d7-00155d009401",
+      "lessonTypeId": "60d755cf-5cf3-46a0-a128-1f2271fde25e",
+      "teachers": [
+        {
+          "teacherId": "1f1906ae-1b13-11e1-80be-00167641f657"
+        }
+      ],
+      "rooms": [
+        {
+          "roomId": "3a6aecc0-1bef-11e1-801c-001d608894f0"
+        }
+      ]
+    },
+    {
+      "date": "2026-12-05",
+      "period": 5,
       "buildingId": "0ae1878d-1532-11e1-a851-0024bed8d4e7",
       "groups": [
         {
@@ -62762,6 +62860,29 @@
     {
       "date": "2026-12-05",
       "period": 6,
+      "buildingId": "0ae1878c-1532-11e1-a851-0024bed8d4e7",
+      "groups": [
+        {
+          "groupId": "a3730ed5-0552-11f0-b9db-9ad6c0e2f389",
+          "subgroup": 2
+        }
+      ],
+      "subjectId": "df58a774-d4c5-11e7-b9d7-00155d009401",
+      "lessonTypeId": "60d755cf-5cf3-46a0-a128-1f2271fde25e",
+      "teachers": [
+        {
+          "teacherId": "1f1906ae-1b13-11e1-80be-00167641f657"
+        }
+      ],
+      "rooms": [
+        {
+          "roomId": "3a6aecc0-1bef-11e1-801c-001d608894f0"
+        }
+      ]
+    },
+    {
+      "date": "2026-12-05",
+      "period": 6,
       "buildingId": "0ae1878d-1532-11e1-a851-0024bed8d4e7",
       "groups": [
         {
@@ -63042,6 +63163,29 @@
       "rooms": [
         {
           "roomId": "e8f9dbf8-3c92-11ed-a312-c1da93431dfc"
+        }
+      ]
+    },
+    {
+      "date": "2026-12-05",
+      "period": 7,
+      "buildingId": "0ae1878c-1532-11e1-a851-0024bed8d4e7",
+      "groups": [
+        {
+          "groupId": "a3730ed5-0552-11f0-b9db-9ad6c0e2f389",
+          "subgroup": 2
+        }
+      ],
+      "subjectId": "df58a774-d4c5-11e7-b9d7-00155d009401",
+      "lessonTypeId": "60d755cf-5cf3-46a0-a128-1f2271fde25e",
+      "teachers": [
+        {
+          "teacherId": "1f1906ae-1b13-11e1-80be-00167641f657"
+        }
+      ],
+      "rooms": [
+        {
+          "roomId": "3a6aecc0-1bef-11e1-801c-001d608894f0"
         }
       ]
     },
