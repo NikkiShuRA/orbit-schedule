@@ -24,7 +24,7 @@
       "name": "API расписания СПК",
       "url": "https://surpk.ru/api/schedule"
     },
-    "retrievedAt": "2026-12-02T09:14:20+05:00"
+    "retrievedAt": "2026-12-02T10:24:17+05:00"
   },
   "buildings": [
     {
@@ -450,11 +450,6 @@
       "id": "0c2661b7-5d8c-11ec-a2e3-ac1f6bba5385",
       "name": "Дистанционное занятие",
       "code": "Дистант"
-    },
-    {
-      "id": "89fc8adc-e8ff-11ef-b9ce-eb7659da2f72",
-      "name": "Дистанционное обучение",
-      "code": "ДистСП3"
     },
     {
       "id": "74283337-039c-11eb-a2c1-ac1f6bba5384",
@@ -40325,7 +40320,7 @@
     {
       "date": "2026-12-03",
       "period": 1,
-      "buildingId": "0ae1878c-1532-11e1-a851-0024bed8d4e7",
+      "buildingId": "2f49fa4a-14b3-11e1-abee-6c626de26f31",
       "groups": [
         {
           "groupId": "cbf3e7f6-33f2-11f1-b9ef-f9763b56004d"
@@ -40340,14 +40335,14 @@
       ],
       "rooms": [
         {
-          "roomId": "89fc8adc-e8ff-11ef-b9ce-eb7659da2f72"
+          "roomId": "0c2661b7-5d8c-11ec-a2e3-ac1f6bba5385"
         }
       ]
     },
     {
       "date": "2026-12-03",
       "period": 1,
-      "buildingId": "0ae1878c-1532-11e1-a851-0024bed8d4e7",
+      "buildingId": "2f49fa4a-14b3-11e1-abee-6c626de26f31",
       "groups": [
         {
           "groupId": "e1adac5d-33f2-11f1-b9ef-f9763b56004d"
@@ -40362,7 +40357,7 @@
       ],
       "rooms": [
         {
-          "roomId": "89fc8adc-e8ff-11ef-b9ce-eb7659da2f72"
+          "roomId": "0c2661b7-5d8c-11ec-a2e3-ac1f6bba5385"
         }
       ]
     },
@@ -42606,7 +42601,7 @@
     {
       "date": "2026-12-03",
       "period": 2,
-      "buildingId": "0ae1878c-1532-11e1-a851-0024bed8d4e7",
+      "buildingId": "2f49fa4a-14b3-11e1-abee-6c626de26f31",
       "groups": [
         {
           "groupId": "cbf3e7f6-33f2-11f1-b9ef-f9763b56004d"
@@ -42621,14 +42616,14 @@
       ],
       "rooms": [
         {
-          "roomId": "89fc8adc-e8ff-11ef-b9ce-eb7659da2f72"
+          "roomId": "0c2661b7-5d8c-11ec-a2e3-ac1f6bba5385"
         }
       ]
     },
     {
       "date": "2026-12-03",
       "period": 2,
-      "buildingId": "0ae1878c-1532-11e1-a851-0024bed8d4e7",
+      "buildingId": "2f49fa4a-14b3-11e1-abee-6c626de26f31",
       "groups": [
         {
           "groupId": "e1adac5d-33f2-11f1-b9ef-f9763b56004d"
@@ -42643,7 +42638,7 @@
       ],
       "rooms": [
         {
-          "roomId": "89fc8adc-e8ff-11ef-b9ce-eb7659da2f72"
+          "roomId": "0c2661b7-5d8c-11ec-a2e3-ac1f6bba5385"
         }
       ]
     },
@@ -44734,7 +44729,7 @@
     {
       "date": "2026-12-03",
       "period": 3,
-      "buildingId": "0ae1878c-1532-11e1-a851-0024bed8d4e7",
+      "buildingId": "2f49fa4a-14b3-11e1-abee-6c626de26f31",
       "groups": [
         {
           "groupId": "aac3953c-33f1-11f1-b9ef-f9763b56004d"
@@ -44749,7 +44744,7 @@
       ],
       "rooms": [
         {
-          "roomId": "89fc8adc-e8ff-11ef-b9ce-eb7659da2f72"
+          "roomId": "0c2661b7-5d8c-11ec-a2e3-ac1f6bba5385"
         }
       ]
     },
@@ -44888,7 +44883,7 @@
     {
       "date": "2026-12-03",
       "period": 3,
-      "buildingId": "0ae1878c-1532-11e1-a851-0024bed8d4e7",
+      "buildingId": "2f49fa4a-14b3-11e1-abee-6c626de26f31",
       "groups": [
         {
           "groupId": "6e36bc31-33f2-11f1-b9ef-f9763b56004d"
@@ -44903,7 +44898,7 @@
       ],
       "rooms": [
         {
-          "roomId": "89fc8adc-e8ff-11ef-b9ce-eb7659da2f72"
+          "roomId": "0c2661b7-5d8c-11ec-a2e3-ac1f6bba5385"
         }
       ]
     },
@@ -44998,7 +44993,7 @@
     {
       "date": "2026-12-03",
       "period": 3,
-      "buildingId": "0ae1878c-1532-11e1-a851-0024bed8d4e7",
+      "buildingId": "2f49fa4a-14b3-11e1-abee-6c626de26f31",
       "groups": [
         {
           "groupId": "bfcbff81-33f2-11f1-b9ef-f9763b56004d"
@@ -45013,7 +45008,7 @@
       ],
       "rooms": [
         {
-          "roomId": "89fc8adc-e8ff-11ef-b9ce-eb7659da2f72"
+          "roomId": "0c2661b7-5d8c-11ec-a2e3-ac1f6bba5385"
         }
       ]
     },
@@ -46721,7 +46716,7 @@
     {
       "date": "2026-12-03",
       "period": 4,
-      "buildingId": "0ae1878c-1532-11e1-a851-0024bed8d4e7",
+      "buildingId": "2f49fa4a-14b3-11e1-abee-6c626de26f31",
       "groups": [
         {
           "groupId": "e4500597-33f1-11f1-b9ef-f9763b56004d"
@@ -46736,7 +46731,7 @@
       ],
       "rooms": [
         {
-          "roomId": "89fc8adc-e8ff-11ef-b9ce-eb7659da2f72"
+          "roomId": "0c2661b7-5d8c-11ec-a2e3-ac1f6bba5385"
         }
       ]
     },
@@ -46943,7 +46938,7 @@
     {
       "date": "2026-12-03",
       "period": 4,
-      "buildingId": "0ae1878c-1532-11e1-a851-0024bed8d4e7",
+      "buildingId": "2f49fa4a-14b3-11e1-abee-6c626de26f31",
       "groups": [
         {
           "groupId": "bfcbff81-33f2-11f1-b9ef-f9763b56004d"
@@ -46958,14 +46953,14 @@
       ],
       "rooms": [
         {
-          "roomId": "89fc8adc-e8ff-11ef-b9ce-eb7659da2f72"
+          "roomId": "0c2661b7-5d8c-11ec-a2e3-ac1f6bba5385"
         }
       ]
     },
     {
       "date": "2026-12-03",
       "period": 4,
-      "buildingId": "0ae1878c-1532-11e1-a851-0024bed8d4e7",
+      "buildingId": "2f49fa4a-14b3-11e1-abee-6c626de26f31",
       "groups": [
         {
           "groupId": "cbf3e7f6-33f2-11f1-b9ef-f9763b56004d"
@@ -46980,7 +46975,7 @@
       ],
       "rooms": [
         {
-          "roomId": "89fc8adc-e8ff-11ef-b9ce-eb7659da2f72"
+          "roomId": "0c2661b7-5d8c-11ec-a2e3-ac1f6bba5385"
         }
       ]
     },
@@ -48097,7 +48092,7 @@
     {
       "date": "2026-12-03",
       "period": 5,
-      "buildingId": "0ae1878c-1532-11e1-a851-0024bed8d4e7",
+      "buildingId": "2f49fa4a-14b3-11e1-abee-6c626de26f31",
       "groups": [
         {
           "groupId": "3f569b83-33f1-11f1-b9ef-f9763b56004d"
@@ -48112,7 +48107,7 @@
       ],
       "rooms": [
         {
-          "roomId": "89fc8adc-e8ff-11ef-b9ce-eb7659da2f72"
+          "roomId": "0c2661b7-5d8c-11ec-a2e3-ac1f6bba5385"
         }
       ]
     },
@@ -49176,7 +49171,7 @@
     {
       "date": "2026-12-03",
       "period": 6,
-      "buildingId": "0ae1878c-1532-11e1-a851-0024bed8d4e7",
+      "buildingId": "2f49fa4a-14b3-11e1-abee-6c626de26f31",
       "groups": [
         {
           "groupId": "236b8a07-33f2-11f1-b9ef-f9763b56004d"
@@ -49191,7 +49186,7 @@
       ],
       "rooms": [
         {
-          "roomId": "89fc8adc-e8ff-11ef-b9ce-eb7659da2f72"
+          "roomId": "0c2661b7-5d8c-11ec-a2e3-ac1f6bba5385"
         }
       ]
     },
