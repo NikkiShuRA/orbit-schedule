@@ -26,7 +26,7 @@
       "name": "API расписания СИЭУиП",
       "url": "https://timetable.sielom.ru/api"
     },
-    "retrievedAt": "2026-12-01T23:18:46+05:00",
+    "retrievedAt": "2026-12-02T20:04:31+05:00",
     "sourceRevision": "1"
   },
   "buildings": [
@@ -448,7 +448,7 @@
   ],
   "lessons": [
     {
-      "id": "f10d0124-8e80-413c-96d2-b97b304898c1",
+      "id": "108458ef-2440-4386-9d72-cd10d84cba5e",
       "date": "2026-12-07",
       "period": 1,
       "start": "09:45",
@@ -472,7 +472,7 @@
       ]
     },
     {
-      "id": "48fb7262-b8ab-4627-a282-f3319c1e3226",
+      "id": "207b9b11-1739-472d-96ee-29c5799f5909",
       "date": "2026-12-07",
       "period": 1,
       "start": "09:45",
@@ -496,7 +496,7 @@
       ]
     },
     {
-      "id": "4e8afd46-8558-480e-b9a3-501d0ae0f6cf",
+      "id": "4f1bb855-0804-4e65-93a6-6d6f014187aa",
       "date": "2026-12-07",
       "period": 1,
       "start": "09:45",
@@ -520,31 +520,7 @@
       ]
     },
     {
-      "id": "c6858e88-12e5-4f7d-a27b-efaf2173b2a3",
-      "date": "2026-12-07",
-      "period": 1,
-      "start": "09:45",
-      "end": "10:45",
-      "buildingId": "7b6c3e68-2ccf-11ec-ae94-38d547e01962",
-      "groups": [
-        {
-          "groupId": "11bffc10-52fd-11ef-9fad-c83e5018f936"
-        }
-      ],
-      "subjectId": "81eb9b52-3405-11ec-ae9d-38d547e01962",
-      "teachers": [
-        {
-          "teacherId": "dd8d4081-87e2-11f0-9fba-e029e7085e0b"
-        }
-      ],
-      "rooms": [
-        {
-          "roomId": "deae2dc9-3882-11ec-bb95-3cecef1f6e0d"
-        }
-      ]
-    },
-    {
-      "id": "4bd5de35-cbb1-4bd8-8f1b-5a4054d16844",
+      "id": "19d1ff75-862f-49c8-92d8-7ac98c062706",
       "date": "2026-12-07",
       "period": 1,
       "start": "09:45",
@@ -568,7 +544,7 @@
       ]
     },
     {
-      "id": "5ca3309b-dfa1-4dd9-813a-49e617e8ba00",
+      "id": "a87d90d3-2498-4104-ae5d-6239eb53d55a",
       "date": "2026-12-07",
       "period": 2,
       "start": "11:00",
@@ -592,7 +568,7 @@
       ]
     },
     {
-      "id": "cd56c882-9579-41ea-a6ce-52c455982c40",
+      "id": "19ca54cd-b50e-428c-adb3-b9e857ad6d86",
       "date": "2026-12-07",
       "period": 2,
       "start": "11:00",
@@ -616,7 +592,7 @@
       ]
     },
     {
-      "id": "536f3ee2-8242-48eb-8400-b00bfce18890",
+      "id": "bdfe95db-f8b4-499f-851a-294b065d774d",
       "date": "2026-12-07",
       "period": 2,
       "start": "11:00",
@@ -640,31 +616,7 @@
       ]
     },
     {
-      "id": "17e0e27d-16eb-494e-8c4e-b63f442160b4",
-      "date": "2026-12-07",
-      "period": 2,
-      "start": "11:00",
-      "end": "12:00",
-      "buildingId": "7b6c3e68-2ccf-11ec-ae94-38d547e01962",
-      "groups": [
-        {
-          "groupId": "11bffc10-52fd-11ef-9fad-c83e5018f936"
-        }
-      ],
-      "subjectId": "ff9817e0-60a1-11e7-ab52-10bef5a75610",
-      "teachers": [
-        {
-          "teacherId": "dd8d4081-87e2-11f0-9fba-e029e7085e0b"
-        }
-      ],
-      "rooms": [
-        {
-          "roomId": "deae2dc9-3882-11ec-bb95-3cecef1f6e0d"
-        }
-      ]
-    },
-    {
-      "id": "188c7967-b694-4736-bce4-b6552c808ccc",
+      "id": "1d47c19e-54ef-4e85-8274-309131af8a3e",
       "date": "2026-12-07",
       "period": 2,
       "start": "11:00",
@@ -688,7 +640,7 @@
       ]
     },
     {
-      "id": "63901473-72e6-49f7-85b2-4642109a5159",
+      "id": "d2a88ef6-7901-4325-b139-703dbad40879",
       "date": "2026-12-07",
       "period": 3,
       "start": "12:15",
@@ -712,7 +664,7 @@
       ]
     },
     {
-      "id": "3cc2fd16-13bb-410e-9667-d946f82c91a0",
+      "id": "3fa0d720-a111-471c-8b54-1834015e4cb3",
       "date": "2026-12-07",
       "period": 3,
       "start": "12:15",
@@ -736,7 +688,7 @@
       ]
     },
     {
-      "id": "145c4fdd-73ee-454b-aa18-eb42fca125f5",
+      "id": "665394d2-b276-471d-8cd2-61c5ba6fd95f",
       "date": "2026-12-07",
       "period": 3,
       "start": "12:15",
@@ -760,31 +712,7 @@
       ]
     },
     {
-      "id": "566e6798-9cf8-4205-b717-3dafef59171d",
-      "date": "2026-12-07",
-      "period": 3,
-      "start": "12:15",
-      "end": "13:15",
-      "buildingId": "7b6c3e68-2ccf-11ec-ae94-38d547e01962",
-      "groups": [
-        {
-          "groupId": "11bffc10-52fd-11ef-9fad-c83e5018f936"
-        }
-      ],
-      "subjectId": "a8f08695-4800-11ee-9f9b-d3981511749e",
-      "teachers": [
-        {
-          "teacherId": "dd8d4081-87e2-11f0-9fba-e029e7085e0b"
-        }
-      ],
-      "rooms": [
-        {
-          "roomId": "deae2dc9-3882-11ec-bb95-3cecef1f6e0d"
-        }
-      ]
-    },
-    {
-      "id": "cdf73d2a-df74-4f38-bb1a-48d04eedf1ec",
+      "id": "682af28a-e009-4fbf-8972-454b06f26415",
       "date": "2026-12-07",
       "period": 3,
       "start": "12:15",
@@ -808,7 +736,7 @@
       ]
     },
     {
-      "id": "5d97a729-858c-47b2-8041-a52404d8fddb",
+      "id": "8ba0a805-d272-4251-9bb3-f064eff8d68f",
       "date": "2026-12-07",
       "period": 3,
       "start": "12:15",
@@ -832,7 +760,7 @@
       ]
     },
     {
-      "id": "f4004459-7122-4dc6-9184-03e6d775239f",
+      "id": "96bf45e8-757a-4f12-b81f-ee52c2d4dcbf",
       "date": "2026-12-07",
       "period": 3,
       "start": "12:15",
@@ -856,7 +784,7 @@
       ]
     },
     {
-      "id": "d03ebd8a-a3e1-4bf4-9904-71b2437dddba",
+      "id": "f098f4e9-4e4e-4c05-8da3-66840bee423d",
       "date": "2026-12-07",
       "period": 4,
       "start": "14:45",
@@ -880,7 +808,7 @@
       ]
     },
     {
-      "id": "7052bee7-b765-4580-9880-3f74b8d11c40",
+      "id": "6674384f-897e-43ce-a9b1-ffa6a2919767",
       "date": "2026-12-07",
       "period": 4,
       "start": "14:45",
@@ -904,7 +832,31 @@
       ]
     },
     {
-      "id": "bdc95f36-1169-4f3d-b96b-5ae1639b80d6",
+      "id": "a8ac327e-991b-46f4-9ab6-9d778c8237d5",
+      "date": "2026-12-07",
+      "period": 4,
+      "start": "14:45",
+      "end": "15:45",
+      "buildingId": "7b6c3e68-2ccf-11ec-ae94-38d547e01962",
+      "groups": [
+        {
+          "groupId": "11bffc10-52fd-11ef-9fad-c83e5018f936"
+        }
+      ],
+      "subjectId": "7671ad28-602b-11e9-aba4-10bef5a75610",
+      "teachers": [
+        {
+          "teacherId": "a2c99c18-a536-11f1-9fc6-8ba5f098a625"
+        }
+      ],
+      "rooms": [
+        {
+          "roomId": "deae2dc9-3882-11ec-bb95-3cecef1f6e0d"
+        }
+      ]
+    },
+    {
+      "id": "37280e73-b5a2-4e31-9e16-f452690acdbc",
       "date": "2026-12-07",
       "period": 4,
       "start": "14:45",
@@ -928,7 +880,7 @@
       ]
     },
     {
-      "id": "6999264d-1c95-41ec-b670-b52eafc581b2",
+      "id": "67c34d1a-5a10-4efb-8566-3be4ad5af267",
       "date": "2026-12-07",
       "period": 4,
       "start": "14:45",
@@ -952,7 +904,55 @@
       ]
     },
     {
-      "id": "08ff6ec6-a1bd-4d5c-b527-4f1cd5d25c75",
+      "id": "9c44ec7a-c6a4-4193-b741-853ab30b3700",
+      "date": "2026-12-07",
+      "period": 4,
+      "start": "14:45",
+      "end": "15:45",
+      "buildingId": "7b6c3e68-2ccf-11ec-ae94-38d547e01962",
+      "groups": [
+        {
+          "groupId": "2ce37782-8dbf-11f1-9fc4-ef73f68b58da"
+        }
+      ],
+      "subjectId": "ff9817c6-60a1-11e7-ab52-10bef5a75610",
+      "teachers": [
+        {
+          "teacherId": "a2c99c18-a536-11f1-9fc6-8ba5f098a625"
+        }
+      ],
+      "rooms": [
+        {
+          "roomId": "edc02579-3882-11ec-bb95-3cecef1f6e0d"
+        }
+      ]
+    },
+    {
+      "id": "03cfcc16-0a94-46ba-951f-517d015ededd",
+      "date": "2026-12-07",
+      "period": 5,
+      "start": "15:55",
+      "end": "16:55",
+      "buildingId": "7b6c3e68-2ccf-11ec-ae94-38d547e01962",
+      "groups": [
+        {
+          "groupId": "11bffc10-52fd-11ef-9fad-c83e5018f936"
+        }
+      ],
+      "subjectId": "7671ad28-602b-11e9-aba4-10bef5a75610",
+      "teachers": [
+        {
+          "teacherId": "a2c99c18-a536-11f1-9fc6-8ba5f098a625"
+        }
+      ],
+      "rooms": [
+        {
+          "roomId": "deae2dc9-3882-11ec-bb95-3cecef1f6e0d"
+        }
+      ]
+    },
+    {
+      "id": "d7ddbaba-f659-42ba-8c96-10d7cab4f133",
       "date": "2026-12-07",
       "period": 5,
       "start": "15:55",
@@ -976,7 +976,7 @@
       ]
     },
     {
-      "id": "bf54b335-cf2d-4e2a-acd1-8caae5135859",
+      "id": "88c6c555-2efe-4514-8402-d62f7ebd4661",
       "date": "2026-12-07",
       "period": 5,
       "start": "15:55",
@@ -1000,7 +1000,7 @@
       ]
     },
     {
-      "id": "2f72daf0-af28-4b50-b96d-d1772f5311f7",
+      "id": "2ebab456-de1f-4ab9-8cb7-912d1c456f94",
       "date": "2026-12-08",
       "period": 1,
       "start": "08:30",
@@ -1024,7 +1024,7 @@
       ]
     },
     {
-      "id": "f655ac2e-b6cb-4ab8-a5c4-0503418ed437",
+      "id": "b9022c9a-b6b9-4746-9ac8-c011f116c943",
       "date": "2026-12-08",
       "period": 1,
       "start": "08:30",
@@ -1048,7 +1048,7 @@
       ]
     },
     {
-      "id": "0a77d1fb-8473-4cc7-87ed-9363a3e5dec1",
+      "id": "515b0f2c-754d-45d6-9ba5-2a1f2b7bb357",
       "date": "2026-12-08",
       "period": 1,
       "start": "08:30",
@@ -1072,7 +1072,7 @@
       ]
     },
     {
-      "id": "81e27d76-39e8-407c-aaf9-28f233a1d4d9",
+      "id": "39f95952-d2ba-4188-918f-1e3ef877c32f",
       "date": "2026-12-08",
       "period": 2,
       "start": "10:05",
@@ -1096,7 +1096,7 @@
       ]
     },
     {
-      "id": "d8a5ca12-6b25-461b-93f8-14a69419809f",
+      "id": "e0193d72-6d98-417b-b929-69e7c13e19d5",
       "date": "2026-12-08",
       "period": 2,
       "start": "10:05",
@@ -1120,7 +1120,7 @@
       ]
     },
     {
-      "id": "1effac7f-827e-4eb1-942c-044c92c223a6",
+      "id": "ac19ecc2-863d-4ac5-b848-856ee19631d4",
       "date": "2026-12-08",
       "period": 2,
       "start": "10:05",
@@ -1144,7 +1144,7 @@
       ]
     },
     {
-      "id": "f3c049a5-084b-4941-994a-21bf46eaef02",
+      "id": "a5ef6111-41a6-48de-a351-b0dfc01a4100",
       "date": "2026-12-08",
       "period": 2,
       "start": "10:05",
@@ -1168,7 +1168,7 @@
       ]
     },
     {
-      "id": "a9edd586-e767-4f53-bf88-3f7e58f8523e",
+      "id": "abbf4437-bcde-4a72-9f93-c5845c0f3db4",
       "date": "2026-12-08",
       "period": 3,
       "start": "11:40",
@@ -1192,7 +1192,7 @@
       ]
     },
     {
-      "id": "b0e219f7-e1bc-4d60-b83b-db30de33f210",
+      "id": "2c575a8a-b5dd-48c5-8fa4-ff714f40904b",
       "date": "2026-12-08",
       "period": 3,
       "start": "11:40",
@@ -1216,7 +1216,7 @@
       ]
     },
     {
-      "id": "3cc72957-362e-4471-bf45-9d7f83e80c69",
+      "id": "bb51e57d-5de1-444a-97e7-d6fbdc5c3a43",
       "date": "2026-12-08",
       "period": 3,
       "start": "11:40",
@@ -1235,7 +1235,7 @@
       ]
     },
     {
-      "id": "d24f21c4-1d42-4143-8b89-5d7926d3a142",
+      "id": "527dcd44-1563-4b98-9e18-8d0726788072",
       "date": "2026-12-08",
       "period": 3,
       "start": "11:40",
@@ -1259,7 +1259,7 @@
       ]
     },
     {
-      "id": "028c8a6e-fcc3-47fc-bf70-f3844ce0196a",
+      "id": "da243e6f-ea90-429b-a75e-711f85549a2c",
       "date": "2026-12-08",
       "period": 3,
       "start": "11:40",
@@ -1283,7 +1283,7 @@
       ]
     },
     {
-      "id": "91bda2d9-a4fa-45fb-95cd-79f9f3bd2319",
+      "id": "9b13efd0-0dde-47c9-99ea-43dab39eecae",
       "date": "2026-12-08",
       "period": 4,
       "start": "13:30",
@@ -1302,7 +1302,7 @@
       ]
     },
     {
-      "id": "b0f669c1-0828-493e-aa63-c477af093942",
+      "id": "10f14a57-4021-4d46-a895-9c27709de1d4",
       "date": "2026-12-08",
       "period": 4,
       "start": "13:30",
@@ -1326,7 +1326,7 @@
       ]
     },
     {
-      "id": "6f1dd258-ea32-43fe-a88c-103e4ffaf4e4",
+      "id": "cb1b3172-cbab-419b-88f7-94ef757f4c78",
       "date": "2026-12-08",
       "period": 4,
       "start": "13:30",
@@ -1350,7 +1350,7 @@
       ]
     },
     {
-      "id": "d681b170-ff87-4886-9db7-3e5e41b82a17",
+      "id": "fba54508-3b2b-44bb-95d2-62561e7df5a0",
       "date": "2026-12-08",
       "period": 4,
       "start": "13:30",
@@ -1374,7 +1374,7 @@
       ]
     },
     {
-      "id": "3e68d3cb-5860-469c-be44-afe1fb4045d9",
+      "id": "3c3d3581-1997-45d4-885d-3cab45d1e252",
       "date": "2026-12-08",
       "period": 4,
       "start": "13:30",
@@ -1398,31 +1398,7 @@
       ]
     },
     {
-      "id": "f379da9a-2cec-43e2-8477-ac9219db2d20",
-      "date": "2026-12-08",
-      "period": 4,
-      "start": "13:30",
-      "end": "14:50",
-      "buildingId": "7b6c3e68-2ccf-11ec-ae94-38d547e01962",
-      "groups": [
-        {
-          "groupId": "2ce37782-8dbf-11f1-9fc4-ef73f68b58da"
-        }
-      ],
-      "subjectId": "bdaf43d7-57dd-11e7-ab50-10bef5a75610",
-      "teachers": [
-        {
-          "teacherId": "5f7d6911-2b1b-11e7-ab4f-10bef5a75610"
-        }
-      ],
-      "rooms": [
-        {
-          "roomId": "f514a612-3882-11ec-bb95-3cecef1f6e0d"
-        }
-      ]
-    },
-    {
-      "id": "278697e4-9d5c-431b-9f02-0f5f25757a30",
+      "id": "ad51b79b-bea5-40cc-8d13-35a3bdd2c291",
       "date": "2026-12-08",
       "period": 5,
       "start": "15:00",
@@ -1446,7 +1422,7 @@
       ]
     },
     {
-      "id": "03ffb362-c120-4d86-817c-1f546b88e106",
+      "id": "fbdb1a95-6d3d-43e0-ad5a-6d284cd663f7",
       "date": "2026-12-08",
       "period": 5,
       "start": "15:00",
@@ -1470,7 +1446,7 @@
       ]
     },
     {
-      "id": "5ed95198-cac5-4f8b-8135-a57dd3eac616",
+      "id": "9eddc0ce-7aa9-4b1f-bb6b-ceddfc27a87e",
       "date": "2026-12-08",
       "period": 5,
       "start": "15:00",
@@ -1481,10 +1457,10 @@
           "groupId": "4a833e44-8dbf-11f1-9fc4-ef73f68b58da"
         }
       ],
-      "subjectId": "7671ad28-602b-11e9-aba4-10bef5a75610",
+      "subjectId": "ff9817ce-60a1-11e7-ab52-10bef5a75610",
       "teachers": [
         {
-          "teacherId": "a2c99c18-a536-11f1-9fc6-8ba5f098a625"
+          "teacherId": "fdf946ef-83d8-11e7-ab58-10bef5a75610"
         }
       ],
       "rooms": [
@@ -1494,7 +1470,7 @@
       ]
     },
     {
-      "id": "3bce4b31-6cd0-4397-af0e-073a3751b22c",
+      "id": "2f9cb2b2-8f5b-4a98-bf5f-6620b0d66ffe",
       "date": "2026-12-08",
       "period": 6,
       "start": "16:30",
@@ -1518,7 +1494,7 @@
       ]
     },
     {
-      "id": "b65f232e-964d-456d-b076-f223ae2683df",
+      "id": "537923cc-71c3-4c24-94b8-92688830951a",
       "date": "2026-12-08",
       "period": 6,
       "start": "16:30",
@@ -1542,7 +1518,7 @@
       ]
     },
     {
-      "id": "53631244-cc94-4a02-a6ec-f3006e6113e1",
+      "id": "2b50c4f8-df02-446f-8bf0-c97b877287b7",
       "date": "2026-12-08",
       "period": 6,
       "start": "16:30",
@@ -1553,10 +1529,10 @@
           "groupId": "4a833e44-8dbf-11f1-9fc4-ef73f68b58da"
         }
       ],
-      "subjectId": "7671ad28-602b-11e9-aba4-10bef5a75610",
+      "subjectId": "6decdad3-6156-11e7-ab52-10bef5a75610",
       "teachers": [
         {
-          "teacherId": "a2c99c18-a536-11f1-9fc6-8ba5f098a625"
+          "teacherId": "fdf946ef-83d8-11e7-ab58-10bef5a75610"
         }
       ],
       "rooms": [
@@ -1566,7 +1542,7 @@
       ]
     },
     {
-      "id": "7b2a7e40-4eb7-4b17-b700-19c84af5a7f5",
+      "id": "15e99ae4-ef8c-4520-b5f0-e6da60a5e2d4",
       "date": "2026-12-09",
       "period": 1,
       "start": "08:30",
@@ -1590,7 +1566,7 @@
       ]
     },
     {
-      "id": "928b7c69-3cd9-4b21-9063-4e4407cf2cf5",
+      "id": "dddf9dde-832e-4a57-b8f2-3fec2db9fb22",
       "date": "2026-12-09",
       "period": 1,
       "start": "08:30",
@@ -1614,7 +1590,7 @@
       ]
     },
     {
-      "id": "fb58f88a-d705-4587-bfc8-d6d701d718d1",
+      "id": "919615e2-1a39-4b7a-a188-44e675bbe968",
       "date": "2026-12-09",
       "period": 1,
       "start": "08:30",
@@ -1625,20 +1601,20 @@
           "groupId": "11bffc10-52fd-11ef-9fad-c83e5018f936"
         }
       ],
-      "subjectId": "7671ad28-602b-11e9-aba4-10bef5a75610",
+      "subjectId": "81eb9b52-3405-11ec-ae9d-38d547e01962",
       "teachers": [
         {
-          "teacherId": "a2c99c18-a536-11f1-9fc6-8ba5f098a625"
+          "teacherId": "dd8d4081-87e2-11f0-9fba-e029e7085e0b"
         }
       ],
       "rooms": [
         {
-          "roomId": "edc02579-3882-11ec-bb95-3cecef1f6e0d"
+          "roomId": "deae2dc9-3882-11ec-bb95-3cecef1f6e0d"
         }
       ]
     },
     {
-      "id": "c8d44f4e-5b96-4d99-ba49-eb7a689ca2c8",
+      "id": "75287314-db56-47ae-a487-18cee71f0192",
       "date": "2026-12-09",
       "period": 1,
       "start": "08:30",
@@ -1657,12 +1633,12 @@
       ],
       "rooms": [
         {
-          "roomId": "deae2dc9-3882-11ec-bb95-3cecef1f6e0d"
+          "roomId": "edc02579-3882-11ec-bb95-3cecef1f6e0d"
         }
       ]
     },
     {
-      "id": "217a53e9-42db-421f-a241-2bf51136a7e4",
+      "id": "43518488-71e8-4e1e-bd42-86736c9cffa5",
       "date": "2026-12-09",
       "period": 2,
       "start": "10:05",
@@ -1686,7 +1662,7 @@
       ]
     },
     {
-      "id": "466a118b-0125-49f1-be93-bb7e379d23be",
+      "id": "256d285a-501a-4729-be81-15ea9d6dd7c7",
       "date": "2026-12-09",
       "period": 2,
       "start": "10:05",
@@ -1710,7 +1686,7 @@
       ]
     },
     {
-      "id": "186b5b6f-2cf1-477c-826b-68a6510ed5cd",
+      "id": "8ef2fadc-50bb-4f81-8ed6-ac1d9dba4059",
       "date": "2026-12-09",
       "period": 2,
       "start": "10:05",
@@ -1721,20 +1697,20 @@
           "groupId": "11bffc10-52fd-11ef-9fad-c83e5018f936"
         }
       ],
-      "subjectId": "7671ad28-602b-11e9-aba4-10bef5a75610",
+      "subjectId": "ff9817e0-60a1-11e7-ab52-10bef5a75610",
       "teachers": [
         {
-          "teacherId": "a2c99c18-a536-11f1-9fc6-8ba5f098a625"
+          "teacherId": "dd8d4081-87e2-11f0-9fba-e029e7085e0b"
         }
       ],
       "rooms": [
         {
-          "roomId": "edc02579-3882-11ec-bb95-3cecef1f6e0d"
+          "roomId": "deae2dc9-3882-11ec-bb95-3cecef1f6e0d"
         }
       ]
     },
     {
-      "id": "652bafe2-be06-4d5f-bb7e-333895de1011",
+      "id": "46582f78-0daf-4810-ade9-17ee59dee36e",
       "date": "2026-12-09",
       "period": 2,
       "start": "10:05",
@@ -1753,12 +1729,12 @@
       ],
       "rooms": [
         {
-          "roomId": "deae2dc9-3882-11ec-bb95-3cecef1f6e0d"
+          "roomId": "edc02579-3882-11ec-bb95-3cecef1f6e0d"
         }
       ]
     },
     {
-      "id": "967b75d6-5dcd-4aaf-a0e5-78ada0b310fe",
+      "id": "c8cf35a4-d490-4ed1-b7ac-cc96e6554304",
       "date": "2026-12-09",
       "period": 3,
       "start": "11:40",
@@ -1782,7 +1758,7 @@
       ]
     },
     {
-      "id": "19e4b425-a042-42df-b0f7-d092ddd76b1c",
+      "id": "32dc92c1-1593-46de-9d55-9bfb8c807593",
       "date": "2026-12-09",
       "period": 3,
       "start": "11:40",
@@ -1801,7 +1777,7 @@
       ]
     },
     {
-      "id": "dbe4224f-12b2-485c-acce-6cfc06550bff",
+      "id": "f2027fd7-fd80-43ff-94a8-ab845a0a1efe",
       "date": "2026-12-09",
       "period": 3,
       "start": "11:40",
@@ -1825,7 +1801,31 @@
       ]
     },
     {
-      "id": "14d3f5ce-5a5f-4348-adfa-7298b3f9d73b",
+      "id": "c4212ac7-f912-4a53-9923-9883321bb84f",
+      "date": "2026-12-09",
+      "period": 3,
+      "start": "11:40",
+      "end": "13:00",
+      "buildingId": "7b6c3e68-2ccf-11ec-ae94-38d547e01962",
+      "groups": [
+        {
+          "groupId": "11bffc10-52fd-11ef-9fad-c83e5018f936"
+        }
+      ],
+      "subjectId": "c70fc4af-4801-11ee-9f9b-d3981511749e",
+      "teachers": [
+        {
+          "teacherId": "dd8d4081-87e2-11f0-9fba-e029e7085e0b"
+        }
+      ],
+      "rooms": [
+        {
+          "roomId": "deae2dc9-3882-11ec-bb95-3cecef1f6e0d"
+        }
+      ]
+    },
+    {
+      "id": "80ba3b84-6ddc-4dcb-b32a-2202b4ad9756",
       "date": "2026-12-09",
       "period": 3,
       "start": "11:40",
@@ -1849,7 +1849,7 @@
       ]
     },
     {
-      "id": "1f109b87-1448-4127-844a-d58c3e4c2f35",
+      "id": "a6ded99a-af0f-428e-8978-8225b2c7aab8",
       "date": "2026-12-09",
       "period": 3,
       "start": "11:40",
@@ -1868,36 +1868,36 @@
       ],
       "rooms": [
         {
-          "roomId": "deae2dc9-3882-11ec-bb95-3cecef1f6e0d"
+          "roomId": "fd05ef5e-3882-11ec-bb95-3cecef1f6e0d"
         }
       ]
     },
     {
-      "id": "2ae63d05-1816-460a-b8be-bf3adefd266e",
+      "id": "dbec1280-b235-4365-8909-e5cc86c2c751",
       "date": "2026-12-09",
-      "period": 4,
-      "start": "13:30",
-      "end": "14:50",
+      "period": 3,
+      "start": "11:40",
+      "end": "13:00",
       "buildingId": "7b6c3e68-2ccf-11ec-ae94-38d547e01962",
       "groups": [
         {
-          "groupId": "11c9937d-52f2-11ef-9fad-c83e5018f936"
+          "groupId": "2ce37782-8dbf-11f1-9fc4-ef73f68b58da"
         }
       ],
-      "subjectId": "7671ad28-602b-11e9-aba4-10bef5a75610",
+      "subjectId": "bdaf43d7-57dd-11e7-ab50-10bef5a75610",
       "teachers": [
         {
-          "teacherId": "a2c99c18-a536-11f1-9fc6-8ba5f098a625"
+          "teacherId": "5f7d6911-2b1b-11e7-ab4f-10bef5a75610"
         }
       ],
       "rooms": [
         {
-          "roomId": "cdc436f4-3882-11ec-bb95-3cecef1f6e0d"
+          "roomId": "edc02579-3882-11ec-bb95-3cecef1f6e0d"
         }
       ]
     },
     {
-      "id": "9a5d08b7-a4fd-4a22-9eac-e6c24541ae35",
+      "id": "2e4a3fc6-4e01-4bc9-9be0-033449cab58c",
       "date": "2026-12-09",
       "period": 4,
       "start": "13:30",
@@ -1921,7 +1921,7 @@
       ]
     },
     {
-      "id": "a92bfa97-c2b6-4b2d-9d2b-1ae9bb2ff32a",
+      "id": "e40b67ef-41cf-4bd3-9f60-6e5464875949",
       "date": "2026-12-09",
       "period": 4,
       "start": "13:30",
@@ -1945,7 +1945,7 @@
       ]
     },
     {
-      "id": "5d4825ef-e1e3-4bb4-8b63-dfacb5f28477",
+      "id": "f9b98a7b-8e1b-489a-bb79-0ae529f4191d",
       "date": "2026-12-09",
       "period": 4,
       "start": "13:30",
@@ -1969,7 +1969,7 @@
       ]
     },
     {
-      "id": "754caa3f-6188-4544-a559-a744663a318e",
+      "id": "b0a885d2-d679-453a-9c30-07a4b2db83fb",
       "date": "2026-12-09",
       "period": 4,
       "start": "13:30",
@@ -1993,7 +1993,7 @@
       ]
     },
     {
-      "id": "81830168-3f79-4145-846c-af91afe29271",
+      "id": "c5554fff-3d01-4bc5-8c1a-8ed132b03d10",
       "date": "2026-12-09",
       "period": 5,
       "start": "15:00",
@@ -2017,7 +2017,7 @@
       ]
     },
     {
-      "id": "9e3bbb3c-daee-4539-a790-06ffc9e7ab69",
+      "id": "a270d561-8959-4b8b-aa05-89aaade6ceba",
       "date": "2026-12-09",
       "period": 5,
       "start": "15:00",
@@ -2041,31 +2041,7 @@
       ]
     },
     {
-      "id": "d7eb6b45-6925-417b-b1f1-6f8ba17784f3",
-      "date": "2026-12-09",
-      "period": 5,
-      "start": "15:00",
-      "end": "16:20",
-      "buildingId": "7b6c3e68-2ccf-11ec-ae94-38d547e01962",
-      "groups": [
-        {
-          "groupId": "2ce37782-8dbf-11f1-9fc4-ef73f68b58da"
-        }
-      ],
-      "subjectId": "ff9817c6-60a1-11e7-ab52-10bef5a75610",
-      "teachers": [
-        {
-          "teacherId": "a2c99c18-a536-11f1-9fc6-8ba5f098a625"
-        }
-      ],
-      "rooms": [
-        {
-          "roomId": "edc02579-3882-11ec-bb95-3cecef1f6e0d"
-        }
-      ]
-    },
-    {
-      "id": "48bafcd2-aa83-437a-91b1-a46ff9003513",
+      "id": "4cfd0648-a3fd-4e73-88c5-f644bf77b74e",
       "date": "2026-12-09",
       "period": 6,
       "start": "16:30",
@@ -2089,7 +2065,7 @@
       ]
     },
     {
-      "id": "33f0bfb8-1564-436a-b5b6-18a32aac8e13",
+      "id": "d413234b-faf9-4c51-82cc-fb18e8a0688c",
       "date": "2026-12-09",
       "period": 6,
       "start": "16:30",
@@ -2113,7 +2089,7 @@
       ]
     },
     {
-      "id": "3208ff04-e3e1-44d8-9456-bfe082bcc6b6",
+      "id": "78fbcb71-b421-4220-851c-8e16b06abd02",
       "date": "2026-12-10",
       "period": 1,
       "start": "08:30",
@@ -2137,7 +2113,7 @@
       ]
     },
     {
-      "id": "910f4761-00d7-48fa-b8e3-d764120e6336",
+      "id": "52bb0375-4bf7-4572-99d5-ffd0b8ba793a",
       "date": "2026-12-10",
       "period": 1,
       "start": "08:30",
@@ -2161,7 +2137,7 @@
       ]
     },
     {
-      "id": "47a8131b-54a0-4bc7-8f8d-29059aaab16c",
+      "id": "7d389c55-94b1-4655-a875-3c37bc06067f",
       "date": "2026-12-10",
       "period": 1,
       "start": "08:30",
@@ -2185,7 +2161,7 @@
       ]
     },
     {
-      "id": "f028e66a-5fa3-4dae-84f4-ce0432a49bc0",
+      "id": "30211216-1c60-4c03-b732-d9728ba5ab1b",
       "date": "2026-12-10",
       "period": 1,
       "start": "08:30",
@@ -2209,7 +2185,7 @@
       ]
     },
     {
-      "id": "de876823-710c-4215-9516-0ebe3a85f964",
+      "id": "6ed59435-d29b-4625-b8a6-b19b5897127b",
       "date": "2026-12-10",
       "period": 2,
       "start": "10:05",
@@ -2233,7 +2209,7 @@
       ]
     },
     {
-      "id": "c63a1c1d-f049-4d2d-91bf-f785b20f16f6",
+      "id": "b0732763-0a5f-4c7f-a1e8-9913e4ed9a67",
       "date": "2026-12-10",
       "period": 2,
       "start": "10:05",
@@ -2257,7 +2233,7 @@
       ]
     },
     {
-      "id": "f352b024-1d39-426c-ab9a-13a30e5de15e",
+      "id": "92e0f724-e4ba-4420-9b09-4685f6655fce",
       "date": "2026-12-10",
       "period": 2,
       "start": "10:05",
@@ -2281,7 +2257,7 @@
       ]
     },
     {
-      "id": "bcf4946f-7051-45e2-9435-c77f181c250d",
+      "id": "b3616cd6-343e-44ab-b64e-aa01bc314ca9",
       "date": "2026-12-10",
       "period": 2,
       "start": "10:05",
@@ -2305,7 +2281,7 @@
       ]
     },
     {
-      "id": "6deae500-e81b-4092-8cd9-cb102b732803",
+      "id": "a73cfa41-541b-4676-acd4-eea39ca437a9",
       "date": "2026-12-10",
       "period": 2,
       "start": "10:05",
@@ -2329,7 +2305,7 @@
       ]
     },
     {
-      "id": "58981ed0-7007-4bc7-b057-cc5a85c99788",
+      "id": "64c5a6da-9683-4210-9423-401822ad06a9",
       "date": "2026-12-10",
       "period": 3,
       "start": "11:40",
@@ -2353,7 +2329,7 @@
       ]
     },
     {
-      "id": "5eb822c4-8583-4b36-a4a3-3324bcbf62cd",
+      "id": "d12ea8f6-34a8-470e-a915-be920d0cb678",
       "date": "2026-12-10",
       "period": 3,
       "start": "11:40",
@@ -2377,7 +2353,7 @@
       ]
     },
     {
-      "id": "703f4f84-0428-42fa-8829-2f890ae1abf0",
+      "id": "a40aee46-9034-45ec-82a6-644568024c9b",
       "date": "2026-12-10",
       "period": 3,
       "start": "11:40",
@@ -2401,7 +2377,7 @@
       ]
     },
     {
-      "id": "d10c11be-7a11-4563-b811-07184cf969af",
+      "id": "de5aab21-3be9-4cf3-9b2e-c67099c5ce0a",
       "date": "2026-12-10",
       "period": 3,
       "start": "11:40",
@@ -2420,7 +2396,7 @@
       ]
     },
     {
-      "id": "83381938-a856-4d93-bac6-8851fc9fd412",
+      "id": "4649d02c-a416-4ba6-9988-da45f60c692a",
       "date": "2026-12-10",
       "period": 3,
       "start": "11:40",
@@ -2444,7 +2420,7 @@
       ]
     },
     {
-      "id": "0cb9791e-42bc-4f2a-bbfe-87c9e357cae6",
+      "id": "48023061-c6cc-4de1-86a3-2a885ef54a70",
       "date": "2026-12-10",
       "period": 4,
       "start": "13:30",
@@ -2463,7 +2439,7 @@
       ]
     },
     {
-      "id": "33f208e5-3994-44c1-b569-974c1df95f32",
+      "id": "8e90ba53-e637-4917-b342-c2582f16c82d",
       "date": "2026-12-10",
       "period": 4,
       "start": "13:30",
@@ -2487,7 +2463,7 @@
       ]
     },
     {
-      "id": "34852b53-b17d-4d31-91c8-da3999b068b5",
+      "id": "dae2696e-e728-4135-aab3-1514802162ab",
       "date": "2026-12-10",
       "period": 4,
       "start": "13:30",
@@ -2511,7 +2487,7 @@
       ]
     },
     {
-      "id": "01a87c8f-5333-4ecb-b0d1-1ba08d94b764",
+      "id": "cf43ea6c-3cd2-4578-83a1-11e9773a8862",
       "date": "2026-12-10",
       "period": 4,
       "start": "13:30",
@@ -2530,7 +2506,7 @@
       ]
     },
     {
-      "id": "825c0760-a887-402b-ae2d-db4864d047e0",
+      "id": "9ac44883-09e9-4040-a6d6-2447f67c1c72",
       "date": "2026-12-10",
       "period": 5,
       "start": "15:00",
@@ -2549,7 +2525,7 @@
       ]
     },
     {
-      "id": "def402b7-feb0-4418-ae13-4cc3591e49b0",
+      "id": "04ac45b2-0304-4af9-a383-57490cab4804",
       "date": "2026-12-10",
       "period": 5,
       "start": "15:00",
@@ -2573,7 +2549,7 @@
       ]
     },
     {
-      "id": "d361c595-7f91-4e5e-ba6c-9e799461d3f9",
+      "id": "3dadcfb4-7304-4c52-9477-cd610a311c94",
       "date": "2026-12-10",
       "period": 5,
       "start": "15:00",
@@ -2597,7 +2573,7 @@
       ]
     },
     {
-      "id": "b853962b-9430-467f-91da-ee1bed725919",
+      "id": "a12d8cef-fc7c-4de1-9744-f7760bb6eebe",
       "date": "2026-12-10",
       "period": 6,
       "start": "16:30",
@@ -2621,7 +2597,7 @@
       ]
     },
     {
-      "id": "9d110da2-5a9c-478e-958a-142b79560001",
+      "id": "69a2948b-a6fa-49ab-bd90-dc232397555d",
       "date": "2026-12-10",
       "period": 6,
       "start": "16:30",
@@ -2645,31 +2621,7 @@
       ]
     },
     {
-      "id": "40ab647c-71eb-462f-b8e6-1ae4a3bdaefd",
-      "date": "2026-12-11",
-      "period": 1,
-      "start": "08:30",
-      "end": "09:50",
-      "buildingId": "7b6c3e68-2ccf-11ec-ae94-38d547e01962",
-      "groups": [
-        {
-          "groupId": "11c9937d-52f2-11ef-9fad-c83e5018f936"
-        }
-      ],
-      "subjectId": "6decdad6-6156-11e7-ab52-10bef5a75610",
-      "teachers": [
-        {
-          "teacherId": "5f7d6911-2b1b-11e7-ab4f-10bef5a75610"
-        }
-      ],
-      "rooms": [
-        {
-          "roomId": "f514a612-3882-11ec-bb95-3cecef1f6e0d"
-        }
-      ]
-    },
-    {
-      "id": "0fb97c1a-fd61-46e1-95fa-e3e1dd7e8175",
+      "id": "735c88c8-7a71-47e4-983a-942c4a24c539",
       "date": "2026-12-11",
       "period": 1,
       "start": "08:30",
@@ -2693,31 +2645,7 @@
       ]
     },
     {
-      "id": "25f5e4a6-a46c-4650-b568-5a97bc196ebf",
-      "date": "2026-12-11",
-      "period": 1,
-      "start": "08:30",
-      "end": "09:50",
-      "buildingId": "7b6c3e68-2ccf-11ec-ae94-38d547e01962",
-      "groups": [
-        {
-          "groupId": "4a833e44-8dbf-11f1-9fc4-ef73f68b58da"
-        }
-      ],
-      "subjectId": "ff9817d5-60a1-11e7-ab52-10bef5a75610",
-      "teachers": [
-        {
-          "teacherId": "fdf946ef-83d8-11e7-ab58-10bef5a75610"
-        }
-      ],
-      "rooms": [
-        {
-          "roomId": "edc02579-3882-11ec-bb95-3cecef1f6e0d"
-        }
-      ]
-    },
-    {
-      "id": "04bcca37-881e-430c-bd19-198c33b1b42c",
+      "id": "c62d1ed0-8362-40f6-b37c-83ab9c4b377f",
       "date": "2026-12-11",
       "period": 1,
       "start": "08:30",
@@ -2741,31 +2669,7 @@
       ]
     },
     {
-      "id": "d4712e2d-a733-4bef-a90b-31b5a6efc1a6",
-      "date": "2026-12-11",
-      "period": 2,
-      "start": "10:05",
-      "end": "11:25",
-      "buildingId": "7b6c3e68-2ccf-11ec-ae94-38d547e01962",
-      "groups": [
-        {
-          "groupId": "11c9937d-52f2-11ef-9fad-c83e5018f936"
-        }
-      ],
-      "subjectId": "6decdad6-6156-11e7-ab52-10bef5a75610",
-      "teachers": [
-        {
-          "teacherId": "5f7d6911-2b1b-11e7-ab4f-10bef5a75610"
-        }
-      ],
-      "rooms": [
-        {
-          "roomId": "f514a612-3882-11ec-bb95-3cecef1f6e0d"
-        }
-      ]
-    },
-    {
-      "id": "937b72ef-66a3-449c-9f40-c7ed4ac1de75",
+      "id": "c2e9b192-0406-4b97-948c-e65f6dda9028",
       "date": "2026-12-11",
       "period": 2,
       "start": "10:05",
@@ -2789,31 +2693,7 @@
       ]
     },
     {
-      "id": "5a8c3b92-6a7b-402b-afd2-7c32c3daa753",
-      "date": "2026-12-11",
-      "period": 2,
-      "start": "10:05",
-      "end": "11:25",
-      "buildingId": "7b6c3e68-2ccf-11ec-ae94-38d547e01962",
-      "groups": [
-        {
-          "groupId": "4a833e44-8dbf-11f1-9fc4-ef73f68b58da"
-        }
-      ],
-      "subjectId": "6decdad3-6156-11e7-ab52-10bef5a75610",
-      "teachers": [
-        {
-          "teacherId": "fdf946ef-83d8-11e7-ab58-10bef5a75610"
-        }
-      ],
-      "rooms": [
-        {
-          "roomId": "edc02579-3882-11ec-bb95-3cecef1f6e0d"
-        }
-      ]
-    },
-    {
-      "id": "2b92c9cd-5916-4af9-9e76-3ed7a1cc44c6",
+      "id": "1619817e-8f24-4cb0-b2da-4281e1f67e66",
       "date": "2026-12-11",
       "period": 2,
       "start": "10:05",
@@ -2837,7 +2717,7 @@
       ]
     },
     {
-      "id": "d5bc7d27-8706-46dc-b2a5-75e84df3610e",
+      "id": "19171f9f-8cef-4686-9526-25e6585b91a0",
       "date": "2026-12-11",
       "period": 3,
       "start": "11:40",
@@ -2861,7 +2741,7 @@
       ]
     },
     {
-      "id": "e3c3a5cc-8500-4253-b422-d8ac433583f0",
+      "id": "248a9054-f636-4e81-a446-97e8ee6a4516",
       "date": "2026-12-11",
       "period": 3,
       "start": "11:40",
@@ -2885,7 +2765,7 @@
       ]
     },
     {
-      "id": "ae5873ce-1d97-41a8-a780-3600680f0ea7",
+      "id": "5c22bb2b-4600-4d36-a230-c7b84168e022",
       "date": "2026-12-11",
       "period": 3,
       "start": "11:40",
@@ -2896,7 +2776,7 @@
           "groupId": "4a833e44-8dbf-11f1-9fc4-ef73f68b58da"
         }
       ],
-      "subjectId": "ff9817ce-60a1-11e7-ab52-10bef5a75610",
+      "subjectId": "ff9817d5-60a1-11e7-ab52-10bef5a75610",
       "teachers": [
         {
           "teacherId": "fdf946ef-83d8-11e7-ab58-10bef5a75610"
@@ -2909,7 +2789,31 @@
       ]
     },
     {
-      "id": "b0bcccf2-2d07-4295-a08c-ce7e3446d1ff",
+      "id": "276c498c-54a3-48d4-9335-24363d3f87a7",
+      "date": "2026-12-11",
+      "period": 4,
+      "start": "13:30",
+      "end": "14:50",
+      "buildingId": "7b6c3e68-2ccf-11ec-ae94-38d547e01962",
+      "groups": [
+        {
+          "groupId": "11c9937d-52f2-11ef-9fad-c83e5018f936"
+        }
+      ],
+      "subjectId": "6decdad6-6156-11e7-ab52-10bef5a75610",
+      "teachers": [
+        {
+          "teacherId": "5f7d6911-2b1b-11e7-ab4f-10bef5a75610"
+        }
+      ],
+      "rooms": [
+        {
+          "roomId": "f514a612-3882-11ec-bb95-3cecef1f6e0d"
+        }
+      ]
+    },
+    {
+      "id": "81468f60-2ab8-41ea-8dcd-8ac925992262",
       "date": "2026-12-11",
       "period": 4,
       "start": "13:30",
@@ -2933,7 +2837,7 @@
       ]
     },
     {
-      "id": "ac141f1d-7e41-463b-bee1-5e96f328470f",
+      "id": "19721f0d-5eec-4081-b46d-0d7894f3888d",
       "date": "2026-12-11",
       "period": 4,
       "start": "13:30",
@@ -2957,7 +2861,7 @@
       ]
     },
     {
-      "id": "4e844c04-d718-4384-8c2f-acf69404a392",
+      "id": "e3ffc9fc-4e09-476a-b930-6ce536f5d664",
       "date": "2026-12-11",
       "period": 4,
       "start": "13:30",
@@ -2976,7 +2880,7 @@
       ]
     },
     {
-      "id": "8e9afd82-c1b3-4bd9-ad89-575c9c94c8e9",
+      "id": "b228b6e4-73b9-4afb-8c01-d6da5b9d66cc",
       "date": "2026-12-11",
       "period": 4,
       "start": "13:30",
@@ -3000,7 +2904,55 @@
       ]
     },
     {
-      "id": "bc071de3-c882-4487-a0b3-7d4dff29a28b",
+      "id": "1e58bca2-781b-42a4-a51b-ba2631071f75",
+      "date": "2026-12-11",
+      "period": 4,
+      "start": "13:30",
+      "end": "14:50",
+      "buildingId": "7b6c3e68-2ccf-11ec-ae94-38d547e01962",
+      "groups": [
+        {
+          "groupId": "4a833e44-8dbf-11f1-9fc4-ef73f68b58da"
+        }
+      ],
+      "subjectId": "7671ad28-602b-11e9-aba4-10bef5a75610",
+      "teachers": [
+        {
+          "teacherId": "a2c99c18-a536-11f1-9fc6-8ba5f098a625"
+        }
+      ],
+      "rooms": [
+        {
+          "roomId": "edc02579-3882-11ec-bb95-3cecef1f6e0d"
+        }
+      ]
+    },
+    {
+      "id": "27a766a9-6c20-420f-926d-6e343c59fb38",
+      "date": "2026-12-11",
+      "period": 5,
+      "start": "15:00",
+      "end": "16:20",
+      "buildingId": "7b6c3e68-2ccf-11ec-ae94-38d547e01962",
+      "groups": [
+        {
+          "groupId": "11c9937d-52f2-11ef-9fad-c83e5018f936"
+        }
+      ],
+      "subjectId": "6decdad6-6156-11e7-ab52-10bef5a75610",
+      "teachers": [
+        {
+          "teacherId": "5f7d6911-2b1b-11e7-ab4f-10bef5a75610"
+        }
+      ],
+      "rooms": [
+        {
+          "roomId": "f514a612-3882-11ec-bb95-3cecef1f6e0d"
+        }
+      ]
+    },
+    {
+      "id": "1856177d-8102-4cb6-b39e-9fefe5953c70",
       "date": "2026-12-11",
       "period": 5,
       "start": "15:00",
@@ -3024,7 +2976,7 @@
       ]
     },
     {
-      "id": "582f22e4-fecf-4935-a93e-ba84a5dc6f11",
+      "id": "ed5e70ab-10b6-4cc9-878a-5a5d82448133",
       "date": "2026-12-11",
       "period": 5,
       "start": "15:00",
@@ -3048,7 +3000,55 @@
       ]
     },
     {
-      "id": "d5f83aa0-3959-49b5-b12d-7c4056ee52b3",
+      "id": "3accece7-46c9-472b-8cd1-02d0cdeaefd4",
+      "date": "2026-12-11",
+      "period": 5,
+      "start": "15:00",
+      "end": "16:20",
+      "buildingId": "7b6c3e68-2ccf-11ec-ae94-38d547e01962",
+      "groups": [
+        {
+          "groupId": "4a833e44-8dbf-11f1-9fc4-ef73f68b58da"
+        }
+      ],
+      "subjectId": "7671ad28-602b-11e9-aba4-10bef5a75610",
+      "teachers": [
+        {
+          "teacherId": "a2c99c18-a536-11f1-9fc6-8ba5f098a625"
+        }
+      ],
+      "rooms": [
+        {
+          "roomId": "edc02579-3882-11ec-bb95-3cecef1f6e0d"
+        }
+      ]
+    },
+    {
+      "id": "a48324aa-ef44-4600-b68e-410aeefb998d",
+      "date": "2026-12-11",
+      "period": 6,
+      "start": "16:30",
+      "end": "17:50",
+      "buildingId": "7b6c3e68-2ccf-11ec-ae94-38d547e01962",
+      "groups": [
+        {
+          "groupId": "11c9937d-52f2-11ef-9fad-c83e5018f936"
+        }
+      ],
+      "subjectId": "7671ad28-602b-11e9-aba4-10bef5a75610",
+      "teachers": [
+        {
+          "teacherId": "a2c99c18-a536-11f1-9fc6-8ba5f098a625"
+        }
+      ],
+      "rooms": [
+        {
+          "roomId": "f514a612-3882-11ec-bb95-3cecef1f6e0d"
+        }
+      ]
+    },
+    {
+      "id": "c289ebc4-b61b-41fb-bef4-8c3f3b338f67",
       "date": "2026-12-12",
       "period": 1,
       "start": "08:30",
@@ -3072,7 +3072,7 @@
       ]
     },
     {
-      "id": "d7bb7afe-e296-4128-b4c8-622face89576",
+      "id": "bafc9a95-41ab-4d3c-8b1f-b99e5427b43a",
       "date": "2026-12-12",
       "period": 1,
       "start": "08:30",
@@ -3096,7 +3096,7 @@
       ]
     },
     {
-      "id": "9aeda03f-01cc-4780-a339-732debdb44aa",
+      "id": "f99ad7c3-e2df-4425-bc88-1440266f8ad2",
       "date": "2026-12-12",
       "period": 2,
       "start": "10:05",
@@ -3120,7 +3120,7 @@
       ]
     },
     {
-      "id": "c41122cb-e29c-405f-b025-b1b654f94094",
+      "id": "5cc5379c-e26e-40d9-b672-d4585e0c7c99",
       "date": "2026-12-12",
       "period": 2,
       "start": "10:05",
@@ -3144,7 +3144,7 @@
       ]
     },
     {
-      "id": "dcfbf6b7-c494-4884-bda5-099f494e13ff",
+      "id": "57cd055a-68d4-4175-a301-7d3ec1afcc74",
       "date": "2026-12-12",
       "period": 2,
       "start": "10:05",
@@ -3168,7 +3168,7 @@
       ]
     },
     {
-      "id": "ff53326d-6ab3-4016-861b-403f08f1638e",
+      "id": "70eab36c-f8d1-4980-916c-2837481236cf",
       "date": "2026-12-12",
       "period": 3,
       "start": "11:40",
@@ -3192,7 +3192,7 @@
       ]
     },
     {
-      "id": "cdc6f170-ed91-40f0-ac4c-b115d47328a6",
+      "id": "2443d890-6dde-40ce-b8b1-ab6638734c26",
       "date": "2026-12-12",
       "period": 3,
       "start": "11:40",
@@ -3216,7 +3216,7 @@
       ]
     },
     {
-      "id": "7ef5744a-2506-4abd-b80f-361833aff7d8",
+      "id": "befd426a-177b-4984-af68-95cac3856122",
       "date": "2026-12-12",
       "period": 4,
       "start": "13:30",
