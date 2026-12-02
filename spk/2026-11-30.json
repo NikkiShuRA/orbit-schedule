@@ -24,7 +24,7 @@
       "name": "API расписания СПК",
       "url": "https://surpk.ru/api/schedule"
     },
-    "retrievedAt": "2026-12-02T04:18:30+05:00"
+    "retrievedAt": "2026-12-02T09:04:17+05:00"
   },
   "buildings": [
     {
@@ -450,6 +450,11 @@
       "id": "0c2661b7-5d8c-11ec-a2e3-ac1f6bba5385",
       "name": "Дистанционное занятие",
       "code": "Дистант"
+    },
+    {
+      "id": "89fc8adc-e8ff-11ef-b9ce-eb7659da2f72",
+      "name": "Дистанционное обучение",
+      "code": "ДистСП3"
     },
     {
       "id": "74283337-039c-11eb-a2c1-ac1f6bba5384",
@@ -39849,28 +39854,6 @@
       "buildingId": "2f49fa4a-14b3-11e1-abee-6c626de26f31",
       "groups": [
         {
-          "groupId": "e92210b5-33f0-11f1-b9ef-f9763b56004d"
-        }
-      ],
-      "subjectId": "947ac594-2497-11e1-bceb-00e04d1e1a0d",
-      "lessonTypeId": "c07b4180-3cb4-11e9-8909-00155d009401",
-      "teachers": [
-        {
-          "teacherId": "b332e15f-d8d5-11e8-a162-00155d009401"
-        }
-      ],
-      "rooms": [
-        {
-          "roomId": "c4a9f0c3-9870-11e7-a8ac-00155d009401"
-        }
-      ]
-    },
-    {
-      "date": "2026-12-03",
-      "period": 1,
-      "buildingId": "2f49fa4a-14b3-11e1-abee-6c626de26f31",
-      "groups": [
-        {
           "groupId": "133a5342-33f1-11f1-b9ef-f9763b56004d"
         }
       ],
@@ -39883,7 +39866,7 @@
       ],
       "rooms": [
         {
-          "roomId": "a72bdedf-1bcc-11e1-98dd-001d608894f0"
+          "roomId": "0c2661b7-5d8c-11ec-a2e3-ac1f6bba5385"
         }
       ]
     },
@@ -39905,7 +39888,7 @@
       ],
       "rooms": [
         {
-          "roomId": "dd8d7dc1-1bd4-11e1-98dd-001d608894f0"
+          "roomId": "0c2661b7-5d8c-11ec-a2e3-ac1f6bba5385"
         }
       ]
     },
@@ -39927,7 +39910,7 @@
       ],
       "rooms": [
         {
-          "roomId": "dd8d7dbe-1bd4-11e1-98dd-001d608894f0"
+          "roomId": "0c2661b7-5d8c-11ec-a2e3-ac1f6bba5385"
         }
       ]
     },
@@ -39949,7 +39932,7 @@
       ],
       "rooms": [
         {
-          "roomId": "a72bdedb-1bcc-11e1-98dd-001d608894f0"
+          "roomId": "0c2661b7-5d8c-11ec-a2e3-ac1f6bba5385"
         }
       ]
     },
@@ -39971,29 +39954,7 @@
       ],
       "rooms": [
         {
-          "roomId": "cd9f7a53-9870-11e7-a8ac-00155d009401"
-        }
-      ]
-    },
-    {
-      "date": "2026-12-03",
-      "period": 1,
-      "buildingId": "2f49fa4a-14b3-11e1-abee-6c626de26f31",
-      "groups": [
-        {
-          "groupId": "8f5ba157-33f1-11f1-b9ef-f9763b56004d"
-        }
-      ],
-      "subjectId": "f99c907b-1533-11e1-a851-0024bed8d4e7",
-      "lessonTypeId": "c07b4180-3cb4-11e9-8909-00155d009401",
-      "teachers": [
-        {
-          "teacherId": "b16788e2-1f71-11e3-b1e9-00155d009402"
-        }
-      ],
-      "rooms": [
-        {
-          "roomId": "a72bdee0-1bcc-11e1-98dd-001d608894f0"
+          "roomId": "0c2661b7-5d8c-11ec-a2e3-ac1f6bba5385"
         }
       ]
     },
@@ -40015,7 +39976,7 @@
       ],
       "rooms": [
         {
-          "roomId": "dd8d7dcd-1bd4-11e1-98dd-001d608894f0"
+          "roomId": "0c2661b7-5d8c-11ec-a2e3-ac1f6bba5385"
         }
       ]
     },
@@ -40037,7 +39998,7 @@
       ],
       "rooms": [
         {
-          "roomId": "dd8d7dcf-1bd4-11e1-98dd-001d608894f0"
+          "roomId": "0c2661b7-5d8c-11ec-a2e3-ac1f6bba5385"
         }
       ]
     },
@@ -40059,7 +40020,7 @@
       ],
       "rooms": [
         {
-          "roomId": "dd8d7dcb-1bd4-11e1-98dd-001d608894f0"
+          "roomId": "0c2661b7-5d8c-11ec-a2e3-ac1f6bba5385"
         }
       ]
     },
@@ -40081,7 +40042,7 @@
       ],
       "rooms": [
         {
-          "roomId": "b889d447-9870-11e7-a8ac-00155d009401"
+          "roomId": "0c2661b7-5d8c-11ec-a2e3-ac1f6bba5385"
         }
       ]
     },
@@ -40104,7 +40065,7 @@
       ],
       "rooms": [
         {
-          "roomId": "dd8d7dd3-1bd4-11e1-98dd-001d608894f0"
+          "roomId": "0c2661b7-5d8c-11ec-a2e3-ac1f6bba5385"
         }
       ]
     },
@@ -40127,7 +40088,7 @@
       ],
       "rooms": [
         {
-          "roomId": "dd8d7dd2-1bd4-11e1-98dd-001d608894f0"
+          "roomId": "0c2661b7-5d8c-11ec-a2e3-ac1f6bba5385"
         }
       ]
     },
@@ -40149,7 +40110,7 @@
       ],
       "rooms": [
         {
-          "roomId": "3199f5f6-9870-11e7-a8ac-00155d009401"
+          "roomId": "0c2661b7-5d8c-11ec-a2e3-ac1f6bba5385"
         }
       ]
     },
@@ -40172,7 +40133,7 @@
       ],
       "rooms": [
         {
-          "roomId": "09bd855f-4a71-11f0-b9df-f93448a2e6dc"
+          "roomId": "0c2661b7-5d8c-11ec-a2e3-ac1f6bba5385"
         }
       ]
     },
@@ -40195,14 +40156,14 @@
       ],
       "rooms": [
         {
-          "roomId": "9b87b92e-5711-11eb-a2cc-ac1f6bba5384"
+          "roomId": "0c2661b7-5d8c-11ec-a2e3-ac1f6bba5385"
         }
       ]
     },
     {
       "date": "2026-12-03",
       "period": 1,
-      "buildingId": "0ae1878e-1532-11e1-a851-0024bed8d4e7",
+      "buildingId": "2f49fa4a-14b3-11e1-abee-6c626de26f31",
       "groups": [
         {
           "groupId": "6e36bc31-33f2-11f1-b9ef-f9763b56004d",
@@ -40218,14 +40179,14 @@
       ],
       "rooms": [
         {
-          "roomId": "e8f1bde1-331f-11ed-a311-ba5fdf56e295"
+          "roomId": "0c2661b7-5d8c-11ec-a2e3-ac1f6bba5385"
         }
       ]
     },
     {
       "date": "2026-12-03",
       "period": 1,
-      "buildingId": "0ae1878e-1532-11e1-a851-0024bed8d4e7",
+      "buildingId": "2f49fa4a-14b3-11e1-abee-6c626de26f31",
       "groups": [
         {
           "groupId": "6e36bc31-33f2-11f1-b9ef-f9763b56004d",
@@ -40241,7 +40202,7 @@
       ],
       "rooms": [
         {
-          "roomId": "03dd870d-ed2f-11ec-a304-b8a5a05981fc"
+          "roomId": "0c2661b7-5d8c-11ec-a2e3-ac1f6bba5385"
         }
       ]
     },
@@ -40264,7 +40225,7 @@
       ],
       "rooms": [
         {
-          "roomId": "dd8d7dd1-1bd4-11e1-98dd-001d608894f0"
+          "roomId": "0c2661b7-5d8c-11ec-a2e3-ac1f6bba5385"
         }
       ]
     },
@@ -40287,7 +40248,7 @@
       ],
       "rooms": [
         {
-          "roomId": "59214a55-76fd-11ef-b9bc-985d77e5752f"
+          "roomId": "0c2661b7-5d8c-11ec-a2e3-ac1f6bba5385"
         }
       ]
     },
@@ -40309,7 +40270,7 @@
       ],
       "rooms": [
         {
-          "roomId": "dd8d7dd0-1bd4-11e1-98dd-001d608894f0"
+          "roomId": "0c2661b7-5d8c-11ec-a2e3-ac1f6bba5385"
         }
       ]
     },
@@ -40331,14 +40292,14 @@
       ],
       "rooms": [
         {
-          "roomId": "e42d10b7-1aa4-11e1-b4b5-0024bed8d4e7"
+          "roomId": "0c2661b7-5d8c-11ec-a2e3-ac1f6bba5385"
         }
       ]
     },
     {
       "date": "2026-12-03",
       "period": 1,
-      "buildingId": "0ae1878e-1532-11e1-a851-0024bed8d4e7",
+      "buildingId": "2f49fa4a-14b3-11e1-abee-6c626de26f31",
       "groups": [
         {
           "groupId": "bfcbff81-33f2-11f1-b9ef-f9763b56004d"
@@ -40353,14 +40314,14 @@
       ],
       "rooms": [
         {
-          "roomId": "bc262005-fdcf-11ec-a308-ff4b858cfd01"
+          "roomId": "0c2661b7-5d8c-11ec-a2e3-ac1f6bba5385"
         }
       ]
     },
     {
       "date": "2026-12-03",
       "period": 1,
-      "buildingId": "0ae1878e-1532-11e1-a851-0024bed8d4e7",
+      "buildingId": "0ae1878c-1532-11e1-a851-0024bed8d4e7",
       "groups": [
         {
           "groupId": "cbf3e7f6-33f2-11f1-b9ef-f9763b56004d"
@@ -40375,14 +40336,14 @@
       ],
       "rooms": [
         {
-          "roomId": "7c465b81-5713-11eb-a2cc-ac1f6bba5384"
+          "roomId": "89fc8adc-e8ff-11ef-b9ce-eb7659da2f72"
         }
       ]
     },
     {
       "date": "2026-12-03",
       "period": 1,
-      "buildingId": "0ae1878e-1532-11e1-a851-0024bed8d4e7",
+      "buildingId": "0ae1878c-1532-11e1-a851-0024bed8d4e7",
       "groups": [
         {
           "groupId": "e1adac5d-33f2-11f1-b9ef-f9763b56004d"
@@ -40397,7 +40358,7 @@
       ],
       "rooms": [
         {
-          "roomId": "75eacd5b-3323-11ed-a311-ba5fdf56e295"
+          "roomId": "89fc8adc-e8ff-11ef-b9ce-eb7659da2f72"
         }
       ]
     },
@@ -40419,7 +40380,7 @@
       ],
       "rooms": [
         {
-          "roomId": "a72bdede-1bcc-11e1-98dd-001d608894f0"
+          "roomId": "0c2661b7-5d8c-11ec-a2e3-ac1f6bba5385"
         }
       ]
     },
@@ -40441,7 +40402,7 @@
       ],
       "rooms": [
         {
-          "roomId": "dd8d7dce-1bd4-11e1-98dd-001d608894f0"
+          "roomId": "0c2661b7-5d8c-11ec-a2e3-ac1f6bba5385"
         }
       ]
     },
@@ -40463,7 +40424,7 @@
       ],
       "rooms": [
         {
-          "roomId": "a83d9631-9870-11e7-a8ac-00155d009401"
+          "roomId": "0c2661b7-5d8c-11ec-a2e3-ac1f6bba5385"
         }
       ]
     },
@@ -40485,7 +40446,7 @@
       ],
       "rooms": [
         {
-          "roomId": "dd8d7dcc-1bd4-11e1-98dd-001d608894f0"
+          "roomId": "0c2661b7-5d8c-11ec-a2e3-ac1f6bba5385"
         }
       ]
     },
@@ -40507,7 +40468,7 @@
       ],
       "rooms": [
         {
-          "roomId": "dd8d7dd4-1bd4-11e1-98dd-001d608894f0"
+          "roomId": "0c2661b7-5d8c-11ec-a2e3-ac1f6bba5385"
         }
       ]
     },
@@ -40530,7 +40491,7 @@
       ],
       "rooms": [
         {
-          "roomId": "dd8d7dbf-1bd4-11e1-98dd-001d608894f0"
+          "roomId": "0c2661b7-5d8c-11ec-a2e3-ac1f6bba5385"
         }
       ]
     },
@@ -40553,7 +40514,7 @@
       ],
       "rooms": [
         {
-          "roomId": "a439ddec-5711-11eb-a2cc-ac1f6bba5384"
+          "roomId": "0c2661b7-5d8c-11ec-a2e3-ac1f6bba5385"
         }
       ]
     },
@@ -42056,29 +42017,7 @@
       ],
       "rooms": [
         {
-          "roomId": "dd8d7dcc-1bd4-11e1-98dd-001d608894f0"
-        }
-      ]
-    },
-    {
-      "date": "2026-12-03",
-      "period": 2,
-      "buildingId": "2f49fa4a-14b3-11e1-abee-6c626de26f31",
-      "groups": [
-        {
-          "groupId": "e92210b5-33f0-11f1-b9ef-f9763b56004d"
-        }
-      ],
-      "subjectId": "f99c907b-1533-11e1-a851-0024bed8d4e7",
-      "lessonTypeId": "c07b4180-3cb4-11e9-8909-00155d009401",
-      "teachers": [
-        {
-          "teacherId": "b16788e2-1f71-11e3-b1e9-00155d009402"
-        }
-      ],
-      "rooms": [
-        {
-          "roomId": "a72bdee0-1bcc-11e1-98dd-001d608894f0"
+          "roomId": "0c2661b7-5d8c-11ec-a2e3-ac1f6bba5385"
         }
       ]
     },
@@ -42100,7 +42039,7 @@
       ],
       "rooms": [
         {
-          "roomId": "a72bdedf-1bcc-11e1-98dd-001d608894f0"
+          "roomId": "0c2661b7-5d8c-11ec-a2e3-ac1f6bba5385"
         }
       ]
     },
@@ -42122,7 +42061,7 @@
       ],
       "rooms": [
         {
-          "roomId": "dd8d7dca-1bd4-11e1-98dd-001d608894f0"
+          "roomId": "0c2661b7-5d8c-11ec-a2e3-ac1f6bba5385"
         }
       ]
     },
@@ -42145,7 +42084,7 @@
       ],
       "rooms": [
         {
-          "roomId": "dd8d7dd3-1bd4-11e1-98dd-001d608894f0"
+          "roomId": "0c2661b7-5d8c-11ec-a2e3-ac1f6bba5385"
         }
       ]
     },
@@ -42168,7 +42107,7 @@
       ],
       "rooms": [
         {
-          "roomId": "dd8d7dd2-1bd4-11e1-98dd-001d608894f0"
+          "roomId": "0c2661b7-5d8c-11ec-a2e3-ac1f6bba5385"
         }
       ]
     },
@@ -42190,7 +42129,7 @@
       ],
       "rooms": [
         {
-          "roomId": "b0a6794f-9870-11e7-a8ac-00155d009401"
+          "roomId": "0c2661b7-5d8c-11ec-a2e3-ac1f6bba5385"
         }
       ]
     },
@@ -42212,7 +42151,7 @@
       ],
       "rooms": [
         {
-          "roomId": "a72bdedd-1bcc-11e1-98dd-001d608894f0"
+          "roomId": "0c2661b7-5d8c-11ec-a2e3-ac1f6bba5385"
         }
       ]
     },
@@ -42234,7 +42173,7 @@
       ],
       "rooms": [
         {
-          "roomId": "dd8d7dd0-1bd4-11e1-98dd-001d608894f0"
+          "roomId": "0c2661b7-5d8c-11ec-a2e3-ac1f6bba5385"
         }
       ]
     },
@@ -42256,7 +42195,7 @@
       ],
       "rooms": [
         {
-          "roomId": "e42d10b7-1aa4-11e1-b4b5-0024bed8d4e7"
+          "roomId": "0c2661b7-5d8c-11ec-a2e3-ac1f6bba5385"
         }
       ]
     },
@@ -42278,7 +42217,7 @@
       ],
       "rooms": [
         {
-          "roomId": "dd8d7dcd-1bd4-11e1-98dd-001d608894f0"
+          "roomId": "0c2661b7-5d8c-11ec-a2e3-ac1f6bba5385"
         }
       ]
     },
@@ -42300,7 +42239,7 @@
       ],
       "rooms": [
         {
-          "roomId": "c4a9f0c3-9870-11e7-a8ac-00155d009401"
+          "roomId": "0c2661b7-5d8c-11ec-a2e3-ac1f6bba5385"
         }
       ]
     },
@@ -42322,7 +42261,7 @@
       ],
       "rooms": [
         {
-          "roomId": "b889d447-9870-11e7-a8ac-00155d009401"
+          "roomId": "0c2661b7-5d8c-11ec-a2e3-ac1f6bba5385"
         }
       ]
     },
@@ -42344,7 +42283,7 @@
       ],
       "rooms": [
         {
-          "roomId": "a83d9631-9870-11e7-a8ac-00155d009401"
+          "roomId": "0c2661b7-5d8c-11ec-a2e3-ac1f6bba5385"
         }
       ]
     },
@@ -42366,7 +42305,7 @@
       ],
       "rooms": [
         {
-          "roomId": "a72bdedc-1bcc-11e1-98dd-001d608894f0"
+          "roomId": "0c2661b7-5d8c-11ec-a2e3-ac1f6bba5385"
         }
       ]
     },
@@ -42388,7 +42327,7 @@
       ],
       "rooms": [
         {
-          "roomId": "dd8d7dc8-1bd4-11e1-98dd-001d608894f0"
+          "roomId": "0c2661b7-5d8c-11ec-a2e3-ac1f6bba5385"
         }
       ]
     },
@@ -42410,7 +42349,7 @@
       ],
       "rooms": [
         {
-          "roomId": "a72bdedb-1bcc-11e1-98dd-001d608894f0"
+          "roomId": "0c2661b7-5d8c-11ec-a2e3-ac1f6bba5385"
         }
       ]
     },
@@ -42432,7 +42371,7 @@
       ],
       "rooms": [
         {
-          "roomId": "dd8d7dce-1bd4-11e1-98dd-001d608894f0"
+          "roomId": "0c2661b7-5d8c-11ec-a2e3-ac1f6bba5385"
         }
       ]
     },
@@ -42454,7 +42393,7 @@
       ],
       "rooms": [
         {
-          "roomId": "cd9f7a53-9870-11e7-a8ac-00155d009401"
+          "roomId": "0c2661b7-5d8c-11ec-a2e3-ac1f6bba5385"
         }
       ]
     },
@@ -42477,7 +42416,7 @@
       ],
       "rooms": [
         {
-          "roomId": "dd8d7dd1-1bd4-11e1-98dd-001d608894f0"
+          "roomId": "0c2661b7-5d8c-11ec-a2e3-ac1f6bba5385"
         }
       ]
     },
@@ -42500,14 +42439,14 @@
       ],
       "rooms": [
         {
-          "roomId": "59214a55-76fd-11ef-b9bc-985d77e5752f"
+          "roomId": "0c2661b7-5d8c-11ec-a2e3-ac1f6bba5385"
         }
       ]
     },
     {
       "date": "2026-12-03",
       "period": 2,
-      "buildingId": "0ae1878e-1532-11e1-a851-0024bed8d4e7",
+      "buildingId": "2f49fa4a-14b3-11e1-abee-6c626de26f31",
       "groups": [
         {
           "groupId": "6e36bc31-33f2-11f1-b9ef-f9763b56004d"
@@ -42522,7 +42461,7 @@
       ],
       "rooms": [
         {
-          "roomId": "bc262005-fdcf-11ec-a308-ff4b858cfd01"
+          "roomId": "0c2661b7-5d8c-11ec-a2e3-ac1f6bba5385"
         }
       ]
     },
@@ -42544,7 +42483,7 @@
       ],
       "rooms": [
         {
-          "roomId": "dd8d7dcf-1bd4-11e1-98dd-001d608894f0"
+          "roomId": "0c2661b7-5d8c-11ec-a2e3-ac1f6bba5385"
         }
       ]
     },
@@ -42566,29 +42505,7 @@
       ],
       "rooms": [
         {
-          "roomId": "f76f4702-5bcd-11e2-a812-000e0ca43ba5"
-        }
-      ]
-    },
-    {
-      "date": "2026-12-03",
-      "period": 2,
-      "buildingId": "2f49fa4a-14b3-11e1-abee-6c626de26f31",
-      "groups": [
-        {
-          "groupId": "b98a3142-33f2-11f1-b9ef-f9763b56004d"
-        }
-      ],
-      "subjectId": "f99c907c-1533-11e1-a851-0024bed8d4e7",
-      "lessonTypeId": "c07b4180-3cb4-11e9-8909-00155d009401",
-      "teachers": [
-        {
-          "teacherId": "4475e52d-47e2-11ee-b991-f70bcbf7a02d"
-        }
-      ],
-      "rooms": [
-        {
-          "roomId": "dd8d7dc1-1bd4-11e1-98dd-001d608894f0"
+          "roomId": "0c2661b7-5d8c-11ec-a2e3-ac1f6bba5385"
         }
       ]
     },
@@ -42610,7 +42527,7 @@
       ],
       "rooms": [
         {
-          "roomId": "dd8d7dbe-1bd4-11e1-98dd-001d608894f0"
+          "roomId": "0c2661b7-5d8c-11ec-a2e3-ac1f6bba5385"
         }
       ]
     },
@@ -42632,14 +42549,14 @@
       ],
       "rooms": [
         {
-          "roomId": "a72bdede-1bcc-11e1-98dd-001d608894f0"
+          "roomId": "0c2661b7-5d8c-11ec-a2e3-ac1f6bba5385"
         }
       ]
     },
     {
       "date": "2026-12-03",
       "period": 2,
-      "buildingId": "0ae1878e-1532-11e1-a851-0024bed8d4e7",
+      "buildingId": "2f49fa4a-14b3-11e1-abee-6c626de26f31",
       "groups": [
         {
           "groupId": "bfcbff81-33f2-11f1-b9ef-f9763b56004d",
@@ -42655,14 +42572,14 @@
       ],
       "rooms": [
         {
-          "roomId": "03dd870d-ed2f-11ec-a304-b8a5a05981fc"
+          "roomId": "0c2661b7-5d8c-11ec-a2e3-ac1f6bba5385"
         }
       ]
     },
     {
       "date": "2026-12-03",
       "period": 2,
-      "buildingId": "0ae1878e-1532-11e1-a851-0024bed8d4e7",
+      "buildingId": "2f49fa4a-14b3-11e1-abee-6c626de26f31",
       "groups": [
         {
           "groupId": "bfcbff81-33f2-11f1-b9ef-f9763b56004d",
@@ -42678,14 +42595,14 @@
       ],
       "rooms": [
         {
-          "roomId": "e8f1bde1-331f-11ed-a311-ba5fdf56e295"
+          "roomId": "0c2661b7-5d8c-11ec-a2e3-ac1f6bba5385"
         }
       ]
     },
     {
       "date": "2026-12-03",
       "period": 2,
-      "buildingId": "0ae1878e-1532-11e1-a851-0024bed8d4e7",
+      "buildingId": "0ae1878c-1532-11e1-a851-0024bed8d4e7",
       "groups": [
         {
           "groupId": "cbf3e7f6-33f2-11f1-b9ef-f9763b56004d"
@@ -42700,14 +42617,14 @@
       ],
       "rooms": [
         {
-          "roomId": "75eacd5b-3323-11ed-a311-ba5fdf56e295"
+          "roomId": "89fc8adc-e8ff-11ef-b9ce-eb7659da2f72"
         }
       ]
     },
     {
       "date": "2026-12-03",
       "period": 2,
-      "buildingId": "0ae1878e-1532-11e1-a851-0024bed8d4e7",
+      "buildingId": "0ae1878c-1532-11e1-a851-0024bed8d4e7",
       "groups": [
         {
           "groupId": "e1adac5d-33f2-11f1-b9ef-f9763b56004d"
@@ -42722,7 +42639,7 @@
       ],
       "rooms": [
         {
-          "roomId": "7c465b81-5713-11eb-a2cc-ac1f6bba5384"
+          "roomId": "89fc8adc-e8ff-11ef-b9ce-eb7659da2f72"
         }
       ]
     },
@@ -42745,7 +42662,7 @@
       ],
       "rooms": [
         {
-          "roomId": "dd8d7dbf-1bd4-11e1-98dd-001d608894f0"
+          "roomId": "0c2661b7-5d8c-11ec-a2e3-ac1f6bba5385"
         }
       ]
     },
@@ -42768,7 +42685,7 @@
       ],
       "rooms": [
         {
-          "roomId": "9b87b92e-5711-11eb-a2cc-ac1f6bba5384"
+          "roomId": "0c2661b7-5d8c-11ec-a2e3-ac1f6bba5385"
         }
       ]
     },
@@ -42790,7 +42707,7 @@
       ],
       "rooms": [
         {
-          "roomId": "dd8d7dd4-1bd4-11e1-98dd-001d608894f0"
+          "roomId": "0c2661b7-5d8c-11ec-a2e3-ac1f6bba5385"
         }
       ]
     },
@@ -42813,7 +42730,7 @@
       ],
       "rooms": [
         {
-          "roomId": "09bd855f-4a71-11f0-b9df-f93448a2e6dc"
+          "roomId": "0c2661b7-5d8c-11ec-a2e3-ac1f6bba5385"
         }
       ]
     },
@@ -42836,7 +42753,7 @@
       ],
       "rooms": [
         {
-          "roomId": "ad37152c-5711-11eb-a2cc-ac1f6bba5384"
+          "roomId": "0c2661b7-5d8c-11ec-a2e3-ac1f6bba5385"
         }
       ]
     },
@@ -42858,7 +42775,7 @@
       ],
       "rooms": [
         {
-          "roomId": "3199f5f6-9870-11e7-a8ac-00155d009401"
+          "roomId": "0c2661b7-5d8c-11ec-a2e3-ac1f6bba5385"
         }
       ]
     },
@@ -42880,7 +42797,7 @@
       ],
       "rooms": [
         {
-          "roomId": "dd8d7dc9-1bd4-11e1-98dd-001d608894f0"
+          "roomId": "0c2661b7-5d8c-11ec-a2e3-ac1f6bba5385"
         }
       ]
     },
@@ -42902,7 +42819,7 @@
       ],
       "rooms": [
         {
-          "roomId": "dd8d7dcb-1bd4-11e1-98dd-001d608894f0"
+          "roomId": "0c2661b7-5d8c-11ec-a2e3-ac1f6bba5385"
         }
       ]
     },
@@ -44492,7 +44409,7 @@
       ],
       "rooms": [
         {
-          "roomId": "a72bdede-1bcc-11e1-98dd-001d608894f0"
+          "roomId": "0c2661b7-5d8c-11ec-a2e3-ac1f6bba5385"
         }
       ]
     },
@@ -44514,7 +44431,7 @@
       ],
       "rooms": [
         {
-          "roomId": "62d8e632-1d1d-11ed-a30c-c73bc0680cfd"
+          "roomId": "0c2661b7-5d8c-11ec-a2e3-ac1f6bba5385"
         }
       ]
     },
@@ -44536,7 +44453,7 @@
       ],
       "rooms": [
         {
-          "roomId": "dd8d7dc1-1bd4-11e1-98dd-001d608894f0"
+          "roomId": "0c2661b7-5d8c-11ec-a2e3-ac1f6bba5385"
         }
       ]
     },
@@ -44558,7 +44475,7 @@
       ],
       "rooms": [
         {
-          "roomId": "dd8d7dca-1bd4-11e1-98dd-001d608894f0"
+          "roomId": "0c2661b7-5d8c-11ec-a2e3-ac1f6bba5385"
         }
       ]
     },
@@ -44580,7 +44497,7 @@
       ],
       "rooms": [
         {
-          "roomId": "a72bdedc-1bcc-11e1-98dd-001d608894f0"
+          "roomId": "0c2661b7-5d8c-11ec-a2e3-ac1f6bba5385"
         }
       ]
     },
@@ -44602,7 +44519,7 @@
       ],
       "rooms": [
         {
-          "roomId": "dd8d7dd4-1bd4-11e1-98dd-001d608894f0"
+          "roomId": "0c2661b7-5d8c-11ec-a2e3-ac1f6bba5385"
         }
       ]
     },
@@ -44625,7 +44542,7 @@
       ],
       "rooms": [
         {
-          "roomId": "09bd855f-4a71-11f0-b9df-f93448a2e6dc"
+          "roomId": "0c2661b7-5d8c-11ec-a2e3-ac1f6bba5385"
         }
       ]
     },
@@ -44648,7 +44565,7 @@
       ],
       "rooms": [
         {
-          "roomId": "9b87b92e-5711-11eb-a2cc-ac1f6bba5384"
+          "roomId": "0c2661b7-5d8c-11ec-a2e3-ac1f6bba5385"
         }
       ]
     },
@@ -44670,7 +44587,7 @@
       ],
       "rooms": [
         {
-          "roomId": "a72bdedd-1bcc-11e1-98dd-001d608894f0"
+          "roomId": "0c2661b7-5d8c-11ec-a2e3-ac1f6bba5385"
         }
       ]
     },
@@ -44693,7 +44610,7 @@
       ],
       "rooms": [
         {
-          "roomId": "a439ddec-5711-11eb-a2cc-ac1f6bba5384"
+          "roomId": "0c2661b7-5d8c-11ec-a2e3-ac1f6bba5385"
         }
       ]
     },
@@ -44716,7 +44633,7 @@
       ],
       "rooms": [
         {
-          "roomId": "ad37152c-5711-11eb-a2cc-ac1f6bba5384"
+          "roomId": "0c2661b7-5d8c-11ec-a2e3-ac1f6bba5385"
         }
       ]
     },
@@ -44739,7 +44656,7 @@
       ],
       "rooms": [
         {
-          "roomId": "59214a55-76fd-11ef-b9bc-985d77e5752f"
+          "roomId": "0c2661b7-5d8c-11ec-a2e3-ac1f6bba5385"
         }
       ]
     },
@@ -44762,7 +44679,7 @@
       ],
       "rooms": [
         {
-          "roomId": "dd8d7dd1-1bd4-11e1-98dd-001d608894f0"
+          "roomId": "0c2661b7-5d8c-11ec-a2e3-ac1f6bba5385"
         }
       ]
     },
@@ -44784,7 +44701,7 @@
       ],
       "rooms": [
         {
-          "roomId": "dd8d7dd0-1bd4-11e1-98dd-001d608894f0"
+          "roomId": "0c2661b7-5d8c-11ec-a2e3-ac1f6bba5385"
         }
       ]
     },
@@ -44806,14 +44723,14 @@
       ],
       "rooms": [
         {
-          "roomId": "c4a9f0c3-9870-11e7-a8ac-00155d009401"
+          "roomId": "0c2661b7-5d8c-11ec-a2e3-ac1f6bba5385"
         }
       ]
     },
     {
       "date": "2026-12-03",
       "period": 3,
-      "buildingId": "2f49fa4a-14b3-11e1-abee-6c626de26f31",
+      "buildingId": "0ae1878c-1532-11e1-a851-0024bed8d4e7",
       "groups": [
         {
           "groupId": "aac3953c-33f1-11f1-b9ef-f9763b56004d"
@@ -44828,7 +44745,7 @@
       ],
       "rooms": [
         {
-          "roomId": "dd8d7dbe-1bd4-11e1-98dd-001d608894f0"
+          "roomId": "89fc8adc-e8ff-11ef-b9ce-eb7659da2f72"
         }
       ]
     },
@@ -44850,7 +44767,7 @@
       ],
       "rooms": [
         {
-          "roomId": "b889d447-9870-11e7-a8ac-00155d009401"
+          "roomId": "0c2661b7-5d8c-11ec-a2e3-ac1f6bba5385"
         }
       ]
     },
@@ -44872,7 +44789,7 @@
       ],
       "rooms": [
         {
-          "roomId": "dd8d7dcf-1bd4-11e1-98dd-001d608894f0"
+          "roomId": "0c2661b7-5d8c-11ec-a2e3-ac1f6bba5385"
         }
       ]
     },
@@ -44894,7 +44811,7 @@
       ],
       "rooms": [
         {
-          "roomId": "dd8d7dcb-1bd4-11e1-98dd-001d608894f0"
+          "roomId": "0c2661b7-5d8c-11ec-a2e3-ac1f6bba5385"
         }
       ]
     },
@@ -44916,7 +44833,7 @@
       ],
       "rooms": [
         {
-          "roomId": "a83d9631-9870-11e7-a8ac-00155d009401"
+          "roomId": "0c2661b7-5d8c-11ec-a2e3-ac1f6bba5385"
         }
       ]
     },
@@ -44938,7 +44855,7 @@
       ],
       "rooms": [
         {
-          "roomId": "a72bdedb-1bcc-11e1-98dd-001d608894f0"
+          "roomId": "0c2661b7-5d8c-11ec-a2e3-ac1f6bba5385"
         }
       ]
     },
@@ -44960,14 +44877,14 @@
       ],
       "rooms": [
         {
-          "roomId": "e42d10b7-1aa4-11e1-b4b5-0024bed8d4e7"
+          "roomId": "0c2661b7-5d8c-11ec-a2e3-ac1f6bba5385"
         }
       ]
     },
     {
       "date": "2026-12-03",
       "period": 3,
-      "buildingId": "0ae1878e-1532-11e1-a851-0024bed8d4e7",
+      "buildingId": "0ae1878c-1532-11e1-a851-0024bed8d4e7",
       "groups": [
         {
           "groupId": "6e36bc31-33f2-11f1-b9ef-f9763b56004d"
@@ -44982,7 +44899,7 @@
       ],
       "rooms": [
         {
-          "roomId": "7c465b81-5713-11eb-a2cc-ac1f6bba5384"
+          "roomId": "89fc8adc-e8ff-11ef-b9ce-eb7659da2f72"
         }
       ]
     },
@@ -45004,7 +44921,7 @@
       ],
       "rooms": [
         {
-          "roomId": "dd8d7dcd-1bd4-11e1-98dd-001d608894f0"
+          "roomId": "0c2661b7-5d8c-11ec-a2e3-ac1f6bba5385"
         }
       ]
     },
@@ -45026,29 +44943,7 @@
       ],
       "rooms": [
         {
-          "roomId": "dd8d7dc8-1bd4-11e1-98dd-001d608894f0"
-        }
-      ]
-    },
-    {
-      "date": "2026-12-03",
-      "period": 3,
-      "buildingId": "2f49fa4a-14b3-11e1-abee-6c626de26f31",
-      "groups": [
-        {
-          "groupId": "b98a3142-33f2-11f1-b9ef-f9763b56004d"
-        }
-      ],
-      "subjectId": "f99c907b-1533-11e1-a851-0024bed8d4e7",
-      "lessonTypeId": "c07b4180-3cb4-11e9-8909-00155d009401",
-      "teachers": [
-        {
-          "teacherId": "b16788e2-1f71-11e3-b1e9-00155d009402"
-        }
-      ],
-      "rooms": [
-        {
-          "roomId": "a72bdee0-1bcc-11e1-98dd-001d608894f0"
+          "roomId": "0c2661b7-5d8c-11ec-a2e3-ac1f6bba5385"
         }
       ]
     },
@@ -45070,7 +44965,7 @@
       ],
       "rooms": [
         {
-          "roomId": "dd8d7dc9-1bd4-11e1-98dd-001d608894f0"
+          "roomId": "0c2661b7-5d8c-11ec-a2e3-ac1f6bba5385"
         }
       ]
     },
@@ -45092,14 +44987,14 @@
       ],
       "rooms": [
         {
-          "roomId": "a72bdedf-1bcc-11e1-98dd-001d608894f0"
+          "roomId": "0c2661b7-5d8c-11ec-a2e3-ac1f6bba5385"
         }
       ]
     },
     {
       "date": "2026-12-03",
       "period": 3,
-      "buildingId": "0ae1878e-1532-11e1-a851-0024bed8d4e7",
+      "buildingId": "0ae1878c-1532-11e1-a851-0024bed8d4e7",
       "groups": [
         {
           "groupId": "bfcbff81-33f2-11f1-b9ef-f9763b56004d"
@@ -45114,14 +45009,14 @@
       ],
       "rooms": [
         {
-          "roomId": "75eacd5b-3323-11ed-a311-ba5fdf56e295"
+          "roomId": "89fc8adc-e8ff-11ef-b9ce-eb7659da2f72"
         }
       ]
     },
     {
       "date": "2026-12-03",
       "period": 3,
-      "buildingId": "0ae1878e-1532-11e1-a851-0024bed8d4e7",
+      "buildingId": "2f49fa4a-14b3-11e1-abee-6c626de26f31",
       "groups": [
         {
           "groupId": "cbf3e7f6-33f2-11f1-b9ef-f9763b56004d",
@@ -45137,14 +45032,14 @@
       ],
       "rooms": [
         {
-          "roomId": "03dd870d-ed2f-11ec-a304-b8a5a05981fc"
+          "roomId": "0c2661b7-5d8c-11ec-a2e3-ac1f6bba5385"
         }
       ]
     },
     {
       "date": "2026-12-03",
       "period": 3,
-      "buildingId": "0ae1878e-1532-11e1-a851-0024bed8d4e7",
+      "buildingId": "2f49fa4a-14b3-11e1-abee-6c626de26f31",
       "groups": [
         {
           "groupId": "cbf3e7f6-33f2-11f1-b9ef-f9763b56004d",
@@ -45160,14 +45055,14 @@
       ],
       "rooms": [
         {
-          "roomId": "e8f1bde1-331f-11ed-a311-ba5fdf56e295"
+          "roomId": "0c2661b7-5d8c-11ec-a2e3-ac1f6bba5385"
         }
       ]
     },
     {
       "date": "2026-12-03",
       "period": 3,
-      "buildingId": "0ae1878e-1532-11e1-a851-0024bed8d4e7",
+      "buildingId": "2f49fa4a-14b3-11e1-abee-6c626de26f31",
       "groups": [
         {
           "groupId": "e1adac5d-33f2-11f1-b9ef-f9763b56004d"
@@ -45182,7 +45077,7 @@
       ],
       "rooms": [
         {
-          "roomId": "bc262005-fdcf-11ec-a308-ff4b858cfd01"
+          "roomId": "0c2661b7-5d8c-11ec-a2e3-ac1f6bba5385"
         }
       ]
     },
@@ -45204,7 +45099,7 @@
       ],
       "rooms": [
         {
-          "roomId": "3199f5f6-9870-11e7-a8ac-00155d009401"
+          "roomId": "0c2661b7-5d8c-11ec-a2e3-ac1f6bba5385"
         }
       ]
     },
@@ -45226,7 +45121,7 @@
       ],
       "rooms": [
         {
-          "roomId": "dd8d7dcc-1bd4-11e1-98dd-001d608894f0"
+          "roomId": "0c2661b7-5d8c-11ec-a2e3-ac1f6bba5385"
         }
       ]
     },
@@ -45248,7 +45143,7 @@
       ],
       "rooms": [
         {
-          "roomId": "b0a6794f-9870-11e7-a8ac-00155d009401"
+          "roomId": "0c2661b7-5d8c-11ec-a2e3-ac1f6bba5385"
         }
       ]
     },
@@ -45270,7 +45165,7 @@
       ],
       "rooms": [
         {
-          "roomId": "dd8d7dce-1bd4-11e1-98dd-001d608894f0"
+          "roomId": "0c2661b7-5d8c-11ec-a2e3-ac1f6bba5385"
         }
       ]
     },
@@ -45292,7 +45187,7 @@
       ],
       "rooms": [
         {
-          "roomId": "cd9f7a53-9870-11e7-a8ac-00155d009401"
+          "roomId": "0c2661b7-5d8c-11ec-a2e3-ac1f6bba5385"
         }
       ]
     },
@@ -45315,7 +45210,7 @@
       ],
       "rooms": [
         {
-          "roomId": "dd8d7dd3-1bd4-11e1-98dd-001d608894f0"
+          "roomId": "0c2661b7-5d8c-11ec-a2e3-ac1f6bba5385"
         }
       ]
     },
@@ -45338,7 +45233,7 @@
       ],
       "rooms": [
         {
-          "roomId": "dd8d7dd2-1bd4-11e1-98dd-001d608894f0"
+          "roomId": "0c2661b7-5d8c-11ec-a2e3-ac1f6bba5385"
         }
       ]
     },
@@ -46549,7 +46444,7 @@
       ],
       "rooms": [
         {
-          "roomId": "dd8d7dce-1bd4-11e1-98dd-001d608894f0"
+          "roomId": "0c2661b7-5d8c-11ec-a2e3-ac1f6bba5385"
         }
       ]
     },
@@ -46572,7 +46467,7 @@
       ],
       "rooms": [
         {
-          "roomId": "dd8d7dd3-1bd4-11e1-98dd-001d608894f0"
+          "roomId": "0c2661b7-5d8c-11ec-a2e3-ac1f6bba5385"
         }
       ]
     },
@@ -46595,7 +46490,7 @@
       ],
       "rooms": [
         {
-          "roomId": "dd8d7dd2-1bd4-11e1-98dd-001d608894f0"
+          "roomId": "0c2661b7-5d8c-11ec-a2e3-ac1f6bba5385"
         }
       ]
     },
@@ -46617,7 +46512,7 @@
       ],
       "rooms": [
         {
-          "roomId": "dd8d7dcb-1bd4-11e1-98dd-001d608894f0"
+          "roomId": "0c2661b7-5d8c-11ec-a2e3-ac1f6bba5385"
         }
       ]
     },
@@ -46639,7 +46534,7 @@
       ],
       "rooms": [
         {
-          "roomId": "dd8d7dcf-1bd4-11e1-98dd-001d608894f0"
+          "roomId": "0c2661b7-5d8c-11ec-a2e3-ac1f6bba5385"
         }
       ]
     },
@@ -46661,7 +46556,7 @@
       ],
       "rooms": [
         {
-          "roomId": "3199f5f6-9870-11e7-a8ac-00155d009401"
+          "roomId": "0c2661b7-5d8c-11ec-a2e3-ac1f6bba5385"
         }
       ]
     },
@@ -46683,7 +46578,7 @@
       ],
       "rooms": [
         {
-          "roomId": "a72bdedb-1bcc-11e1-98dd-001d608894f0"
+          "roomId": "0c2661b7-5d8c-11ec-a2e3-ac1f6bba5385"
         }
       ]
     },
@@ -46705,7 +46600,7 @@
       ],
       "rooms": [
         {
-          "roomId": "a72bdede-1bcc-11e1-98dd-001d608894f0"
+          "roomId": "0c2661b7-5d8c-11ec-a2e3-ac1f6bba5385"
         }
       ]
     },
@@ -46727,7 +46622,7 @@
       ],
       "rooms": [
         {
-          "roomId": "a72bdedc-1bcc-11e1-98dd-001d608894f0"
+          "roomId": "0c2661b7-5d8c-11ec-a2e3-ac1f6bba5385"
         }
       ]
     },
@@ -46749,7 +46644,7 @@
       ],
       "rooms": [
         {
-          "roomId": "dd8d7dcd-1bd4-11e1-98dd-001d608894f0"
+          "roomId": "0c2661b7-5d8c-11ec-a2e3-ac1f6bba5385"
         }
       ]
     },
@@ -46771,7 +46666,7 @@
       ],
       "rooms": [
         {
-          "roomId": "c4a9f0c3-9870-11e7-a8ac-00155d009401"
+          "roomId": "0c2661b7-5d8c-11ec-a2e3-ac1f6bba5385"
         }
       ]
     },
@@ -46793,7 +46688,7 @@
       ],
       "rooms": [
         {
-          "roomId": "a72bdedf-1bcc-11e1-98dd-001d608894f0"
+          "roomId": "0c2661b7-5d8c-11ec-a2e3-ac1f6bba5385"
         }
       ]
     },
@@ -46815,14 +46710,14 @@
       ],
       "rooms": [
         {
-          "roomId": "dd8d7dca-1bd4-11e1-98dd-001d608894f0"
+          "roomId": "0c2661b7-5d8c-11ec-a2e3-ac1f6bba5385"
         }
       ]
     },
     {
       "date": "2026-12-03",
       "period": 4,
-      "buildingId": "2f49fa4a-14b3-11e1-abee-6c626de26f31",
+      "buildingId": "0ae1878c-1532-11e1-a851-0024bed8d4e7",
       "groups": [
         {
           "groupId": "e4500597-33f1-11f1-b9ef-f9763b56004d"
@@ -46837,7 +46732,7 @@
       ],
       "rooms": [
         {
-          "roomId": "dd8d7dbe-1bd4-11e1-98dd-001d608894f0"
+          "roomId": "89fc8adc-e8ff-11ef-b9ce-eb7659da2f72"
         }
       ]
     },
@@ -46859,7 +46754,7 @@
       ],
       "rooms": [
         {
-          "roomId": "e42d10b7-1aa4-11e1-b4b5-0024bed8d4e7"
+          "roomId": "0c2661b7-5d8c-11ec-a2e3-ac1f6bba5385"
         }
       ]
     },
@@ -46881,7 +46776,7 @@
       ],
       "rooms": [
         {
-          "roomId": "f76f4702-5bcd-11e2-a812-000e0ca43ba5"
+          "roomId": "0c2661b7-5d8c-11ec-a2e3-ac1f6bba5385"
         }
       ]
     },
@@ -46903,7 +46798,7 @@
       ],
       "rooms": [
         {
-          "roomId": "dd8d7dd0-1bd4-11e1-98dd-001d608894f0"
+          "roomId": "0c2661b7-5d8c-11ec-a2e3-ac1f6bba5385"
         }
       ]
     },
@@ -46925,7 +46820,7 @@
       ],
       "rooms": [
         {
-          "roomId": "dd8d7dc9-1bd4-11e1-98dd-001d608894f0"
+          "roomId": "0c2661b7-5d8c-11ec-a2e3-ac1f6bba5385"
         }
       ]
     },
@@ -46948,7 +46843,7 @@
       ],
       "rooms": [
         {
-          "roomId": "a439ddec-5711-11eb-a2cc-ac1f6bba5384"
+          "roomId": "0c2661b7-5d8c-11ec-a2e3-ac1f6bba5385"
         }
       ]
     },
@@ -46971,7 +46866,7 @@
       ],
       "rooms": [
         {
-          "roomId": "ad37152c-5711-11eb-a2cc-ac1f6bba5384"
+          "roomId": "0c2661b7-5d8c-11ec-a2e3-ac1f6bba5385"
         }
       ]
     },
@@ -46993,7 +46888,7 @@
       ],
       "rooms": [
         {
-          "roomId": "b0a6794f-9870-11e7-a8ac-00155d009401"
+          "roomId": "0c2661b7-5d8c-11ec-a2e3-ac1f6bba5385"
         }
       ]
     },
@@ -47015,7 +46910,7 @@
       ],
       "rooms": [
         {
-          "roomId": "dd8d7dc1-1bd4-11e1-98dd-001d608894f0"
+          "roomId": "0c2661b7-5d8c-11ec-a2e3-ac1f6bba5385"
         }
       ]
     },
@@ -47037,14 +46932,14 @@
       ],
       "rooms": [
         {
-          "roomId": "cd9f7a53-9870-11e7-a8ac-00155d009401"
+          "roomId": "0c2661b7-5d8c-11ec-a2e3-ac1f6bba5385"
         }
       ]
     },
     {
       "date": "2026-12-03",
       "period": 4,
-      "buildingId": "0ae1878e-1532-11e1-a851-0024bed8d4e7",
+      "buildingId": "0ae1878c-1532-11e1-a851-0024bed8d4e7",
       "groups": [
         {
           "groupId": "bfcbff81-33f2-11f1-b9ef-f9763b56004d"
@@ -47059,14 +46954,14 @@
       ],
       "rooms": [
         {
-          "roomId": "7c465b81-5713-11eb-a2cc-ac1f6bba5384"
+          "roomId": "89fc8adc-e8ff-11ef-b9ce-eb7659da2f72"
         }
       ]
     },
     {
       "date": "2026-12-03",
       "period": 4,
-      "buildingId": "0ae1878e-1532-11e1-a851-0024bed8d4e7",
+      "buildingId": "0ae1878c-1532-11e1-a851-0024bed8d4e7",
       "groups": [
         {
           "groupId": "cbf3e7f6-33f2-11f1-b9ef-f9763b56004d"
@@ -47081,14 +46976,14 @@
       ],
       "rooms": [
         {
-          "roomId": "75eacd5b-3323-11ed-a311-ba5fdf56e295"
+          "roomId": "89fc8adc-e8ff-11ef-b9ce-eb7659da2f72"
         }
       ]
     },
     {
       "date": "2026-12-03",
       "period": 4,
-      "buildingId": "0ae1878e-1532-11e1-a851-0024bed8d4e7",
+      "buildingId": "2f49fa4a-14b3-11e1-abee-6c626de26f31",
       "groups": [
         {
           "groupId": "e1adac5d-33f2-11f1-b9ef-f9763b56004d",
@@ -47104,14 +46999,14 @@
       ],
       "rooms": [
         {
-          "roomId": "e8f1bde1-331f-11ed-a311-ba5fdf56e295"
+          "roomId": "0c2661b7-5d8c-11ec-a2e3-ac1f6bba5385"
         }
       ]
     },
     {
       "date": "2026-12-03",
       "period": 4,
-      "buildingId": "0ae1878e-1532-11e1-a851-0024bed8d4e7",
+      "buildingId": "2f49fa4a-14b3-11e1-abee-6c626de26f31",
       "groups": [
         {
           "groupId": "e1adac5d-33f2-11f1-b9ef-f9763b56004d",
@@ -47127,7 +47022,7 @@
       ],
       "rooms": [
         {
-          "roomId": "03dd870d-ed2f-11ec-a304-b8a5a05981fc"
+          "roomId": "0c2661b7-5d8c-11ec-a2e3-ac1f6bba5385"
         }
       ]
     },
@@ -47149,7 +47044,7 @@
       ],
       "rooms": [
         {
-          "roomId": "b889d447-9870-11e7-a8ac-00155d009401"
+          "roomId": "0c2661b7-5d8c-11ec-a2e3-ac1f6bba5385"
         }
       ]
     },
@@ -47172,7 +47067,7 @@
       ],
       "rooms": [
         {
-          "roomId": "dd8d7dbf-1bd4-11e1-98dd-001d608894f0"
+          "roomId": "0c2661b7-5d8c-11ec-a2e3-ac1f6bba5385"
         }
       ]
     },
@@ -47195,7 +47090,7 @@
       ],
       "rooms": [
         {
-          "roomId": "9b87b92e-5711-11eb-a2cc-ac1f6bba5384"
+          "roomId": "0c2661b7-5d8c-11ec-a2e3-ac1f6bba5385"
         }
       ]
     },
@@ -47217,7 +47112,7 @@
       ],
       "rooms": [
         {
-          "roomId": "dd8d7dcc-1bd4-11e1-98dd-001d608894f0"
+          "roomId": "0c2661b7-5d8c-11ec-a2e3-ac1f6bba5385"
         }
       ]
     },
@@ -47239,7 +47134,7 @@
       ],
       "rooms": [
         {
-          "roomId": "a72bdedd-1bcc-11e1-98dd-001d608894f0"
+          "roomId": "0c2661b7-5d8c-11ec-a2e3-ac1f6bba5385"
         }
       ]
     },
@@ -47252,16 +47147,16 @@
           "groupId": "b3179a51-33ef-11f1-b9ef-f9763b56004d"
         }
       ],
-      "subjectId": "947ac591-2497-11e1-bceb-00e04d1e1a0d",
+      "subjectId": "947ac59c-2497-11e1-bceb-00e04d1e1a0d",
       "lessonTypeId": "c07b4180-3cb4-11e9-8909-00155d009401",
       "teachers": [
         {
-          "teacherId": "b16788e2-1f71-11e3-b1e9-00155d009402"
+          "teacherId": "8e9ca3d0-1b1f-11e1-80be-00167641f657"
         }
       ],
       "rooms": [
         {
-          "roomId": "a72bdee0-1bcc-11e1-98dd-001d608894f0"
+          "roomId": "0c2661b7-5d8c-11ec-a2e3-ac1f6bba5385"
         }
       ]
     },
@@ -48111,6 +48006,28 @@
       "buildingId": "2f49fa4a-14b3-11e1-abee-6c626de26f31",
       "groups": [
         {
+          "groupId": "e92210b5-33f0-11f1-b9ef-f9763b56004d"
+        }
+      ],
+      "subjectId": "3dbcddb4-2d3d-11ef-b9b4-9286ea3a15e0",
+      "lessonTypeId": "c07b4180-3cb4-11e9-8909-00155d009401",
+      "teachers": [
+        {
+          "teacherId": "37c52a7f-577f-11ee-b996-df0db400a523"
+        }
+      ],
+      "rooms": [
+        {
+          "roomId": "0c2661b7-5d8c-11ec-a2e3-ac1f6bba5385"
+        }
+      ]
+    },
+    {
+      "date": "2026-12-03",
+      "period": 5,
+      "buildingId": "2f49fa4a-14b3-11e1-abee-6c626de26f31",
+      "groups": [
+        {
           "groupId": "f72ce55d-33f0-11f1-b9ef-f9763b56004d"
         }
       ],
@@ -48123,7 +48040,7 @@
       ],
       "rooms": [
         {
-          "roomId": "dd8d7dd4-1bd4-11e1-98dd-001d608894f0"
+          "roomId": "0c2661b7-5d8c-11ec-a2e3-ac1f6bba5385"
         }
       ]
     },
@@ -48146,7 +48063,7 @@
       ],
       "rooms": [
         {
-          "roomId": "dd8d7dbf-1bd4-11e1-98dd-001d608894f0"
+          "roomId": "0c2661b7-5d8c-11ec-a2e3-ac1f6bba5385"
         }
       ]
     },
@@ -48169,14 +48086,14 @@
       ],
       "rooms": [
         {
-          "roomId": "9b87b92e-5711-11eb-a2cc-ac1f6bba5384"
+          "roomId": "0c2661b7-5d8c-11ec-a2e3-ac1f6bba5385"
         }
       ]
     },
     {
       "date": "2026-12-03",
       "period": 5,
-      "buildingId": "2f49fa4a-14b3-11e1-abee-6c626de26f31",
+      "buildingId": "0ae1878c-1532-11e1-a851-0024bed8d4e7",
       "groups": [
         {
           "groupId": "3f569b83-33f1-11f1-b9ef-f9763b56004d"
@@ -48191,7 +48108,29 @@
       ],
       "rooms": [
         {
-          "roomId": "dd8d7dbe-1bd4-11e1-98dd-001d608894f0"
+          "roomId": "89fc8adc-e8ff-11ef-b9ce-eb7659da2f72"
+        }
+      ]
+    },
+    {
+      "date": "2026-12-03",
+      "period": 5,
+      "buildingId": "2f49fa4a-14b3-11e1-abee-6c626de26f31",
+      "groups": [
+        {
+          "groupId": "8f5ba157-33f1-11f1-b9ef-f9763b56004d"
+        }
+      ],
+      "subjectId": "947ac59c-2497-11e1-bceb-00e04d1e1a0d",
+      "lessonTypeId": "c07b4180-3cb4-11e9-8909-00155d009401",
+      "teachers": [
+        {
+          "teacherId": "a8992c12-9a6a-11e6-b35e-00155d009401"
+        }
+      ],
+      "rooms": [
+        {
+          "roomId": "0c2661b7-5d8c-11ec-a2e3-ac1f6bba5385"
         }
       ]
     },
@@ -48204,16 +48143,16 @@
           "groupId": "9c9f07e8-33f1-11f1-b9ef-f9763b56004d"
         }
       ],
-      "subjectId": "947ac591-2497-11e1-bceb-00e04d1e1a0d",
+      "subjectId": "947ac597-2497-11e1-bceb-00e04d1e1a0d",
       "lessonTypeId": "c07b4180-3cb4-11e9-8909-00155d009401",
       "teachers": [
         {
-          "teacherId": "b16788e2-1f71-11e3-b1e9-00155d009402"
+          "teacherId": "f17fe484-c921-11f1-ba08-fab7eb0190b8"
         }
       ],
       "rooms": [
         {
-          "roomId": "a72bdee0-1bcc-11e1-98dd-001d608894f0"
+          "roomId": "0c2661b7-5d8c-11ec-a2e3-ac1f6bba5385"
         }
       ]
     },
@@ -48235,7 +48174,7 @@
       ],
       "rooms": [
         {
-          "roomId": "59214a55-76fd-11ef-b9bc-985d77e5752f"
+          "roomId": "0c2661b7-5d8c-11ec-a2e3-ac1f6bba5385"
         }
       ]
     },
@@ -48257,7 +48196,7 @@
       ],
       "rooms": [
         {
-          "roomId": "a72bdedb-1bcc-11e1-98dd-001d608894f0"
+          "roomId": "0c2661b7-5d8c-11ec-a2e3-ac1f6bba5385"
         }
       ]
     },
@@ -48279,7 +48218,7 @@
       ],
       "rooms": [
         {
-          "roomId": "b889d447-9870-11e7-a8ac-00155d009401"
+          "roomId": "0c2661b7-5d8c-11ec-a2e3-ac1f6bba5385"
         }
       ]
     },
@@ -48301,7 +48240,7 @@
       ],
       "rooms": [
         {
-          "roomId": "b0a6794f-9870-11e7-a8ac-00155d009401"
+          "roomId": "0c2661b7-5d8c-11ec-a2e3-ac1f6bba5385"
         }
       ]
     },
@@ -49148,6 +49087,28 @@
       "buildingId": "2f49fa4a-14b3-11e1-abee-6c626de26f31",
       "groups": [
         {
+          "groupId": "e92210b5-33f0-11f1-b9ef-f9763b56004d"
+        }
+      ],
+      "subjectId": "947ac594-2497-11e1-bceb-00e04d1e1a0d",
+      "lessonTypeId": "c07b4180-3cb4-11e9-8909-00155d009401",
+      "teachers": [
+        {
+          "teacherId": "b332e15f-d8d5-11e8-a162-00155d009401"
+        }
+      ],
+      "rooms": [
+        {
+          "roomId": "0c2661b7-5d8c-11ec-a2e3-ac1f6bba5385"
+        }
+      ]
+    },
+    {
+      "date": "2026-12-03",
+      "period": 6,
+      "buildingId": "2f49fa4a-14b3-11e1-abee-6c626de26f31",
+      "groups": [
+        {
           "groupId": "60992786-33f2-11f1-b9ef-f9763b56004d"
         }
       ],
@@ -49160,7 +49121,7 @@
       ],
       "rooms": [
         {
-          "roomId": "a72bdedc-1bcc-11e1-98dd-001d608894f0"
+          "roomId": "0c2661b7-5d8c-11ec-a2e3-ac1f6bba5385"
         }
       ]
     },
@@ -49182,7 +49143,7 @@
       ],
       "rooms": [
         {
-          "roomId": "dd8d7dca-1bd4-11e1-98dd-001d608894f0"
+          "roomId": "0c2661b7-5d8c-11ec-a2e3-ac1f6bba5385"
         }
       ]
     },
@@ -49190,6 +49151,28 @@
       "date": "2026-12-03",
       "period": 6,
       "buildingId": "2f49fa4a-14b3-11e1-abee-6c626de26f31",
+      "groups": [
+        {
+          "groupId": "b98a3142-33f2-11f1-b9ef-f9763b56004d"
+        }
+      ],
+      "subjectId": "947ac597-2497-11e1-bceb-00e04d1e1a0d",
+      "lessonTypeId": "c07b4180-3cb4-11e9-8909-00155d009401",
+      "teachers": [
+        {
+          "teacherId": "38969a6e-1b21-11e1-b018-0021856c2fb8"
+        }
+      ],
+      "rooms": [
+        {
+          "roomId": "0c2661b7-5d8c-11ec-a2e3-ac1f6bba5385"
+        }
+      ]
+    },
+    {
+      "date": "2026-12-03",
+      "period": 6,
+      "buildingId": "0ae1878c-1532-11e1-a851-0024bed8d4e7",
       "groups": [
         {
           "groupId": "236b8a07-33f2-11f1-b9ef-f9763b56004d"
@@ -49204,7 +49187,7 @@
       ],
       "rooms": [
         {
-          "roomId": "dd8d7dbe-1bd4-11e1-98dd-001d608894f0"
+          "roomId": "89fc8adc-e8ff-11ef-b9ce-eb7659da2f72"
         }
       ]
     },
@@ -49601,6 +49584,28 @@
       "teachers": [
         {
           "teacherId": "56fcac81-70d0-11e6-8db1-00155d009401"
+        }
+      ],
+      "rooms": [
+        {
+          "roomId": "0c2661b7-5d8c-11ec-a2e3-ac1f6bba5385"
+        }
+      ]
+    },
+    {
+      "date": "2026-12-03",
+      "period": 7,
+      "buildingId": "2f49fa4a-14b3-11e1-abee-6c626de26f31",
+      "groups": [
+        {
+          "groupId": "b98a3142-33f2-11f1-b9ef-f9763b56004d"
+        }
+      ],
+      "subjectId": "f99c907c-1533-11e1-a851-0024bed8d4e7",
+      "lessonTypeId": "c07b4180-3cb4-11e9-8909-00155d009401",
+      "teachers": [
+        {
+          "teacherId": "4475e52d-47e2-11ee-b991-f70bcbf7a02d"
         }
       ],
       "rooms": [
@@ -51299,7 +51304,7 @@
       ],
       "rooms": [
         {
-          "roomId": "c4a9f0c3-9870-11e7-a8ac-00155d009401"
+          "roomId": "a72bdee0-1bcc-11e1-98dd-001d608894f0"
         }
       ]
     },
@@ -52929,7 +52934,7 @@
       ],
       "rooms": [
         {
-          "roomId": "b0a6794f-9870-11e7-a8ac-00155d009401"
+          "roomId": "a72bdee0-1bcc-11e1-98dd-001d608894f0"
         }
       ]
     },
@@ -53008,16 +53013,16 @@
           "groupId": "56887fbb-33f1-11f1-b9ef-f9763b56004d"
         }
       ],
-      "subjectId": "f99c907c-1533-11e1-a851-0024bed8d4e7",
-      "lessonTypeId": "c07b4180-3cb4-11e9-8909-00155d009401",
+      "subjectId": "947ac599-2497-11e1-bceb-00e04d1e1a0d",
+      "lessonTypeId": "d017aad2-330c-4419-8164-a8d71f4010fd",
       "teachers": [
         {
-          "teacherId": "fe5677c6-1b1b-11e1-80be-00167641f657"
+          "teacherId": "8fa40d3c-d916-11e9-8c33-00155d009401"
         }
       ],
       "rooms": [
         {
-          "roomId": "dd8d7dd0-1bd4-11e1-98dd-001d608894f0"
+          "roomId": "f76f4702-5bcd-11e2-a812-000e0ca43ba5"
         }
       ]
     },
@@ -53098,16 +53103,16 @@
           "groupId": "8f5ba157-33f1-11f1-b9ef-f9763b56004d"
         }
       ],
-      "subjectId": "947ac591-2497-11e1-bceb-00e04d1e1a0d",
+      "subjectId": "f99c907c-1533-11e1-a851-0024bed8d4e7",
       "lessonTypeId": "c07b4180-3cb4-11e9-8909-00155d009401",
       "teachers": [
         {
-          "teacherId": "b16788e2-1f71-11e3-b1e9-00155d009402"
+          "teacherId": "fe5677c6-1b1b-11e1-80be-00167641f657"
         }
       ],
       "rooms": [
         {
-          "roomId": "a72bdee0-1bcc-11e1-98dd-001d608894f0"
+          "roomId": "dd8d7dd0-1bd4-11e1-98dd-001d608894f0"
         }
       ]
     },
@@ -55372,11 +55377,11 @@
           "groupId": "9c9f07e8-33f1-11f1-b9ef-f9763b56004d"
         }
       ],
-      "subjectId": "947ac591-2497-11e1-bceb-00e04d1e1a0d",
+      "subjectId": "947ac59c-2497-11e1-bceb-00e04d1e1a0d",
       "lessonTypeId": "c07b4180-3cb4-11e9-8909-00155d009401",
       "teachers": [
         {
-          "teacherId": "b16788e2-1f71-11e3-b1e9-00155d009402"
+          "teacherId": "3e11b17b-93a6-11f0-b9e2-c1e4e9e66a38"
         }
       ],
       "rooms": [
@@ -57546,7 +57551,7 @@
       ],
       "rooms": [
         {
-          "roomId": "dd8d7dd0-1bd4-11e1-98dd-001d608894f0"
+          "roomId": "a72bdee0-1bcc-11e1-98dd-001d608894f0"
         }
       ]
     },
@@ -58623,7 +58628,7 @@
       ],
       "rooms": [
         {
-          "roomId": "dd8d7dcf-1bd4-11e1-98dd-001d608894f0"
+          "roomId": "a72bdee0-1bcc-11e1-98dd-001d608894f0"
         }
       ]
     },
