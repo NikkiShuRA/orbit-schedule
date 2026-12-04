@@ -24,7 +24,7 @@
       "name": "API расписания СПК",
       "url": "https://surpk.ru/api/schedule"
     },
-    "retrievedAt": "2026-12-04T14:54:24+05:00"
+    "retrievedAt": "2026-12-04T15:14:22+05:00"
   },
   "buildings": [
     {
@@ -1837,6 +1837,10 @@
     {
       "id": "fdbc2d7e-f1ce-11f0-b9e5-80550b2059df",
       "name": "Будко Дарья Игоревна"
+    },
+    {
+      "id": "5011d08d-b0cd-11f1-b9ff-ce200e03d037",
+      "name": "Букас Михаил Юрьевич"
     },
     {
       "id": "b332e15f-d8d5-11e8-a162-00155d009401",
@@ -27815,7 +27819,7 @@
       "lessonTypeId": "d017aad2-330c-4419-8164-a8d71f4010fd",
       "teachers": [
         {
-          "teacherId": "c1d6ef22-8ff7-11ed-a317-d12e07f52209"
+          "teacherId": "5011d08d-b0cd-11f1-b9ff-ce200e03d037"
         }
       ],
       "rooms": [
@@ -30075,7 +30079,7 @@
       "lessonTypeId": "d017aad2-330c-4419-8164-a8d71f4010fd",
       "teachers": [
         {
-          "teacherId": "c1d6ef22-8ff7-11ed-a317-d12e07f52209"
+          "teacherId": "5011d08d-b0cd-11f1-b9ff-ce200e03d037"
         }
       ],
       "rooms": [
@@ -32627,7 +32631,7 @@
       "lessonTypeId": "d017aad2-330c-4419-8164-a8d71f4010fd",
       "teachers": [
         {
-          "teacherId": "c1d6ef22-8ff7-11ed-a317-d12e07f52209"
+          "teacherId": "5011d08d-b0cd-11f1-b9ff-ce200e03d037"
         }
       ],
       "rooms": [
@@ -34910,7 +34914,7 @@
       "lessonTypeId": "d017aad2-330c-4419-8164-a8d71f4010fd",
       "teachers": [
         {
-          "teacherId": "c1d6ef22-8ff7-11ed-a317-d12e07f52209"
+          "teacherId": "5011d08d-b0cd-11f1-b9ff-ce200e03d037"
         }
       ],
       "rooms": [
@@ -36546,7 +36550,7 @@
       "lessonTypeId": "d017aad2-330c-4419-8164-a8d71f4010fd",
       "teachers": [
         {
-          "teacherId": "c1d6ef22-8ff7-11ed-a317-d12e07f52209"
+          "teacherId": "5011d08d-b0cd-11f1-b9ff-ce200e03d037"
         }
       ],
       "rooms": [
@@ -37716,7 +37720,7 @@
       "lessonTypeId": "d017aad2-330c-4419-8164-a8d71f4010fd",
       "teachers": [
         {
-          "teacherId": "c1d6ef22-8ff7-11ed-a317-d12e07f52209"
+          "teacherId": "5011d08d-b0cd-11f1-b9ff-ce200e03d037"
         }
       ],
       "rooms": [
@@ -39541,7 +39545,7 @@
       "lessonTypeId": "d017aad2-330c-4419-8164-a8d71f4010fd",
       "teachers": [
         {
-          "teacherId": "c1d6ef22-8ff7-11ed-a317-d12e07f52209"
+          "teacherId": "5011d08d-b0cd-11f1-b9ff-ce200e03d037"
         }
       ],
       "rooms": [
@@ -41579,7 +41583,7 @@
       "lessonTypeId": "d017aad2-330c-4419-8164-a8d71f4010fd",
       "teachers": [
         {
-          "teacherId": "c1d6ef22-8ff7-11ed-a317-d12e07f52209"
+          "teacherId": "5011d08d-b0cd-11f1-b9ff-ce200e03d037"
         }
       ],
       "rooms": [
@@ -43906,7 +43910,7 @@
       "lessonTypeId": "d017aad2-330c-4419-8164-a8d71f4010fd",
       "teachers": [
         {
-          "teacherId": "c1d6ef22-8ff7-11ed-a317-d12e07f52209"
+          "teacherId": "5011d08d-b0cd-11f1-b9ff-ce200e03d037"
         }
       ],
       "rooms": [
@@ -45963,7 +45967,7 @@
       "lessonTypeId": "d017aad2-330c-4419-8164-a8d71f4010fd",
       "teachers": [
         {
-          "teacherId": "c1d6ef22-8ff7-11ed-a317-d12e07f52209"
+          "teacherId": "5011d08d-b0cd-11f1-b9ff-ce200e03d037"
         }
       ],
       "rooms": [
@@ -47602,7 +47606,7 @@
       "lessonTypeId": "d017aad2-330c-4419-8164-a8d71f4010fd",
       "teachers": [
         {
-          "teacherId": "c1d6ef22-8ff7-11ed-a317-d12e07f52209"
+          "teacherId": "5011d08d-b0cd-11f1-b9ff-ce200e03d037"
         }
       ],
       "rooms": [
@@ -48796,7 +48800,7 @@
       "lessonTypeId": "d017aad2-330c-4419-8164-a8d71f4010fd",
       "teachers": [
         {
-          "teacherId": "c1d6ef22-8ff7-11ed-a317-d12e07f52209"
+          "teacherId": "5011d08d-b0cd-11f1-b9ff-ce200e03d037"
         }
       ],
       "rooms": [
@@ -56826,7 +56830,7 @@
         }
       ],
       "subjectId": "f3d75267-99e1-11ec-a2ec-ac1f6bba5385",
-      "lessonTypeId": "c07b4180-3cb4-11e9-8909-00155d009401",
+      "lessonTypeId": "0c0f840a-69ee-11eb-a2ce-ac1f6bba5385",
       "teachers": [
         {
           "teacherId": "38969a7d-1b21-11e1-b018-0021856c2fb8"
@@ -56834,7 +56838,7 @@
       ],
       "rooms": [
         {
-          "roomId": "3a6aecb1-1bef-11e1-801c-001d608894f0"
+          "roomId": "4cd8e885-7981-11eb-a2cf-ac1f6bba5385"
         }
       ]
     },
@@ -60859,7 +60863,7 @@
       "lessonTypeId": "d017aad2-330c-4419-8164-a8d71f4010fd",
       "teachers": [
         {
-          "teacherId": "c1d6ef22-8ff7-11ed-a317-d12e07f52209"
+          "teacherId": "5011d08d-b0cd-11f1-b9ff-ce200e03d037"
         }
       ],
       "rooms": [
@@ -61283,7 +61287,7 @@
       "lessonTypeId": "d017aad2-330c-4419-8164-a8d71f4010fd",
       "teachers": [
         {
-          "teacherId": "c1d6ef22-8ff7-11ed-a317-d12e07f52209"
+          "teacherId": "5011d08d-b0cd-11f1-b9ff-ce200e03d037"
         }
       ],
       "rooms": [
@@ -61750,7 +61754,7 @@
       "lessonTypeId": "d017aad2-330c-4419-8164-a8d71f4010fd",
       "teachers": [
         {
-          "teacherId": "c1d6ef22-8ff7-11ed-a317-d12e07f52209"
+          "teacherId": "5011d08d-b0cd-11f1-b9ff-ce200e03d037"
         }
       ],
       "rooms": [
@@ -62064,7 +62068,7 @@
       "lessonTypeId": "d017aad2-330c-4419-8164-a8d71f4010fd",
       "teachers": [
         {
-          "teacherId": "c1d6ef22-8ff7-11ed-a317-d12e07f52209"
+          "teacherId": "5011d08d-b0cd-11f1-b9ff-ce200e03d037"
         }
       ],
       "rooms": [
@@ -62334,7 +62338,7 @@
       "lessonTypeId": "d017aad2-330c-4419-8164-a8d71f4010fd",
       "teachers": [
         {
-          "teacherId": "c1d6ef22-8ff7-11ed-a317-d12e07f52209"
+          "teacherId": "5011d08d-b0cd-11f1-b9ff-ce200e03d037"
         }
       ],
       "rooms": [
@@ -62757,7 +62761,7 @@
       "lessonTypeId": "d017aad2-330c-4419-8164-a8d71f4010fd",
       "teachers": [
         {
-          "teacherId": "c1d6ef22-8ff7-11ed-a317-d12e07f52209"
+          "teacherId": "5011d08d-b0cd-11f1-b9ff-ce200e03d037"
         }
       ],
       "rooms": [
