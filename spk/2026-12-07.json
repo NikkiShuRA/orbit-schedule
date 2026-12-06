@@ -24,7 +24,7 @@
       "name": "API расписания СПК",
       "url": "https://surpk.ru/api/schedule"
     },
-    "retrievedAt": "2026-12-06T12:44:31+05:00"
+    "retrievedAt": "2026-12-06T16:04:29+05:00"
   },
   "buildings": [
     {
@@ -4820,7 +4820,7 @@
       ],
       "rooms": [
         {
-          "roomId": "a72bdede-1bcc-11e1-98dd-001d608894f0"
+          "roomId": "a72bdedf-1bcc-11e1-98dd-001d608894f0"
         }
       ]
     },
@@ -6584,7 +6584,7 @@
       ],
       "rooms": [
         {
-          "roomId": "e42d10b7-1aa4-11e1-b4b5-0024bed8d4e7"
+          "roomId": "a72bdedf-1bcc-11e1-98dd-001d608894f0"
         }
       ]
     },
@@ -6641,16 +6641,16 @@
           "groupId": "763488b3-33f1-11f1-b9ef-f9763b56004d"
         }
       ],
-      "subjectId": "947ac594-2497-11e1-bceb-00e04d1e1a0d",
+      "subjectId": "947ac59c-2497-11e1-bceb-00e04d1e1a0d",
       "lessonTypeId": "c07b4180-3cb4-11e9-8909-00155d009401",
       "teachers": [
         {
-          "teacherId": "3b7fe915-84b1-11f0-b9e0-cdddda25acbf"
+          "teacherId": "a8992c12-9a6a-11e6-b35e-00155d009401"
         }
       ],
       "rooms": [
         {
-          "roomId": "a72bdedd-1bcc-11e1-98dd-001d608894f0"
+          "roomId": "dd8d7dcf-1bd4-11e1-98dd-001d608894f0"
         }
       ]
     },
@@ -7287,16 +7287,16 @@
           "groupId": "b3179a51-33ef-11f1-b9ef-f9763b56004d"
         }
       ],
-      "subjectId": "f99c907b-1533-11e1-a851-0024bed8d4e7",
+      "subjectId": "947ac594-2497-11e1-bceb-00e04d1e1a0d",
       "lessonTypeId": "c07b4180-3cb4-11e9-8909-00155d009401",
       "teachers": [
         {
-          "teacherId": "2846dded-ec24-11ea-a2ba-ac1f6bba5384"
+          "teacherId": "3b7fe915-84b1-11f0-b9e0-cdddda25acbf"
         }
       ],
       "rooms": [
         {
-          "roomId": "a72bdedf-1bcc-11e1-98dd-001d608894f0"
+          "roomId": "a72bdedd-1bcc-11e1-98dd-001d608894f0"
         }
       ]
     },
@@ -9119,16 +9119,16 @@
           "groupId": "9c9f07e8-33f1-11f1-b9ef-f9763b56004d"
         }
       ],
-      "subjectId": "947ac591-2497-11e1-bceb-00e04d1e1a0d",
+      "subjectId": "c125603f-8b9c-11e2-ab03-00155d009401",
       "lessonTypeId": "c07b4180-3cb4-11e9-8909-00155d009401",
       "teachers": [
         {
-          "teacherId": "2846dded-ec24-11ea-a2ba-ac1f6bba5384"
+          "teacherId": "bf99fad5-694b-11ef-b9b9-aa2fb2d7d981"
         }
       ],
       "rooms": [
         {
-          "roomId": "a72bdedf-1bcc-11e1-98dd-001d608894f0"
+          "roomId": "dd8d7dbe-1bd4-11e1-98dd-001d608894f0"
         }
       ]
     },
@@ -9440,7 +9440,7 @@
       ],
       "rooms": [
         {
-          "roomId": "dd8d7dbe-1bd4-11e1-98dd-001d608894f0"
+          "roomId": "a72bdedf-1bcc-11e1-98dd-001d608894f0"
         }
       ]
     },
@@ -11068,7 +11068,7 @@
       ],
       "rooms": [
         {
-          "roomId": "a72bdede-1bcc-11e1-98dd-001d608894f0"
+          "roomId": "a72bdedf-1bcc-11e1-98dd-001d608894f0"
         }
       ]
     },
@@ -13531,7 +13531,7 @@
       ],
       "rooms": [
         {
-          "roomId": "a72bdede-1bcc-11e1-98dd-001d608894f0"
+          "roomId": "a72bdedf-1bcc-11e1-98dd-001d608894f0"
         }
       ]
     },
