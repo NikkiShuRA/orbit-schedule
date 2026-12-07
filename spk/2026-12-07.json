@@ -24,7 +24,7 @@
       "name": "API расписания СПК",
       "url": "https://surpk.ru/api/schedule"
     },
-    "retrievedAt": "2026-12-07T09:04:23+05:00"
+    "retrievedAt": "2026-12-07T09:44:27+05:00"
   },
   "buildings": [
     {
@@ -1690,10 +1690,6 @@
     {
       "id": "b16788e2-1f71-11e3-b1e9-00155d009402",
       "name": "Акбашева Залина Гарабиевна"
-    },
-    {
-      "id": "477d28c3-78ac-11e5-889c-00155d009401",
-      "name": "Алиев Дилшод Сангинович"
     },
     {
       "id": "bc98c0bc-20f0-11ec-a2db-ac1f6bba5385",
@@ -47665,7 +47661,7 @@
       "lessonTypeId": "c07b4180-3cb4-11e9-8909-00155d009401",
       "teachers": [
         {
-          "teacherId": "477d28c3-78ac-11e5-889c-00155d009401"
+          "teacherId": "d912ae7d-1b1d-11e1-b018-0021856c2fb8"
         }
       ],
       "rooms": [
@@ -54093,7 +54089,7 @@
       "lessonTypeId": "c07b4180-3cb4-11e9-8909-00155d009401",
       "teachers": [
         {
-          "teacherId": "477d28c3-78ac-11e5-889c-00155d009401"
+          "teacherId": "d912ae7d-1b1d-11e1-b018-0021856c2fb8"
         }
       ],
       "rooms": [
