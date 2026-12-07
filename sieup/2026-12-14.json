@@ -1,0 +1,2819 @@
+{
+  "standardVersion": "0.2.0",
+  "institution": {
+    "id": "sieup",
+    "name": "Сургутский институт экономики, управления и права",
+    "shortName": "СИЭУиП",
+    "timeZone": "Asia/Yekaterinburg"
+  },
+  "publication": {
+    "period": {
+      "start": "2026-12-14",
+      "end": "2026-12-20"
+    },
+    "coverage": {
+      "buildingIds": [
+        "7b6c3e68-2ccf-11ec-ae94-38d547e01962"
+      ]
+    }
+  },
+  "provenance": {
+    "connector": {
+      "name": "sieup",
+      "version": "0.1.0"
+    },
+    "source": {
+      "name": "API расписания СИЭУиП",
+      "url": "https://timetable.sielom.ru/api"
+    },
+    "retrievedAt": "2026-12-07T20:14:30+05:00",
+    "sourceRevision": "1"
+  },
+  "buildings": [
+    {
+      "id": "34bd9f63-29ef-11ed-9f7d-9c38bb4ee605",
+      "name": "Пыть-Ях",
+      "shortName": "Пыть-Ях"
+    },
+    {
+      "id": "7b6c3e66-2ccf-11ec-ae94-38d547e01962",
+      "name": "№1, Маяковского 16/1",
+      "shortName": "№1,"
+    },
+    {
+      "id": "7b6c3e67-2ccf-11ec-ae94-38d547e01962",
+      "name": "№2, Рабочая 43/1",
+      "shortName": "№2,"
+    },
+    {
+      "id": "7b6c3e68-2ccf-11ec-ae94-38d547e01962",
+      "name": "№3, Захарова, 12",
+      "shortName": "№3,"
+    },
+    {
+      "id": "7b6c3e69-2ccf-11ec-ae94-38d547e01962",
+      "name": "№5, Мелик-Карамова 18/1",
+      "shortName": "№5,"
+    },
+    {
+      "id": "7c913ff4-5aa6-11ee-9f9b-d3981511749e",
+      "name": "№6, 50 лет ВЛКСМ 3/2",
+      "shortName": "№6,"
+    },
+    {
+      "id": "2b807ff8-81a9-11f0-9fba-e029e7085e0b",
+      "name": "№7, Пролетарский,3",
+      "shortName": "№7,"
+    }
+  ],
+  "rooms": [
+    {
+      "id": "cdc436f4-3882-11ec-bb95-3cecef1f6e0d",
+      "name": "Каб. 2 (Захарова)",
+      "code": "З-2"
+    },
+    {
+      "id": "deae2dc9-3882-11ec-bb95-3cecef1f6e0d",
+      "name": "Каб. 4 (Захарова)",
+      "code": "З-4"
+    },
+    {
+      "id": "e5e160dc-3882-11ec-bb95-3cecef1f6e0d",
+      "name": "Каб. 5 (Захарова)",
+      "code": "З-5"
+    },
+    {
+      "id": "edc02579-3882-11ec-bb95-3cecef1f6e0d",
+      "name": "Каб. 7 (Захарова)",
+      "code": "З-7"
+    },
+    {
+      "id": "f514a612-3882-11ec-bb95-3cecef1f6e0d",
+      "name": "Каб. 7/1 (Захарова)",
+      "code": "З-7/1"
+    },
+    {
+      "id": "fd05ef5e-3882-11ec-bb95-3cecef1f6e0d",
+      "name": "Каб. 9 (Захарова)",
+      "code": "З-9"
+    }
+  ],
+  "groups": [
+    {
+      "id": "11c9937d-52f2-11ef-9fad-c83e5018f936",
+      "name": "БД-24/9",
+      "course": 3,
+      "buildingId": "7b6c3e68-2ccf-11ec-ae94-38d547e01962"
+    },
+    {
+      "id": "0c7bfabd-7106-11f0-9fba-e029e7085e0b",
+      "name": "БД-25/9",
+      "course": 2,
+      "buildingId": "7b6c3e68-2ccf-11ec-ae94-38d547e01962"
+    },
+    {
+      "id": "14b96542-8dbf-11f1-9fc4-ef73f68b58da",
+      "name": "БД-26/9",
+      "course": 1,
+      "buildingId": "7b6c3e68-2ccf-11ec-ae94-38d547e01962"
+    },
+    {
+      "id": "11bffc10-52fd-11ef-9fad-c83e5018f936",
+      "name": "БУ-24/9",
+      "course": 3,
+      "buildingId": "7b6c3e68-2ccf-11ec-ae94-38d547e01962"
+    },
+    {
+      "id": "d1664d80-7105-11f0-9fba-e029e7085e0b",
+      "name": "БУ-25/9",
+      "course": 2,
+      "buildingId": "7b6c3e68-2ccf-11ec-ae94-38d547e01962"
+    },
+    {
+      "id": "4a833e44-8dbf-11f1-9fc4-ef73f68b58da",
+      "name": "БУ-26/11",
+      "course": 1,
+      "buildingId": "7b6c3e68-2ccf-11ec-ae94-38d547e01962"
+    },
+    {
+      "id": "2ce37782-8dbf-11f1-9fc4-ef73f68b58da",
+      "name": "БУ-26/9",
+      "course": 1,
+      "buildingId": "7b6c3e68-2ccf-11ec-ae94-38d547e01962"
+    }
+  ],
+  "teachers": [
+    {
+      "id": "ad1f4b77-3bf1-11ed-9f7d-9c38bb4ee605",
+      "name": "Бессмертный Андрей Витальевич",
+      "shortName": "Бессмертный А.В."
+    },
+    {
+      "id": "5f7d6911-2b1b-11e7-ab4f-10bef5a75610",
+      "name": "Волкова Алевтина Владимировна",
+      "shortName": "Волкова А.В."
+    },
+    {
+      "id": "74f9de8d-6a86-11ef-9faf-87666456e027",
+      "name": "Волчкова Галина Васильевна",
+      "shortName": "Волчкова Г.В."
+    },
+    {
+      "id": "122c7661-f073-11ec-bba7-3cecef1f6e0c",
+      "name": "Ворик Алена Владимировна",
+      "shortName": "Ворик А.В."
+    },
+    {
+      "id": "fb0b9eff-ee49-11e9-abb9-10bef5a75610",
+      "name": "Зарафетдинова Эльвира Рамиловна",
+      "shortName": "Зарафетдинова Э.Р."
+    },
+    {
+      "id": "3e15cb6e-5dcd-11ee-9f9b-d3981511749e",
+      "name": "Казанцев Илья Александрович",
+      "shortName": "Казанцев И.А."
+    },
+    {
+      "id": "110ee5c9-adc0-11f1-9fc6-8ba5f098a625",
+      "name": "Каспир Ирина Сергеевна",
+      "shortName": "Каспир И.С."
+    },
+    {
+      "id": "dd8d4081-87e2-11f0-9fba-e029e7085e0b",
+      "name": "Ковальская Марина Владимировна",
+      "shortName": "Ковальская М.В."
+    },
+    {
+      "id": "5a6707ed-8fa2-11f0-9fba-e029e7085e0b",
+      "name": "Крапивкина Татьяна Сергеевна",
+      "shortName": "Крапивкина Т.С."
+    },
+    {
+      "id": "fdf946ed-83d8-11e7-ab58-10bef5a75610",
+      "name": "Мартьянов Владимир Сергеевич",
+      "shortName": "Мартьянов В.С."
+    },
+    {
+      "id": "fdf946ef-83d8-11e7-ab58-10bef5a75610",
+      "name": "Осит Олеся Александровна",
+      "shortName": "Осит О.А."
+    },
+    {
+      "id": "9a9dbf04-2fc9-11ec-ae98-38d547e01962",
+      "name": "Пелевин Дмитрий Николаевич",
+      "shortName": "Пелевин Д.Н."
+    },
+    {
+      "id": "b0d5df4d-6a87-11ef-9faf-87666456e027",
+      "name": "Петунина Ольга Федоровна",
+      "shortName": "Петунина О.Ф."
+    },
+    {
+      "id": "e21781f2-ba1f-11eb-adce-10bef5a75610",
+      "name": "Руссо Наталья Викторовна",
+      "shortName": "Руссо Н.В."
+    },
+    {
+      "id": "a2c99c18-a536-11f1-9fc6-8ba5f098a625",
+      "name": "Таштимирова Диана Артуровна",
+      "shortName": "Таштимирова Д.А."
+    },
+    {
+      "id": "4bb5bafe-7fa2-11ee-9f9b-d3981511749e",
+      "name": "Телушкина Дарья Михайловна",
+      "shortName": "Телушкина Д.М."
+    },
+    {
+      "id": "9a9dbf0a-2fc9-11ec-ae98-38d547e01962",
+      "name": "Фролова Анастасия Сергеевна",
+      "shortName": "Фролова А.С."
+    }
+  ],
+  "subjects": [
+    {
+      "id": "6decdad6-6156-11e7-ab52-10bef5a75610",
+      "name": "Анализ финансово-хозяйственной деятельности",
+      "shortName": "АФХД"
+    },
+    {
+      "id": "ff9817d9-60a1-11e7-ab52-10bef5a75610",
+      "name": "Безопасность жизнедеятельности",
+      "shortName": "БЖД"
+    },
+    {
+      "id": "22f16f50-9147-11e7-ab58-10bef5a75610",
+      "name": "Биология",
+      "shortName": "Биология"
+    },
+    {
+      "id": "6decdad4-6156-11e7-ab52-10bef5a75610",
+      "name": "Бухгалтерский учет",
+      "shortName": "Бух. учет"
+    },
+    {
+      "id": "ff9817ee-60a1-11e7-ab52-10bef5a75610",
+      "name": "Выполнение работ по профессии «Кассир»",
+      "shortName": "МДК.05.01"
+    },
+    {
+      "id": "ff9817c6-60a1-11e7-ab52-10bef5a75610",
+      "name": "Иностранный язык",
+      "shortName": "Ин.яз"
+    },
+    {
+      "id": "7671ad28-602b-11e9-aba4-10bef5a75610",
+      "name": "Иностранный язык в профессиональной деятельности",
+      "shortName": "ОГСЭ.04"
+    },
+    {
+      "id": "7f75d009-6083-11e7-ab52-10bef5a75610",
+      "name": "Информатика",
+      "shortName": "Инф-ка"
+    },
+    {
+      "id": "ff9817cb-60a1-11e7-ab52-10bef5a75610",
+      "name": "Информационные технологии в профессиональной деятельности",
+      "shortName": "ИТвПД"
+    },
+    {
+      "id": "5e55a03f-6a2f-11e9-aba5-10bef5a75610",
+      "name": "Кассовые операции банка",
+      "shortName": "МДК.01.02"
+    },
+    {
+      "id": "f474ed27-1542-11e8-ab6a-10bef5a75610",
+      "name": "Литература",
+      "shortName": "Литература"
+    },
+    {
+      "id": "19a0f3d6-a7f4-11f0-9fbb-ab3fd1d2b687",
+      "name": "МДК.01.01 Практические основы бухгалтерского учета активов организации",
+      "shortName": "МДК.01.01"
+    },
+    {
+      "id": "ff9817ca-60a1-11e7-ab52-10bef5a75610",
+      "name": "Математика",
+      "shortName": "Математика"
+    },
+    {
+      "id": "6decdad8-6156-11e7-ab52-10bef5a75610",
+      "name": "Налоги и налогообложение",
+      "shortName": "Нал и нало"
+    },
+    {
+      "id": "bdaf43d6-57dd-11e7-ab50-10bef5a75610",
+      "name": "Обществознание",
+      "shortName": "Общество."
+    },
+    {
+      "id": "6decdadc-6156-11e7-ab52-10bef5a75610",
+      "name": "Организация безналичных расчетов",
+      "shortName": "МДК.01.01"
+    },
+    {
+      "id": "6decdae1-6156-11e7-ab52-10bef5a75610",
+      "name": "Организация кредитной работы",
+      "shortName": "МДК.02.01"
+    },
+    {
+      "id": "2328b035-18d8-11ef-9fa2-e18808117126",
+      "name": "Основы банковского дела",
+      "shortName": "ОП.11"
+    },
+    {
+      "id": "ff9817d5-60a1-11e7-ab52-10bef5a75610",
+      "name": "Основы бухгалтерского учета",
+      "shortName": "Осн.бух.уч"
+    },
+    {
+      "id": "f4cb51fb-46c1-11f0-9fb9-9686f75dd32b",
+      "name": "Основы внутреннего контроля",
+      "shortName": "ОВК"
+    },
+    {
+      "id": "f7021070-1ce7-11ef-9fa3-a93b75b36047",
+      "name": "Основы проектной деятельности ( индивидуальный проект)",
+      "shortName": "ОПД"
+    },
+    {
+      "id": "7f48c661-aba2-11e9-abaa-10bef5a75610",
+      "name": "Основы финансовой грамотности",
+      "shortName": "ОГСЭ.08"
+    },
+    {
+      "id": "ff9817dc-60a1-11e7-ab52-10bef5a75610",
+      "name": "Практические основы бухгалтерского учета активов организации и источников их формирования",
+      "shortName": "МДК.01,01"
+    },
+    {
+      "id": "f474ed26-1542-11e8-ab6a-10bef5a75610",
+      "name": "Русский язык",
+      "shortName": "ОУД.01"
+    },
+    {
+      "id": "a8f08695-4800-11ee-9f9b-d3981511749e",
+      "name": "Учебная практика (Ведение бухгалтерского учета источников формирования активов, выполнение работ по инвентаризации активов и финансовых обязательств)",
+      "shortName": "УПВБУ"
+    },
+    {
+      "id": "c70fc4af-4801-11ee-9f9b-d3981511749e",
+      "name": "Учебная практика (Документирование хозяйственных операций и ведение бухгалтерского учета активов организации)",
+      "shortName": "УПДХО"
+    },
+    {
+      "id": "22f16f4b-9147-11e7-ab58-10bef5a75610",
+      "name": "Физика",
+      "shortName": "Физика"
+    },
+    {
+      "id": "ff9817c8-60a1-11e7-ab52-10bef5a75610",
+      "name": "Физическая культура",
+      "shortName": "ОГСЭ.05"
+    },
+    {
+      "id": "2328b02d-18d8-11ef-9fa2-e18808117126",
+      "name": "Финансы организации",
+      "shortName": "ОП.01"
+    },
+    {
+      "id": "6decdad3-6156-11e7-ab52-10bef5a75610",
+      "name": "Финансы, денежное обращение и кредит",
+      "shortName": "Фин, д.обр"
+    },
+    {
+      "id": "ff9817ce-60a1-11e7-ab52-10bef5a75610",
+      "name": "Экономика организации",
+      "shortName": "Эк. орг."
+    }
+  ],
+  "lessons": [
+    {
+      "id": "a11da12e-6563-4540-be2e-ab6d511dca2a",
+      "date": "2026-12-14",
+      "period": 1,
+      "start": "09:45",
+      "end": "10:45",
+      "buildingId": "7b6c3e68-2ccf-11ec-ae94-38d547e01962",
+      "groups": [
+        {
+          "groupId": "11c9937d-52f2-11ef-9fad-c83e5018f936"
+        }
+      ],
+      "subjectId": "6decdad3-6156-11e7-ab52-10bef5a75610",
+      "teachers": [
+        {
+          "teacherId": "fdf946ef-83d8-11e7-ab58-10bef5a75610"
+        }
+      ],
+      "rooms": [
+        {
+          "roomId": "f514a612-3882-11ec-bb95-3cecef1f6e0d"
+        }
+      ]
+    },
+    {
+      "id": "5356220e-5067-4201-bacb-040f13fd1578",
+      "date": "2026-12-14",
+      "period": 1,
+      "start": "09:45",
+      "end": "10:45",
+      "buildingId": "7b6c3e68-2ccf-11ec-ae94-38d547e01962",
+      "groups": [
+        {
+          "groupId": "14b96542-8dbf-11f1-9fc4-ef73f68b58da"
+        }
+      ],
+      "subjectId": "f474ed27-1542-11e8-ab6a-10bef5a75610",
+      "teachers": [
+        {
+          "teacherId": "5a6707ed-8fa2-11f0-9fba-e029e7085e0b"
+        }
+      ],
+      "rooms": [
+        {
+          "roomId": "edc02579-3882-11ec-bb95-3cecef1f6e0d"
+        }
+      ]
+    },
+    {
+      "id": "4a2e4536-8fc6-4bce-96ef-6b55814a4002",
+      "date": "2026-12-14",
+      "period": 1,
+      "start": "09:45",
+      "end": "10:45",
+      "buildingId": "7b6c3e68-2ccf-11ec-ae94-38d547e01962",
+      "groups": [
+        {
+          "groupId": "11bffc10-52fd-11ef-9fad-c83e5018f936"
+        }
+      ],
+      "subjectId": "a8f08695-4800-11ee-9f9b-d3981511749e",
+      "teachers": [
+        {
+          "teacherId": "dd8d4081-87e2-11f0-9fba-e029e7085e0b"
+        }
+      ],
+      "rooms": [
+        {
+          "roomId": "deae2dc9-3882-11ec-bb95-3cecef1f6e0d"
+        }
+      ]
+    },
+    {
+      "id": "b69b895a-adca-4aae-8263-e85f8f54a769",
+      "date": "2026-12-14",
+      "period": 1,
+      "start": "09:45",
+      "end": "10:45",
+      "buildingId": "7b6c3e68-2ccf-11ec-ae94-38d547e01962",
+      "groups": [
+        {
+          "groupId": "2ce37782-8dbf-11f1-9fc4-ef73f68b58da"
+        }
+      ],
+      "subjectId": "ff9817ca-60a1-11e7-ab52-10bef5a75610",
+      "teachers": [
+        {
+          "teacherId": "122c7661-f073-11ec-bba7-3cecef1f6e0c"
+        }
+      ],
+      "rooms": [
+        {
+          "roomId": "e5e160dc-3882-11ec-bb95-3cecef1f6e0d"
+        }
+      ]
+    },
+    {
+      "id": "19adaf02-248d-41ed-9f13-db0a85b4e72c",
+      "date": "2026-12-14",
+      "period": 2,
+      "start": "11:00",
+      "end": "12:00",
+      "buildingId": "7b6c3e68-2ccf-11ec-ae94-38d547e01962",
+      "groups": [
+        {
+          "groupId": "11c9937d-52f2-11ef-9fad-c83e5018f936"
+        }
+      ],
+      "subjectId": "6decdad3-6156-11e7-ab52-10bef5a75610",
+      "teachers": [
+        {
+          "teacherId": "fdf946ef-83d8-11e7-ab58-10bef5a75610"
+        }
+      ],
+      "rooms": [
+        {
+          "roomId": "f514a612-3882-11ec-bb95-3cecef1f6e0d"
+        }
+      ]
+    },
+    {
+      "id": "6668289d-2e99-479b-80c8-1d0a2c2daebf",
+      "date": "2026-12-14",
+      "period": 2,
+      "start": "11:00",
+      "end": "12:00",
+      "buildingId": "7b6c3e68-2ccf-11ec-ae94-38d547e01962",
+      "groups": [
+        {
+          "groupId": "14b96542-8dbf-11f1-9fc4-ef73f68b58da"
+        }
+      ],
+      "subjectId": "ff9817ca-60a1-11e7-ab52-10bef5a75610",
+      "teachers": [
+        {
+          "teacherId": "122c7661-f073-11ec-bba7-3cecef1f6e0c"
+        }
+      ],
+      "rooms": [
+        {
+          "roomId": "edc02579-3882-11ec-bb95-3cecef1f6e0d"
+        }
+      ]
+    },
+    {
+      "id": "8b949565-41da-48fc-9c9a-69e436b10e07",
+      "date": "2026-12-14",
+      "period": 2,
+      "start": "11:00",
+      "end": "12:00",
+      "buildingId": "7b6c3e68-2ccf-11ec-ae94-38d547e01962",
+      "groups": [
+        {
+          "groupId": "11bffc10-52fd-11ef-9fad-c83e5018f936"
+        }
+      ],
+      "subjectId": "a8f08695-4800-11ee-9f9b-d3981511749e",
+      "teachers": [
+        {
+          "teacherId": "dd8d4081-87e2-11f0-9fba-e029e7085e0b"
+        }
+      ],
+      "rooms": [
+        {
+          "roomId": "deae2dc9-3882-11ec-bb95-3cecef1f6e0d"
+        }
+      ]
+    },
+    {
+      "id": "a56e9eda-f29d-42e2-a804-efacf0a29108",
+      "date": "2026-12-14",
+      "period": 2,
+      "start": "11:00",
+      "end": "12:00",
+      "buildingId": "7b6c3e68-2ccf-11ec-ae94-38d547e01962",
+      "groups": [
+        {
+          "groupId": "2ce37782-8dbf-11f1-9fc4-ef73f68b58da"
+        }
+      ],
+      "subjectId": "f474ed26-1542-11e8-ab6a-10bef5a75610",
+      "teachers": [
+        {
+          "teacherId": "5a6707ed-8fa2-11f0-9fba-e029e7085e0b"
+        }
+      ],
+      "rooms": [
+        {
+          "roomId": "e5e160dc-3882-11ec-bb95-3cecef1f6e0d"
+        }
+      ]
+    },
+    {
+      "id": "deca8673-f428-4292-8f10-3caa26da7339",
+      "date": "2026-12-14",
+      "period": 3,
+      "start": "12:15",
+      "end": "13:15",
+      "buildingId": "7b6c3e68-2ccf-11ec-ae94-38d547e01962",
+      "groups": [
+        {
+          "groupId": "0c7bfabd-7106-11f0-9fba-e029e7085e0b"
+        }
+      ],
+      "subjectId": "2328b02d-18d8-11ef-9fa2-e18808117126",
+      "teachers": [
+        {
+          "teacherId": "fdf946ef-83d8-11e7-ab58-10bef5a75610"
+        }
+      ],
+      "rooms": [
+        {
+          "roomId": "f514a612-3882-11ec-bb95-3cecef1f6e0d"
+        }
+      ]
+    },
+    {
+      "id": "45cc47c2-1099-4669-a736-8fa87025abf4",
+      "date": "2026-12-14",
+      "period": 3,
+      "start": "12:15",
+      "end": "13:15",
+      "buildingId": "7b6c3e68-2ccf-11ec-ae94-38d547e01962",
+      "groups": [
+        {
+          "groupId": "14b96542-8dbf-11f1-9fc4-ef73f68b58da"
+        }
+      ],
+      "subjectId": "ff9817ca-60a1-11e7-ab52-10bef5a75610",
+      "teachers": [
+        {
+          "teacherId": "122c7661-f073-11ec-bba7-3cecef1f6e0c"
+        }
+      ],
+      "rooms": [
+        {
+          "roomId": "edc02579-3882-11ec-bb95-3cecef1f6e0d"
+        }
+      ]
+    },
+    {
+      "id": "2232f6ef-338e-47d8-9446-3f94328c4dd4",
+      "date": "2026-12-14",
+      "period": 3,
+      "start": "12:15",
+      "end": "13:15",
+      "buildingId": "7b6c3e68-2ccf-11ec-ae94-38d547e01962",
+      "groups": [
+        {
+          "groupId": "11bffc10-52fd-11ef-9fad-c83e5018f936"
+        }
+      ],
+      "subjectId": "a8f08695-4800-11ee-9f9b-d3981511749e",
+      "teachers": [
+        {
+          "teacherId": "dd8d4081-87e2-11f0-9fba-e029e7085e0b"
+        }
+      ],
+      "rooms": [
+        {
+          "roomId": "deae2dc9-3882-11ec-bb95-3cecef1f6e0d"
+        }
+      ]
+    },
+    {
+      "id": "fe979c97-241e-4204-abe0-97b27bac269c",
+      "date": "2026-12-14",
+      "period": 3,
+      "start": "12:15",
+      "end": "13:15",
+      "buildingId": "7b6c3e68-2ccf-11ec-ae94-38d547e01962",
+      "groups": [
+        {
+          "groupId": "2ce37782-8dbf-11f1-9fc4-ef73f68b58da"
+        }
+      ],
+      "subjectId": "f474ed27-1542-11e8-ab6a-10bef5a75610",
+      "teachers": [
+        {
+          "teacherId": "5a6707ed-8fa2-11f0-9fba-e029e7085e0b"
+        }
+      ],
+      "rooms": [
+        {
+          "roomId": "e5e160dc-3882-11ec-bb95-3cecef1f6e0d"
+        }
+      ]
+    },
+    {
+      "id": "af6fe3cb-457d-4615-8285-ba1d10102a94",
+      "date": "2026-12-14",
+      "period": 4,
+      "start": "14:45",
+      "end": "15:45",
+      "buildingId": "7b6c3e68-2ccf-11ec-ae94-38d547e01962",
+      "groups": [
+        {
+          "groupId": "0c7bfabd-7106-11f0-9fba-e029e7085e0b"
+        }
+      ],
+      "subjectId": "2328b02d-18d8-11ef-9fa2-e18808117126",
+      "teachers": [
+        {
+          "teacherId": "fdf946ef-83d8-11e7-ab58-10bef5a75610"
+        }
+      ],
+      "rooms": [
+        {
+          "roomId": "f514a612-3882-11ec-bb95-3cecef1f6e0d"
+        }
+      ]
+    },
+    {
+      "id": "1df56b10-c1cf-4b24-b699-ebc2c8d36ed5",
+      "date": "2026-12-14",
+      "period": 4,
+      "start": "14:45",
+      "end": "15:45",
+      "buildingId": "7b6c3e68-2ccf-11ec-ae94-38d547e01962",
+      "groups": [
+        {
+          "groupId": "14b96542-8dbf-11f1-9fc4-ef73f68b58da"
+        }
+      ],
+      "subjectId": "f474ed26-1542-11e8-ab6a-10bef5a75610",
+      "teachers": [
+        {
+          "teacherId": "5a6707ed-8fa2-11f0-9fba-e029e7085e0b"
+        }
+      ],
+      "rooms": [
+        {
+          "roomId": "edc02579-3882-11ec-bb95-3cecef1f6e0d"
+        }
+      ]
+    },
+    {
+      "id": "25493670-a32b-4371-b374-990454b4616c",
+      "date": "2026-12-14",
+      "period": 4,
+      "start": "14:45",
+      "end": "15:45",
+      "buildingId": "7b6c3e68-2ccf-11ec-ae94-38d547e01962",
+      "groups": [
+        {
+          "groupId": "d1664d80-7105-11f0-9fba-e029e7085e0b"
+        }
+      ],
+      "subjectId": "6decdad3-6156-11e7-ab52-10bef5a75610",
+      "teachers": [
+        {
+          "teacherId": "fdf946ef-83d8-11e7-ab58-10bef5a75610"
+        }
+      ],
+      "rooms": [
+        {
+          "roomId": "f514a612-3882-11ec-bb95-3cecef1f6e0d"
+        }
+      ]
+    },
+    {
+      "id": "b7f09609-26e1-44bd-b060-a655d49e7dd6",
+      "date": "2026-12-14",
+      "period": 4,
+      "start": "14:45",
+      "end": "15:45",
+      "buildingId": "7b6c3e68-2ccf-11ec-ae94-38d547e01962",
+      "groups": [
+        {
+          "groupId": "4a833e44-8dbf-11f1-9fc4-ef73f68b58da"
+        }
+      ],
+      "subjectId": "ff9817dc-60a1-11e7-ab52-10bef5a75610",
+      "teachers": [
+        {
+          "teacherId": "dd8d4081-87e2-11f0-9fba-e029e7085e0b"
+        }
+      ],
+      "rooms": [
+        {
+          "roomId": "deae2dc9-3882-11ec-bb95-3cecef1f6e0d"
+        }
+      ]
+    },
+    {
+      "id": "bd6259bc-0260-427b-a976-111d527fba6f",
+      "date": "2026-12-14",
+      "period": 5,
+      "start": "15:55",
+      "end": "16:55",
+      "buildingId": "7b6c3e68-2ccf-11ec-ae94-38d547e01962",
+      "groups": [
+        {
+          "groupId": "d1664d80-7105-11f0-9fba-e029e7085e0b"
+        }
+      ],
+      "subjectId": "6decdad3-6156-11e7-ab52-10bef5a75610",
+      "teachers": [
+        {
+          "teacherId": "fdf946ef-83d8-11e7-ab58-10bef5a75610"
+        }
+      ],
+      "rooms": [
+        {
+          "roomId": "f514a612-3882-11ec-bb95-3cecef1f6e0d"
+        }
+      ]
+    },
+    {
+      "id": "c76545b6-38e7-4ee5-b921-a12201e842df",
+      "date": "2026-12-14",
+      "period": 5,
+      "start": "15:55",
+      "end": "16:55",
+      "buildingId": "7b6c3e68-2ccf-11ec-ae94-38d547e01962",
+      "groups": [
+        {
+          "groupId": "4a833e44-8dbf-11f1-9fc4-ef73f68b58da"
+        }
+      ],
+      "subjectId": "ff9817dc-60a1-11e7-ab52-10bef5a75610",
+      "teachers": [
+        {
+          "teacherId": "dd8d4081-87e2-11f0-9fba-e029e7085e0b"
+        }
+      ],
+      "rooms": [
+        {
+          "roomId": "deae2dc9-3882-11ec-bb95-3cecef1f6e0d"
+        }
+      ]
+    },
+    {
+      "id": "e4f010fa-97b0-41fe-910e-6fd0634f6bab",
+      "date": "2026-12-14",
+      "period": 6,
+      "start": "17:05",
+      "end": "18:05",
+      "buildingId": "7b6c3e68-2ccf-11ec-ae94-38d547e01962",
+      "groups": [
+        {
+          "groupId": "d1664d80-7105-11f0-9fba-e029e7085e0b"
+        }
+      ],
+      "subjectId": "7f48c661-aba2-11e9-abaa-10bef5a75610",
+      "teachers": [
+        {
+          "teacherId": "fdf946ef-83d8-11e7-ab58-10bef5a75610"
+        }
+      ],
+      "rooms": [
+        {
+          "roomId": "f514a612-3882-11ec-bb95-3cecef1f6e0d"
+        }
+      ]
+    },
+    {
+      "id": "c78e43c1-00b1-43b2-ab22-e3e88121f409",
+      "date": "2026-12-14",
+      "period": 6,
+      "start": "17:05",
+      "end": "18:05",
+      "buildingId": "7b6c3e68-2ccf-11ec-ae94-38d547e01962",
+      "groups": [
+        {
+          "groupId": "4a833e44-8dbf-11f1-9fc4-ef73f68b58da"
+        }
+      ],
+      "subjectId": "a8f08695-4800-11ee-9f9b-d3981511749e",
+      "teachers": [
+        {
+          "teacherId": "dd8d4081-87e2-11f0-9fba-e029e7085e0b"
+        }
+      ],
+      "rooms": [
+        {
+          "roomId": "deae2dc9-3882-11ec-bb95-3cecef1f6e0d"
+        }
+      ]
+    },
+    {
+      "id": "ea0316ac-8884-490a-878e-9d4e96ec11da",
+      "date": "2026-12-15",
+      "period": 1,
+      "start": "08:30",
+      "end": "09:50",
+      "buildingId": "7b6c3e68-2ccf-11ec-ae94-38d547e01962",
+      "groups": [
+        {
+          "groupId": "14b96542-8dbf-11f1-9fc4-ef73f68b58da"
+        }
+      ],
+      "subjectId": "ff9817c6-60a1-11e7-ab52-10bef5a75610",
+      "teachers": [
+        {
+          "teacherId": "a2c99c18-a536-11f1-9fc6-8ba5f098a625"
+        }
+      ],
+      "rooms": [
+        {
+          "roomId": "e5e160dc-3882-11ec-bb95-3cecef1f6e0d"
+        }
+      ]
+    },
+    {
+      "id": "cb95a794-4268-473a-aef2-af9bfa6ef29a",
+      "date": "2026-12-15",
+      "period": 1,
+      "start": "08:30",
+      "end": "09:50",
+      "buildingId": "7b6c3e68-2ccf-11ec-ae94-38d547e01962",
+      "groups": [
+        {
+          "groupId": "2ce37782-8dbf-11f1-9fc4-ef73f68b58da"
+        }
+      ],
+      "subjectId": "7f75d009-6083-11e7-ab52-10bef5a75610",
+      "teachers": [
+        {
+          "teacherId": "4bb5bafe-7fa2-11ee-9f9b-d3981511749e"
+        }
+      ],
+      "rooms": [
+        {
+          "roomId": "f514a612-3882-11ec-bb95-3cecef1f6e0d"
+        }
+      ]
+    },
+    {
+      "id": "37591e24-d613-4f1d-a54e-4e17d560234b",
+      "date": "2026-12-15",
+      "period": 2,
+      "start": "10:05",
+      "end": "11:25",
+      "buildingId": "7b6c3e68-2ccf-11ec-ae94-38d547e01962",
+      "groups": [
+        {
+          "groupId": "11c9937d-52f2-11ef-9fad-c83e5018f936"
+        }
+      ],
+      "subjectId": "ff9817cb-60a1-11e7-ab52-10bef5a75610",
+      "teachers": [
+        {
+          "teacherId": "4bb5bafe-7fa2-11ee-9f9b-d3981511749e"
+        }
+      ],
+      "rooms": [
+        {
+          "roomId": "f514a612-3882-11ec-bb95-3cecef1f6e0d"
+        }
+      ]
+    },
+    {
+      "id": "9ff4c363-b17c-4116-ab09-2b2553520e3a",
+      "date": "2026-12-15",
+      "period": 2,
+      "start": "10:05",
+      "end": "11:25",
+      "buildingId": "7b6c3e68-2ccf-11ec-ae94-38d547e01962",
+      "groups": [
+        {
+          "groupId": "14b96542-8dbf-11f1-9fc4-ef73f68b58da"
+        }
+      ],
+      "subjectId": "ff9817c6-60a1-11e7-ab52-10bef5a75610",
+      "teachers": [
+        {
+          "teacherId": "a2c99c18-a536-11f1-9fc6-8ba5f098a625"
+        }
+      ],
+      "rooms": [
+        {
+          "roomId": "e5e160dc-3882-11ec-bb95-3cecef1f6e0d"
+        }
+      ]
+    },
+    {
+      "id": "9171a6ca-1b6f-465b-bee8-478a6b3646ca",
+      "date": "2026-12-15",
+      "period": 2,
+      "start": "10:05",
+      "end": "11:25",
+      "buildingId": "7b6c3e68-2ccf-11ec-ae94-38d547e01962",
+      "groups": [
+        {
+          "groupId": "d1664d80-7105-11f0-9fba-e029e7085e0b"
+        }
+      ],
+      "subjectId": "19a0f3d6-a7f4-11f0-9fbb-ab3fd1d2b687",
+      "teachers": [
+        {
+          "teacherId": "b0d5df4d-6a87-11ef-9faf-87666456e027"
+        }
+      ],
+      "rooms": [
+        {
+          "roomId": "deae2dc9-3882-11ec-bb95-3cecef1f6e0d"
+        }
+      ]
+    },
+    {
+      "id": "45c049bc-9ff2-4e50-bd4c-0bceedeb2012",
+      "date": "2026-12-15",
+      "period": 2,
+      "start": "10:05",
+      "end": "11:25",
+      "buildingId": "7b6c3e68-2ccf-11ec-ae94-38d547e01962",
+      "groups": [
+        {
+          "groupId": "2ce37782-8dbf-11f1-9fc4-ef73f68b58da"
+        }
+      ],
+      "subjectId": "f7021070-1ce7-11ef-9fa3-a93b75b36047",
+      "teachers": [
+        {
+          "teacherId": "fdf946ef-83d8-11e7-ab58-10bef5a75610"
+        }
+      ],
+      "rooms": [
+        {
+          "roomId": "f514a612-3882-11ec-bb95-3cecef1f6e0d"
+        }
+      ]
+    },
+    {
+      "id": "5cc00d40-5e48-44de-84fd-ae04879c3f94",
+      "date": "2026-12-15",
+      "period": 3,
+      "start": "11:40",
+      "end": "13:00",
+      "buildingId": "7b6c3e68-2ccf-11ec-ae94-38d547e01962",
+      "groups": [
+        {
+          "groupId": "11c9937d-52f2-11ef-9fad-c83e5018f936"
+        }
+      ],
+      "subjectId": "7671ad28-602b-11e9-aba4-10bef5a75610",
+      "teachers": [
+        {
+          "teacherId": "a2c99c18-a536-11f1-9fc6-8ba5f098a625"
+        }
+      ],
+      "rooms": [
+        {
+          "roomId": "e5e160dc-3882-11ec-bb95-3cecef1f6e0d"
+        }
+      ]
+    },
+    {
+      "id": "d6a62e71-61f5-447d-9ddd-ef729e72f1e4",
+      "date": "2026-12-15",
+      "period": 3,
+      "start": "11:40",
+      "end": "13:00",
+      "buildingId": "7b6c3e68-2ccf-11ec-ae94-38d547e01962",
+      "groups": [
+        {
+          "groupId": "d1664d80-7105-11f0-9fba-e029e7085e0b"
+        }
+      ],
+      "subjectId": "19a0f3d6-a7f4-11f0-9fbb-ab3fd1d2b687",
+      "teachers": [
+        {
+          "teacherId": "b0d5df4d-6a87-11ef-9faf-87666456e027"
+        }
+      ],
+      "rooms": [
+        {
+          "roomId": "deae2dc9-3882-11ec-bb95-3cecef1f6e0d"
+        }
+      ]
+    },
+    {
+      "id": "b7c7298d-4bb2-4146-a1e2-2f72cebef80a",
+      "date": "2026-12-15",
+      "period": 3,
+      "start": "11:40",
+      "end": "13:00",
+      "buildingId": "7b6c3e68-2ccf-11ec-ae94-38d547e01962",
+      "groups": [
+        {
+          "groupId": "4a833e44-8dbf-11f1-9fc4-ef73f68b58da"
+        }
+      ],
+      "subjectId": "7f48c661-aba2-11e9-abaa-10bef5a75610",
+      "teachers": [
+        {
+          "teacherId": "fdf946ef-83d8-11e7-ab58-10bef5a75610"
+        }
+      ],
+      "rooms": [
+        {
+          "roomId": "edc02579-3882-11ec-bb95-3cecef1f6e0d"
+        }
+      ]
+    },
+    {
+      "id": "b263a3bd-d2c8-44b1-a8d3-31aa21eb5ba1",
+      "date": "2026-12-15",
+      "period": 3,
+      "start": "11:40",
+      "end": "13:00",
+      "buildingId": "7b6c3e68-2ccf-11ec-ae94-38d547e01962",
+      "groups": [
+        {
+          "groupId": "2ce37782-8dbf-11f1-9fc4-ef73f68b58da"
+        }
+      ],
+      "subjectId": "7f75d009-6083-11e7-ab52-10bef5a75610",
+      "teachers": [
+        {
+          "teacherId": "4bb5bafe-7fa2-11ee-9f9b-d3981511749e"
+        }
+      ],
+      "rooms": [
+        {
+          "roomId": "f514a612-3882-11ec-bb95-3cecef1f6e0d"
+        }
+      ]
+    },
+    {
+      "id": "ad9f2084-2d26-452b-a943-0563f9b26caf",
+      "date": "2026-12-15",
+      "period": 4,
+      "start": "13:30",
+      "end": "14:50",
+      "buildingId": "7b6c3e68-2ccf-11ec-ae94-38d547e01962",
+      "groups": [
+        {
+          "groupId": "11c9937d-52f2-11ef-9fad-c83e5018f936"
+        }
+      ],
+      "subjectId": "ff9817c8-60a1-11e7-ab52-10bef5a75610",
+      "teachers": [
+        {
+          "teacherId": "9a9dbf04-2fc9-11ec-ae98-38d547e01962"
+        }
+      ]
+    },
+    {
+      "id": "e8e99a81-d52e-497e-8778-76627a4d362f",
+      "date": "2026-12-15",
+      "period": 4,
+      "start": "13:30",
+      "end": "14:50",
+      "buildingId": "7b6c3e68-2ccf-11ec-ae94-38d547e01962",
+      "groups": [
+        {
+          "groupId": "0c7bfabd-7106-11f0-9fba-e029e7085e0b"
+        }
+      ],
+      "subjectId": "5e55a03f-6a2f-11e9-aba5-10bef5a75610",
+      "teachers": [
+        {
+          "teacherId": "fdf946ed-83d8-11e7-ab58-10bef5a75610"
+        }
+      ],
+      "rooms": [
+        {
+          "roomId": "e5e160dc-3882-11ec-bb95-3cecef1f6e0d"
+        }
+      ]
+    },
+    {
+      "id": "3658a666-3553-4cab-b6dc-a53b5b8f0ca6",
+      "date": "2026-12-15",
+      "period": 4,
+      "start": "13:30",
+      "end": "14:50",
+      "buildingId": "7b6c3e68-2ccf-11ec-ae94-38d547e01962",
+      "groups": [
+        {
+          "groupId": "d1664d80-7105-11f0-9fba-e029e7085e0b"
+        }
+      ],
+      "subjectId": "7671ad28-602b-11e9-aba4-10bef5a75610",
+      "teachers": [
+        {
+          "teacherId": "a2c99c18-a536-11f1-9fc6-8ba5f098a625"
+        }
+      ],
+      "rooms": [
+        {
+          "roomId": "deae2dc9-3882-11ec-bb95-3cecef1f6e0d"
+        }
+      ]
+    },
+    {
+      "id": "55023f61-4daa-4e44-923b-ca9c40c83b86",
+      "date": "2026-12-15",
+      "period": 4,
+      "start": "13:30",
+      "end": "14:50",
+      "buildingId": "7b6c3e68-2ccf-11ec-ae94-38d547e01962",
+      "groups": [
+        {
+          "groupId": "4a833e44-8dbf-11f1-9fc4-ef73f68b58da"
+        }
+      ],
+      "subjectId": "ff9817d5-60a1-11e7-ab52-10bef5a75610",
+      "teachers": [
+        {
+          "teacherId": "fdf946ef-83d8-11e7-ab58-10bef5a75610"
+        }
+      ],
+      "rooms": [
+        {
+          "roomId": "edc02579-3882-11ec-bb95-3cecef1f6e0d"
+        }
+      ]
+    },
+    {
+      "id": "85678eab-6b45-4b49-9b49-b34060ad07d3",
+      "date": "2026-12-15",
+      "period": 5,
+      "start": "15:00",
+      "end": "16:20",
+      "buildingId": "7b6c3e68-2ccf-11ec-ae94-38d547e01962",
+      "groups": [
+        {
+          "groupId": "0c7bfabd-7106-11f0-9fba-e029e7085e0b"
+        }
+      ],
+      "subjectId": "6decdadc-6156-11e7-ab52-10bef5a75610",
+      "teachers": [
+        {
+          "teacherId": "fdf946ed-83d8-11e7-ab58-10bef5a75610"
+        }
+      ],
+      "rooms": [
+        {
+          "roomId": "e5e160dc-3882-11ec-bb95-3cecef1f6e0d"
+        }
+      ]
+    },
+    {
+      "id": "c2bfd2b6-2709-4e4a-9d62-3c6dbd3a35c7",
+      "date": "2026-12-15",
+      "period": 5,
+      "start": "15:00",
+      "end": "16:20",
+      "buildingId": "7b6c3e68-2ccf-11ec-ae94-38d547e01962",
+      "groups": [
+        {
+          "groupId": "d1664d80-7105-11f0-9fba-e029e7085e0b"
+        }
+      ],
+      "subjectId": "7671ad28-602b-11e9-aba4-10bef5a75610",
+      "teachers": [
+        {
+          "teacherId": "a2c99c18-a536-11f1-9fc6-8ba5f098a625"
+        }
+      ],
+      "rooms": [
+        {
+          "roomId": "deae2dc9-3882-11ec-bb95-3cecef1f6e0d"
+        }
+      ]
+    },
+    {
+      "id": "f6f9969a-dfeb-4fb3-a06c-a9053abb0dee",
+      "date": "2026-12-15",
+      "period": 5,
+      "start": "15:00",
+      "end": "16:20",
+      "buildingId": "7b6c3e68-2ccf-11ec-ae94-38d547e01962",
+      "groups": [
+        {
+          "groupId": "4a833e44-8dbf-11f1-9fc4-ef73f68b58da"
+        }
+      ],
+      "subjectId": "ff9817d5-60a1-11e7-ab52-10bef5a75610",
+      "teachers": [
+        {
+          "teacherId": "fdf946ef-83d8-11e7-ab58-10bef5a75610"
+        }
+      ],
+      "rooms": [
+        {
+          "roomId": "edc02579-3882-11ec-bb95-3cecef1f6e0d"
+        }
+      ]
+    },
+    {
+      "id": "1b5606fa-8296-4cd2-9460-44e9bc8d764b",
+      "date": "2026-12-15",
+      "period": 6,
+      "start": "16:30",
+      "end": "17:50",
+      "buildingId": "7b6c3e68-2ccf-11ec-ae94-38d547e01962",
+      "groups": [
+        {
+          "groupId": "0c7bfabd-7106-11f0-9fba-e029e7085e0b"
+        }
+      ],
+      "subjectId": "6decdadc-6156-11e7-ab52-10bef5a75610",
+      "teachers": [
+        {
+          "teacherId": "fdf946ed-83d8-11e7-ab58-10bef5a75610"
+        }
+      ],
+      "rooms": [
+        {
+          "roomId": "e5e160dc-3882-11ec-bb95-3cecef1f6e0d"
+        }
+      ]
+    },
+    {
+      "id": "c58e0411-0c09-4297-bfac-6dd8b81c6686",
+      "date": "2026-12-15",
+      "period": 6,
+      "start": "16:30",
+      "end": "17:50",
+      "buildingId": "7b6c3e68-2ccf-11ec-ae94-38d547e01962",
+      "groups": [
+        {
+          "groupId": "4a833e44-8dbf-11f1-9fc4-ef73f68b58da"
+        }
+      ],
+      "subjectId": "7671ad28-602b-11e9-aba4-10bef5a75610",
+      "teachers": [
+        {
+          "teacherId": "a2c99c18-a536-11f1-9fc6-8ba5f098a625"
+        }
+      ],
+      "rooms": [
+        {
+          "roomId": "edc02579-3882-11ec-bb95-3cecef1f6e0d"
+        }
+      ]
+    },
+    {
+      "id": "540fde47-9431-478c-8cf1-7e96282f4cc2",
+      "date": "2026-12-16",
+      "period": 1,
+      "start": "08:30",
+      "end": "09:50",
+      "buildingId": "7b6c3e68-2ccf-11ec-ae94-38d547e01962",
+      "groups": [
+        {
+          "groupId": "11c9937d-52f2-11ef-9fad-c83e5018f936"
+        }
+      ],
+      "subjectId": "2328b035-18d8-11ef-9fa2-e18808117126",
+      "teachers": [
+        {
+          "teacherId": "74f9de8d-6a86-11ef-9faf-87666456e027"
+        }
+      ],
+      "rooms": [
+        {
+          "roomId": "e5e160dc-3882-11ec-bb95-3cecef1f6e0d"
+        }
+      ]
+    },
+    {
+      "id": "904d2fb0-bb09-491a-98fb-744517d63ee2",
+      "date": "2026-12-16",
+      "period": 1,
+      "start": "08:30",
+      "end": "09:50",
+      "buildingId": "7b6c3e68-2ccf-11ec-ae94-38d547e01962",
+      "groups": [
+        {
+          "groupId": "14b96542-8dbf-11f1-9fc4-ef73f68b58da"
+        }
+      ],
+      "subjectId": "7f75d009-6083-11e7-ab52-10bef5a75610",
+      "teachers": [
+        {
+          "teacherId": "4bb5bafe-7fa2-11ee-9f9b-d3981511749e"
+        }
+      ],
+      "rooms": [
+        {
+          "roomId": "f514a612-3882-11ec-bb95-3cecef1f6e0d"
+        }
+      ]
+    },
+    {
+      "id": "fd1e872f-1cd1-4a16-95ce-73a50ffb7be4",
+      "date": "2026-12-16",
+      "period": 1,
+      "start": "08:30",
+      "end": "09:50",
+      "buildingId": "7b6c3e68-2ccf-11ec-ae94-38d547e01962",
+      "groups": [
+        {
+          "groupId": "4a833e44-8dbf-11f1-9fc4-ef73f68b58da"
+        }
+      ],
+      "subjectId": "ff9817ce-60a1-11e7-ab52-10bef5a75610",
+      "teachers": [
+        {
+          "teacherId": "fdf946ef-83d8-11e7-ab58-10bef5a75610"
+        }
+      ],
+      "rooms": [
+        {
+          "roomId": "deae2dc9-3882-11ec-bb95-3cecef1f6e0d"
+        }
+      ]
+    },
+    {
+      "id": "732bc2c4-de74-4428-80a8-741eea811da0",
+      "date": "2026-12-16",
+      "period": 2,
+      "start": "10:05",
+      "end": "11:25",
+      "buildingId": "7b6c3e68-2ccf-11ec-ae94-38d547e01962",
+      "groups": [
+        {
+          "groupId": "11c9937d-52f2-11ef-9fad-c83e5018f936"
+        }
+      ],
+      "subjectId": "2328b035-18d8-11ef-9fa2-e18808117126",
+      "teachers": [
+        {
+          "teacherId": "74f9de8d-6a86-11ef-9faf-87666456e027"
+        }
+      ],
+      "rooms": [
+        {
+          "roomId": "e5e160dc-3882-11ec-bb95-3cecef1f6e0d"
+        }
+      ]
+    },
+    {
+      "id": "6c104eb1-5a97-4d33-8f02-5d41c75b408b",
+      "date": "2026-12-16",
+      "period": 2,
+      "start": "10:05",
+      "end": "11:25",
+      "buildingId": "7b6c3e68-2ccf-11ec-ae94-38d547e01962",
+      "groups": [
+        {
+          "groupId": "0c7bfabd-7106-11f0-9fba-e029e7085e0b"
+        }
+      ],
+      "subjectId": "ff9817c8-60a1-11e7-ab52-10bef5a75610",
+      "teachers": [
+        {
+          "teacherId": "9a9dbf04-2fc9-11ec-ae98-38d547e01962"
+        }
+      ]
+    },
+    {
+      "id": "b2899678-d9e1-4089-8954-e6ec5e620210",
+      "date": "2026-12-16",
+      "period": 2,
+      "start": "10:05",
+      "end": "11:25",
+      "buildingId": "7b6c3e68-2ccf-11ec-ae94-38d547e01962",
+      "groups": [
+        {
+          "groupId": "14b96542-8dbf-11f1-9fc4-ef73f68b58da"
+        }
+      ],
+      "subjectId": "7f75d009-6083-11e7-ab52-10bef5a75610",
+      "teachers": [
+        {
+          "teacherId": "4bb5bafe-7fa2-11ee-9f9b-d3981511749e"
+        }
+      ],
+      "rooms": [
+        {
+          "roomId": "f514a612-3882-11ec-bb95-3cecef1f6e0d"
+        }
+      ]
+    },
+    {
+      "id": "0b865a2b-28cc-4085-89e3-9eba563cee66",
+      "date": "2026-12-16",
+      "period": 2,
+      "start": "10:05",
+      "end": "11:25",
+      "buildingId": "7b6c3e68-2ccf-11ec-ae94-38d547e01962",
+      "groups": [
+        {
+          "groupId": "d1664d80-7105-11f0-9fba-e029e7085e0b"
+        }
+      ],
+      "subjectId": "c70fc4af-4801-11ee-9f9b-d3981511749e",
+      "teachers": [
+        {
+          "teacherId": "b0d5df4d-6a87-11ef-9faf-87666456e027"
+        }
+      ],
+      "rooms": [
+        {
+          "roomId": "deae2dc9-3882-11ec-bb95-3cecef1f6e0d"
+        }
+      ]
+    },
+    {
+      "id": "1b225586-9fcd-4833-b700-1d0e1f36646d",
+      "date": "2026-12-16",
+      "period": 2,
+      "start": "10:05",
+      "end": "11:25",
+      "buildingId": "7b6c3e68-2ccf-11ec-ae94-38d547e01962",
+      "groups": [
+        {
+          "groupId": "4a833e44-8dbf-11f1-9fc4-ef73f68b58da"
+        }
+      ],
+      "subjectId": "ff9817ce-60a1-11e7-ab52-10bef5a75610",
+      "teachers": [
+        {
+          "teacherId": "fdf946ef-83d8-11e7-ab58-10bef5a75610"
+        }
+      ],
+      "rooms": [
+        {
+          "roomId": "deae2dc9-3882-11ec-bb95-3cecef1f6e0d"
+        }
+      ]
+    },
+    {
+      "id": "2dce10ef-757c-40ac-9268-6ff25710e1af",
+      "date": "2026-12-16",
+      "period": 3,
+      "start": "11:40",
+      "end": "13:00",
+      "buildingId": "7b6c3e68-2ccf-11ec-ae94-38d547e01962",
+      "groups": [
+        {
+          "groupId": "11c9937d-52f2-11ef-9fad-c83e5018f936"
+        }
+      ],
+      "subjectId": "7671ad28-602b-11e9-aba4-10bef5a75610",
+      "teachers": [
+        {
+          "teacherId": "a2c99c18-a536-11f1-9fc6-8ba5f098a625"
+        }
+      ],
+      "rooms": [
+        {
+          "roomId": "e5e160dc-3882-11ec-bb95-3cecef1f6e0d"
+        }
+      ]
+    },
+    {
+      "id": "00476712-c544-484b-b26b-57b9909c4953",
+      "date": "2026-12-16",
+      "period": 3,
+      "start": "11:40",
+      "end": "13:00",
+      "buildingId": "7b6c3e68-2ccf-11ec-ae94-38d547e01962",
+      "groups": [
+        {
+          "groupId": "0c7bfabd-7106-11f0-9fba-e029e7085e0b"
+        }
+      ],
+      "subjectId": "ff9817c8-60a1-11e7-ab52-10bef5a75610",
+      "teachers": [
+        {
+          "teacherId": "9a9dbf04-2fc9-11ec-ae98-38d547e01962"
+        }
+      ]
+    },
+    {
+      "id": "09e92e4e-c5a9-49e5-82eb-bb65c69f5a8d",
+      "date": "2026-12-16",
+      "period": 3,
+      "start": "11:40",
+      "end": "13:00",
+      "buildingId": "7b6c3e68-2ccf-11ec-ae94-38d547e01962",
+      "groups": [
+        {
+          "groupId": "d1664d80-7105-11f0-9fba-e029e7085e0b"
+        }
+      ],
+      "subjectId": "c70fc4af-4801-11ee-9f9b-d3981511749e",
+      "teachers": [
+        {
+          "teacherId": "b0d5df4d-6a87-11ef-9faf-87666456e027"
+        }
+      ],
+      "rooms": [
+        {
+          "roomId": "deae2dc9-3882-11ec-bb95-3cecef1f6e0d"
+        }
+      ]
+    },
+    {
+      "id": "be336c3c-87e2-4bee-b5b5-af74fb8aa76f",
+      "date": "2026-12-16",
+      "period": 3,
+      "start": "11:40",
+      "end": "13:00",
+      "buildingId": "7b6c3e68-2ccf-11ec-ae94-38d547e01962",
+      "groups": [
+        {
+          "groupId": "4a833e44-8dbf-11f1-9fc4-ef73f68b58da"
+        }
+      ],
+      "subjectId": "ff9817ee-60a1-11e7-ab52-10bef5a75610",
+      "teachers": [
+        {
+          "teacherId": "fdf946ef-83d8-11e7-ab58-10bef5a75610"
+        }
+      ],
+      "rooms": [
+        {
+          "roomId": "edc02579-3882-11ec-bb95-3cecef1f6e0d"
+        }
+      ]
+    },
+    {
+      "id": "54b07509-69cb-4bdc-b865-824fae57b39f",
+      "date": "2026-12-16",
+      "period": 3,
+      "start": "11:40",
+      "end": "13:00",
+      "buildingId": "7b6c3e68-2ccf-11ec-ae94-38d547e01962",
+      "groups": [
+        {
+          "groupId": "2ce37782-8dbf-11f1-9fc4-ef73f68b58da"
+        }
+      ],
+      "subjectId": "7f75d009-6083-11e7-ab52-10bef5a75610",
+      "teachers": [
+        {
+          "teacherId": "4bb5bafe-7fa2-11ee-9f9b-d3981511749e"
+        }
+      ],
+      "rooms": [
+        {
+          "roomId": "f514a612-3882-11ec-bb95-3cecef1f6e0d"
+        }
+      ]
+    },
+    {
+      "id": "d2d03099-a8c4-485b-b044-811ffbf6f7be",
+      "date": "2026-12-16",
+      "period": 4,
+      "start": "13:30",
+      "end": "14:50",
+      "buildingId": "7b6c3e68-2ccf-11ec-ae94-38d547e01962",
+      "groups": [
+        {
+          "groupId": "0c7bfabd-7106-11f0-9fba-e029e7085e0b"
+        }
+      ],
+      "subjectId": "2328b02d-18d8-11ef-9fa2-e18808117126",
+      "teachers": [
+        {
+          "teacherId": "fdf946ef-83d8-11e7-ab58-10bef5a75610"
+        }
+      ],
+      "rooms": [
+        {
+          "roomId": "e5e160dc-3882-11ec-bb95-3cecef1f6e0d"
+        }
+      ]
+    },
+    {
+      "id": "4c692837-3f16-4e98-819d-0ccc0ac2acff",
+      "date": "2026-12-16",
+      "period": 4,
+      "start": "13:30",
+      "end": "14:50",
+      "buildingId": "7b6c3e68-2ccf-11ec-ae94-38d547e01962",
+      "groups": [
+        {
+          "groupId": "d1664d80-7105-11f0-9fba-e029e7085e0b"
+        }
+      ],
+      "subjectId": "7671ad28-602b-11e9-aba4-10bef5a75610",
+      "teachers": [
+        {
+          "teacherId": "a2c99c18-a536-11f1-9fc6-8ba5f098a625"
+        }
+      ],
+      "rooms": [
+        {
+          "roomId": "deae2dc9-3882-11ec-bb95-3cecef1f6e0d"
+        }
+      ]
+    },
+    {
+      "id": "a9aca27a-6d09-4634-99db-3c780b1d66fd",
+      "date": "2026-12-16",
+      "period": 4,
+      "start": "13:30",
+      "end": "14:50",
+      "buildingId": "7b6c3e68-2ccf-11ec-ae94-38d547e01962",
+      "groups": [
+        {
+          "groupId": "2ce37782-8dbf-11f1-9fc4-ef73f68b58da"
+        }
+      ],
+      "subjectId": "ff9817c6-60a1-11e7-ab52-10bef5a75610",
+      "teachers": [
+        {
+          "teacherId": "a2c99c18-a536-11f1-9fc6-8ba5f098a625"
+        }
+      ],
+      "rooms": [
+        {
+          "roomId": "edc02579-3882-11ec-bb95-3cecef1f6e0d"
+        }
+      ]
+    },
+    {
+      "id": "de5b023c-8900-465b-a935-07d5d052e8d2",
+      "date": "2026-12-16",
+      "period": 5,
+      "start": "15:00",
+      "end": "16:20",
+      "buildingId": "7b6c3e68-2ccf-11ec-ae94-38d547e01962",
+      "groups": [
+        {
+          "groupId": "0c7bfabd-7106-11f0-9fba-e029e7085e0b"
+        }
+      ],
+      "subjectId": "2328b02d-18d8-11ef-9fa2-e18808117126",
+      "teachers": [
+        {
+          "teacherId": "fdf946ef-83d8-11e7-ab58-10bef5a75610"
+        }
+      ],
+      "rooms": [
+        {
+          "roomId": "e5e160dc-3882-11ec-bb95-3cecef1f6e0d"
+        }
+      ]
+    },
+    {
+      "id": "5f9693a3-5eb9-44c7-8ce3-00a1523380c4",
+      "date": "2026-12-17",
+      "period": 1,
+      "start": "08:30",
+      "end": "09:50",
+      "buildingId": "7b6c3e68-2ccf-11ec-ae94-38d547e01962",
+      "groups": [
+        {
+          "groupId": "11c9937d-52f2-11ef-9fad-c83e5018f936"
+        }
+      ],
+      "subjectId": "6decdad8-6156-11e7-ab52-10bef5a75610",
+      "teachers": [
+        {
+          "teacherId": "e21781f2-ba1f-11eb-adce-10bef5a75610"
+        }
+      ],
+      "rooms": [
+        {
+          "roomId": "cdc436f4-3882-11ec-bb95-3cecef1f6e0d"
+        }
+      ]
+    },
+    {
+      "id": "7e1998fe-4e9e-497e-b98e-adc050f63a2b",
+      "date": "2026-12-17",
+      "period": 1,
+      "start": "08:30",
+      "end": "09:50",
+      "buildingId": "7b6c3e68-2ccf-11ec-ae94-38d547e01962",
+      "groups": [
+        {
+          "groupId": "0c7bfabd-7106-11f0-9fba-e029e7085e0b"
+        }
+      ],
+      "subjectId": "6decdad4-6156-11e7-ab52-10bef5a75610",
+      "teachers": [
+        {
+          "teacherId": "fdf946ef-83d8-11e7-ab58-10bef5a75610"
+        }
+      ],
+      "rooms": [
+        {
+          "roomId": "f514a612-3882-11ec-bb95-3cecef1f6e0d"
+        }
+      ]
+    },
+    {
+      "id": "e1223a2c-f659-45c5-803d-cf541e51f8a6",
+      "date": "2026-12-17",
+      "period": 1,
+      "start": "08:30",
+      "end": "09:50",
+      "buildingId": "7b6c3e68-2ccf-11ec-ae94-38d547e01962",
+      "groups": [
+        {
+          "groupId": "2ce37782-8dbf-11f1-9fc4-ef73f68b58da"
+        }
+      ],
+      "subjectId": "ff9817ca-60a1-11e7-ab52-10bef5a75610",
+      "teachers": [
+        {
+          "teacherId": "122c7661-f073-11ec-bba7-3cecef1f6e0c"
+        }
+      ],
+      "rooms": [
+        {
+          "roomId": "edc02579-3882-11ec-bb95-3cecef1f6e0d"
+        }
+      ]
+    },
+    {
+      "id": "44820e25-bcd8-4748-ba22-91b1442873de",
+      "date": "2026-12-17",
+      "period": 2,
+      "start": "10:05",
+      "end": "11:25",
+      "buildingId": "7b6c3e68-2ccf-11ec-ae94-38d547e01962",
+      "groups": [
+        {
+          "groupId": "11c9937d-52f2-11ef-9fad-c83e5018f936"
+        }
+      ],
+      "subjectId": "ff9817d9-60a1-11e7-ab52-10bef5a75610",
+      "teachers": [
+        {
+          "teacherId": "9a9dbf0a-2fc9-11ec-ae98-38d547e01962"
+        }
+      ],
+      "rooms": [
+        {
+          "roomId": "cdc436f4-3882-11ec-bb95-3cecef1f6e0d"
+        }
+      ]
+    },
+    {
+      "id": "2d5cc719-0d1e-4ba8-ab8a-423fe8a4f6f7",
+      "date": "2026-12-17",
+      "period": 2,
+      "start": "10:05",
+      "end": "11:25",
+      "buildingId": "7b6c3e68-2ccf-11ec-ae94-38d547e01962",
+      "groups": [
+        {
+          "groupId": "0c7bfabd-7106-11f0-9fba-e029e7085e0b"
+        }
+      ],
+      "subjectId": "6decdad4-6156-11e7-ab52-10bef5a75610",
+      "teachers": [
+        {
+          "teacherId": "fdf946ef-83d8-11e7-ab58-10bef5a75610"
+        }
+      ],
+      "rooms": [
+        {
+          "roomId": "f514a612-3882-11ec-bb95-3cecef1f6e0d"
+        }
+      ]
+    },
+    {
+      "id": "cf24c3c0-bd28-4864-be68-5698b9ebbedc",
+      "date": "2026-12-17",
+      "period": 2,
+      "start": "10:05",
+      "end": "11:25",
+      "buildingId": "7b6c3e68-2ccf-11ec-ae94-38d547e01962",
+      "groups": [
+        {
+          "groupId": "14b96542-8dbf-11f1-9fc4-ef73f68b58da"
+        }
+      ],
+      "subjectId": "22f16f4b-9147-11e7-ab58-10bef5a75610",
+      "teachers": [
+        {
+          "teacherId": "ad1f4b77-3bf1-11ed-9f7d-9c38bb4ee605"
+        }
+      ],
+      "rooms": [
+        {
+          "roomId": "e5e160dc-3882-11ec-bb95-3cecef1f6e0d"
+        }
+      ]
+    },
+    {
+      "id": "d98edd59-701a-46cb-ae38-1d592fca5636",
+      "date": "2026-12-17",
+      "period": 2,
+      "start": "10:05",
+      "end": "11:25",
+      "buildingId": "7b6c3e68-2ccf-11ec-ae94-38d547e01962",
+      "groups": [
+        {
+          "groupId": "d1664d80-7105-11f0-9fba-e029e7085e0b"
+        }
+      ],
+      "subjectId": "f4cb51fb-46c1-11f0-9fb9-9686f75dd32b",
+      "teachers": [
+        {
+          "teacherId": "dd8d4081-87e2-11f0-9fba-e029e7085e0b"
+        }
+      ],
+      "rooms": [
+        {
+          "roomId": "deae2dc9-3882-11ec-bb95-3cecef1f6e0d"
+        }
+      ]
+    },
+    {
+      "id": "63d79a5e-b014-4c3f-a77d-b35caf811d8a",
+      "date": "2026-12-17",
+      "period": 2,
+      "start": "10:05",
+      "end": "11:25",
+      "buildingId": "7b6c3e68-2ccf-11ec-ae94-38d547e01962",
+      "groups": [
+        {
+          "groupId": "4a833e44-8dbf-11f1-9fc4-ef73f68b58da"
+        }
+      ],
+      "subjectId": "6decdad8-6156-11e7-ab52-10bef5a75610",
+      "teachers": [
+        {
+          "teacherId": "e21781f2-ba1f-11eb-adce-10bef5a75610"
+        }
+      ],
+      "rooms": [
+        {
+          "roomId": "fd05ef5e-3882-11ec-bb95-3cecef1f6e0d"
+        }
+      ]
+    },
+    {
+      "id": "16d4e700-e932-46b1-8bc3-a6c235820544",
+      "date": "2026-12-17",
+      "period": 2,
+      "start": "10:05",
+      "end": "11:25",
+      "buildingId": "7b6c3e68-2ccf-11ec-ae94-38d547e01962",
+      "groups": [
+        {
+          "groupId": "2ce37782-8dbf-11f1-9fc4-ef73f68b58da"
+        }
+      ],
+      "subjectId": "ff9817ca-60a1-11e7-ab52-10bef5a75610",
+      "teachers": [
+        {
+          "teacherId": "122c7661-f073-11ec-bba7-3cecef1f6e0c"
+        }
+      ],
+      "rooms": [
+        {
+          "roomId": "edc02579-3882-11ec-bb95-3cecef1f6e0d"
+        }
+      ]
+    },
+    {
+      "id": "732479ae-1f5c-4a8d-8421-ede6eb85b77c",
+      "date": "2026-12-17",
+      "period": 3,
+      "start": "11:40",
+      "end": "13:00",
+      "buildingId": "7b6c3e68-2ccf-11ec-ae94-38d547e01962",
+      "groups": [
+        {
+          "groupId": "11c9937d-52f2-11ef-9fad-c83e5018f936"
+        }
+      ],
+      "subjectId": "ff9817d9-60a1-11e7-ab52-10bef5a75610",
+      "teachers": [
+        {
+          "teacherId": "9a9dbf0a-2fc9-11ec-ae98-38d547e01962"
+        }
+      ],
+      "rooms": [
+        {
+          "roomId": "cdc436f4-3882-11ec-bb95-3cecef1f6e0d"
+        }
+      ]
+    },
+    {
+      "id": "65167c81-0e57-4e8d-807e-f3a00e412bab",
+      "date": "2026-12-17",
+      "period": 3,
+      "start": "11:40",
+      "end": "13:00",
+      "buildingId": "7b6c3e68-2ccf-11ec-ae94-38d547e01962",
+      "groups": [
+        {
+          "groupId": "0c7bfabd-7106-11f0-9fba-e029e7085e0b"
+        }
+      ],
+      "subjectId": "2328b02d-18d8-11ef-9fa2-e18808117126",
+      "teachers": [
+        {
+          "teacherId": "fdf946ef-83d8-11e7-ab58-10bef5a75610"
+        }
+      ],
+      "rooms": [
+        {
+          "roomId": "f514a612-3882-11ec-bb95-3cecef1f6e0d"
+        }
+      ]
+    },
+    {
+      "id": "c8ab8afc-ee78-4fac-ae05-cbc771c3b18b",
+      "date": "2026-12-17",
+      "period": 3,
+      "start": "11:40",
+      "end": "13:00",
+      "buildingId": "7b6c3e68-2ccf-11ec-ae94-38d547e01962",
+      "groups": [
+        {
+          "groupId": "14b96542-8dbf-11f1-9fc4-ef73f68b58da"
+        }
+      ],
+      "subjectId": "ff9817ca-60a1-11e7-ab52-10bef5a75610",
+      "teachers": [
+        {
+          "teacherId": "122c7661-f073-11ec-bba7-3cecef1f6e0c"
+        }
+      ],
+      "rooms": [
+        {
+          "roomId": "e5e160dc-3882-11ec-bb95-3cecef1f6e0d"
+        }
+      ]
+    },
+    {
+      "id": "b607c6b9-0682-45db-ad21-21ab88404cb2",
+      "date": "2026-12-17",
+      "period": 3,
+      "start": "11:40",
+      "end": "13:00",
+      "buildingId": "7b6c3e68-2ccf-11ec-ae94-38d547e01962",
+      "groups": [
+        {
+          "groupId": "d1664d80-7105-11f0-9fba-e029e7085e0b"
+        }
+      ],
+      "subjectId": "f4cb51fb-46c1-11f0-9fb9-9686f75dd32b",
+      "teachers": [
+        {
+          "teacherId": "dd8d4081-87e2-11f0-9fba-e029e7085e0b"
+        }
+      ],
+      "rooms": [
+        {
+          "roomId": "deae2dc9-3882-11ec-bb95-3cecef1f6e0d"
+        }
+      ]
+    },
+    {
+      "id": "0d206133-6625-463f-8f9e-0b5f9565a98f",
+      "date": "2026-12-17",
+      "period": 3,
+      "start": "11:40",
+      "end": "13:00",
+      "buildingId": "7b6c3e68-2ccf-11ec-ae94-38d547e01962",
+      "groups": [
+        {
+          "groupId": "4a833e44-8dbf-11f1-9fc4-ef73f68b58da"
+        }
+      ],
+      "subjectId": "6decdad8-6156-11e7-ab52-10bef5a75610",
+      "teachers": [
+        {
+          "teacherId": "e21781f2-ba1f-11eb-adce-10bef5a75610"
+        }
+      ],
+      "rooms": [
+        {
+          "roomId": "fd05ef5e-3882-11ec-bb95-3cecef1f6e0d"
+        }
+      ]
+    },
+    {
+      "id": "98c0c8f2-f34f-45cc-bf11-5aaca1084053",
+      "date": "2026-12-17",
+      "period": 3,
+      "start": "11:40",
+      "end": "13:00",
+      "buildingId": "7b6c3e68-2ccf-11ec-ae94-38d547e01962",
+      "groups": [
+        {
+          "groupId": "2ce37782-8dbf-11f1-9fc4-ef73f68b58da"
+        }
+      ],
+      "subjectId": "22f16f4b-9147-11e7-ab58-10bef5a75610",
+      "teachers": [
+        {
+          "teacherId": "ad1f4b77-3bf1-11ed-9f7d-9c38bb4ee605"
+        }
+      ],
+      "rooms": [
+        {
+          "roomId": "edc02579-3882-11ec-bb95-3cecef1f6e0d"
+        }
+      ]
+    },
+    {
+      "id": "38357624-ded9-4568-b042-61d6c8aa4b0a",
+      "date": "2026-12-17",
+      "period": 4,
+      "start": "13:30",
+      "end": "14:50",
+      "buildingId": "7b6c3e68-2ccf-11ec-ae94-38d547e01962",
+      "groups": [
+        {
+          "groupId": "14b96542-8dbf-11f1-9fc4-ef73f68b58da"
+        }
+      ],
+      "subjectId": "ff9817c8-60a1-11e7-ab52-10bef5a75610",
+      "teachers": [
+        {
+          "teacherId": "9a9dbf04-2fc9-11ec-ae98-38d547e01962"
+        }
+      ]
+    },
+    {
+      "id": "a7a58d91-0861-4f8c-b7f2-7fce33a15951",
+      "date": "2026-12-17",
+      "period": 4,
+      "start": "13:30",
+      "end": "14:50",
+      "buildingId": "7b6c3e68-2ccf-11ec-ae94-38d547e01962",
+      "groups": [
+        {
+          "groupId": "d1664d80-7105-11f0-9fba-e029e7085e0b"
+        }
+      ],
+      "subjectId": "7f48c661-aba2-11e9-abaa-10bef5a75610",
+      "teachers": [
+        {
+          "teacherId": "fdf946ef-83d8-11e7-ab58-10bef5a75610"
+        }
+      ],
+      "rooms": [
+        {
+          "roomId": "deae2dc9-3882-11ec-bb95-3cecef1f6e0d"
+        }
+      ]
+    },
+    {
+      "id": "c5cf8d1b-0944-414c-bd42-33798200feb3",
+      "date": "2026-12-17",
+      "period": 4,
+      "start": "13:30",
+      "end": "14:50",
+      "buildingId": "7b6c3e68-2ccf-11ec-ae94-38d547e01962",
+      "groups": [
+        {
+          "groupId": "4a833e44-8dbf-11f1-9fc4-ef73f68b58da"
+        }
+      ],
+      "subjectId": "f4cb51fb-46c1-11f0-9fb9-9686f75dd32b",
+      "teachers": [
+        {
+          "teacherId": "dd8d4081-87e2-11f0-9fba-e029e7085e0b"
+        }
+      ],
+      "rooms": [
+        {
+          "roomId": "f514a612-3882-11ec-bb95-3cecef1f6e0d"
+        }
+      ]
+    },
+    {
+      "id": "8b673879-f7e9-4a56-a383-44821deacebd",
+      "date": "2026-12-17",
+      "period": 5,
+      "start": "15:00",
+      "end": "16:20",
+      "buildingId": "7b6c3e68-2ccf-11ec-ae94-38d547e01962",
+      "groups": [
+        {
+          "groupId": "d1664d80-7105-11f0-9fba-e029e7085e0b"
+        }
+      ],
+      "subjectId": "7f48c661-aba2-11e9-abaa-10bef5a75610",
+      "teachers": [
+        {
+          "teacherId": "fdf946ef-83d8-11e7-ab58-10bef5a75610"
+        }
+      ],
+      "rooms": [
+        {
+          "roomId": "deae2dc9-3882-11ec-bb95-3cecef1f6e0d"
+        }
+      ]
+    },
+    {
+      "id": "d480f403-60dd-43ba-8c7d-54b534fc5c18",
+      "date": "2026-12-17",
+      "period": 5,
+      "start": "15:00",
+      "end": "16:20",
+      "buildingId": "7b6c3e68-2ccf-11ec-ae94-38d547e01962",
+      "groups": [
+        {
+          "groupId": "4a833e44-8dbf-11f1-9fc4-ef73f68b58da"
+        }
+      ],
+      "subjectId": "f4cb51fb-46c1-11f0-9fb9-9686f75dd32b",
+      "teachers": [
+        {
+          "teacherId": "dd8d4081-87e2-11f0-9fba-e029e7085e0b"
+        }
+      ],
+      "rooms": [
+        {
+          "roomId": "f514a612-3882-11ec-bb95-3cecef1f6e0d"
+        }
+      ]
+    },
+    {
+      "id": "a1441892-8fbc-43cf-9ec8-cd1b7c1f104d",
+      "date": "2026-12-18",
+      "period": 1,
+      "start": "08:30",
+      "end": "09:50",
+      "buildingId": "7b6c3e68-2ccf-11ec-ae94-38d547e01962",
+      "groups": [
+        {
+          "groupId": "11c9937d-52f2-11ef-9fad-c83e5018f936"
+        }
+      ],
+      "subjectId": "6decdad3-6156-11e7-ab52-10bef5a75610",
+      "teachers": [
+        {
+          "teacherId": "fdf946ef-83d8-11e7-ab58-10bef5a75610"
+        }
+      ],
+      "rooms": [
+        {
+          "roomId": "f514a612-3882-11ec-bb95-3cecef1f6e0d"
+        }
+      ]
+    },
+    {
+      "id": "79d2147d-a117-4373-9545-e9f632597477",
+      "date": "2026-12-18",
+      "period": 1,
+      "start": "08:30",
+      "end": "09:50",
+      "buildingId": "7b6c3e68-2ccf-11ec-ae94-38d547e01962",
+      "groups": [
+        {
+          "groupId": "0c7bfabd-7106-11f0-9fba-e029e7085e0b"
+        }
+      ],
+      "subjectId": "6decdadc-6156-11e7-ab52-10bef5a75610",
+      "teachers": [
+        {
+          "teacherId": "fdf946ed-83d8-11e7-ab58-10bef5a75610"
+        }
+      ],
+      "rooms": [
+        {
+          "roomId": "e5e160dc-3882-11ec-bb95-3cecef1f6e0d"
+        }
+      ]
+    },
+    {
+      "id": "e5be5e27-35f7-4212-a7b5-0c5ee86cc966",
+      "date": "2026-12-18",
+      "period": 1,
+      "start": "08:30",
+      "end": "09:50",
+      "buildingId": "7b6c3e68-2ccf-11ec-ae94-38d547e01962",
+      "groups": [
+        {
+          "groupId": "2ce37782-8dbf-11f1-9fc4-ef73f68b58da"
+        }
+      ],
+      "subjectId": "bdaf43d6-57dd-11e7-ab50-10bef5a75610",
+      "teachers": [
+        {
+          "teacherId": "fb0b9eff-ee49-11e9-abb9-10bef5a75610"
+        }
+      ],
+      "rooms": [
+        {
+          "roomId": "deae2dc9-3882-11ec-bb95-3cecef1f6e0d"
+        }
+      ]
+    },
+    {
+      "id": "709643b1-ed11-4e81-950b-b2ee432ba89f",
+      "date": "2026-12-18",
+      "period": 2,
+      "start": "10:05",
+      "end": "11:25",
+      "buildingId": "7b6c3e68-2ccf-11ec-ae94-38d547e01962",
+      "groups": [
+        {
+          "groupId": "11c9937d-52f2-11ef-9fad-c83e5018f936"
+        }
+      ],
+      "subjectId": "6decdad6-6156-11e7-ab52-10bef5a75610",
+      "teachers": [
+        {
+          "teacherId": "5f7d6911-2b1b-11e7-ab4f-10bef5a75610"
+        }
+      ],
+      "rooms": [
+        {
+          "roomId": "f514a612-3882-11ec-bb95-3cecef1f6e0d"
+        }
+      ]
+    },
+    {
+      "id": "fb6f2557-369c-4265-85af-2a142279ea35",
+      "date": "2026-12-18",
+      "period": 2,
+      "start": "10:05",
+      "end": "11:25",
+      "buildingId": "7b6c3e68-2ccf-11ec-ae94-38d547e01962",
+      "groups": [
+        {
+          "groupId": "0c7bfabd-7106-11f0-9fba-e029e7085e0b"
+        }
+      ],
+      "subjectId": "6decdadc-6156-11e7-ab52-10bef5a75610",
+      "teachers": [
+        {
+          "teacherId": "fdf946ed-83d8-11e7-ab58-10bef5a75610"
+        }
+      ],
+      "rooms": [
+        {
+          "roomId": "e5e160dc-3882-11ec-bb95-3cecef1f6e0d"
+        }
+      ]
+    },
+    {
+      "id": "dc1c912f-4034-4f52-a897-4804edfd8981",
+      "date": "2026-12-18",
+      "period": 2,
+      "start": "10:05",
+      "end": "11:25",
+      "buildingId": "7b6c3e68-2ccf-11ec-ae94-38d547e01962",
+      "groups": [
+        {
+          "groupId": "4a833e44-8dbf-11f1-9fc4-ef73f68b58da"
+        }
+      ],
+      "subjectId": "ff9817ce-60a1-11e7-ab52-10bef5a75610",
+      "teachers": [
+        {
+          "teacherId": "fdf946ef-83d8-11e7-ab58-10bef5a75610"
+        }
+      ],
+      "rooms": [
+        {
+          "roomId": "edc02579-3882-11ec-bb95-3cecef1f6e0d"
+        }
+      ]
+    },
+    {
+      "id": "7ce994b1-91fe-484f-a308-6fdcd6394957",
+      "date": "2026-12-18",
+      "period": 2,
+      "start": "10:05",
+      "end": "11:25",
+      "buildingId": "7b6c3e68-2ccf-11ec-ae94-38d547e01962",
+      "groups": [
+        {
+          "groupId": "2ce37782-8dbf-11f1-9fc4-ef73f68b58da"
+        }
+      ],
+      "subjectId": "bdaf43d6-57dd-11e7-ab50-10bef5a75610",
+      "teachers": [
+        {
+          "teacherId": "fb0b9eff-ee49-11e9-abb9-10bef5a75610"
+        }
+      ],
+      "rooms": [
+        {
+          "roomId": "deae2dc9-3882-11ec-bb95-3cecef1f6e0d"
+        }
+      ]
+    },
+    {
+      "id": "bf9be0b1-7528-4031-9699-dbd596f141ec",
+      "date": "2026-12-18",
+      "period": 3,
+      "start": "11:40",
+      "end": "13:00",
+      "buildingId": "7b6c3e68-2ccf-11ec-ae94-38d547e01962",
+      "groups": [
+        {
+          "groupId": "0c7bfabd-7106-11f0-9fba-e029e7085e0b"
+        }
+      ],
+      "subjectId": "6decdadc-6156-11e7-ab52-10bef5a75610",
+      "teachers": [
+        {
+          "teacherId": "fdf946ed-83d8-11e7-ab58-10bef5a75610"
+        }
+      ],
+      "rooms": [
+        {
+          "roomId": "e5e160dc-3882-11ec-bb95-3cecef1f6e0d"
+        }
+      ]
+    },
+    {
+      "id": "afc35485-dc76-4417-8650-b9204b9dafee",
+      "date": "2026-12-18",
+      "period": 3,
+      "start": "11:40",
+      "end": "13:00",
+      "buildingId": "7b6c3e68-2ccf-11ec-ae94-38d547e01962",
+      "groups": [
+        {
+          "groupId": "14b96542-8dbf-11f1-9fc4-ef73f68b58da"
+        }
+      ],
+      "subjectId": "bdaf43d6-57dd-11e7-ab50-10bef5a75610",
+      "teachers": [
+        {
+          "teacherId": "fb0b9eff-ee49-11e9-abb9-10bef5a75610"
+        }
+      ],
+      "rooms": [
+        {
+          "roomId": "edc02579-3882-11ec-bb95-3cecef1f6e0d"
+        }
+      ]
+    },
+    {
+      "id": "2b5d0174-0d11-406e-a8f8-d09cfedc2fd3",
+      "date": "2026-12-18",
+      "period": 3,
+      "start": "11:40",
+      "end": "13:00",
+      "buildingId": "7b6c3e68-2ccf-11ec-ae94-38d547e01962",
+      "groups": [
+        {
+          "groupId": "4a833e44-8dbf-11f1-9fc4-ef73f68b58da"
+        }
+      ],
+      "subjectId": "ff9817d5-60a1-11e7-ab52-10bef5a75610",
+      "teachers": [
+        {
+          "teacherId": "fdf946ef-83d8-11e7-ab58-10bef5a75610"
+        }
+      ],
+      "rooms": [
+        {
+          "roomId": "edc02579-3882-11ec-bb95-3cecef1f6e0d"
+        }
+      ]
+    },
+    {
+      "id": "be364938-2cb1-4b2f-ae2a-fbb479017d77",
+      "date": "2026-12-18",
+      "period": 4,
+      "start": "13:30",
+      "end": "14:50",
+      "buildingId": "7b6c3e68-2ccf-11ec-ae94-38d547e01962",
+      "groups": [
+        {
+          "groupId": "14b96542-8dbf-11f1-9fc4-ef73f68b58da"
+        }
+      ],
+      "subjectId": "22f16f50-9147-11e7-ab58-10bef5a75610",
+      "teachers": [
+        {
+          "teacherId": "3e15cb6e-5dcd-11ee-9f9b-d3981511749e"
+        }
+      ],
+      "rooms": [
+        {
+          "roomId": "edc02579-3882-11ec-bb95-3cecef1f6e0d"
+        }
+      ]
+    },
+    {
+      "id": "ae20d1b9-87c4-4014-85f7-d8b354d6e808",
+      "date": "2026-12-18",
+      "period": 4,
+      "start": "13:30",
+      "end": "14:50",
+      "buildingId": "7b6c3e68-2ccf-11ec-ae94-38d547e01962",
+      "groups": [
+        {
+          "groupId": "d1664d80-7105-11f0-9fba-e029e7085e0b"
+        }
+      ],
+      "subjectId": "ff9817ee-60a1-11e7-ab52-10bef5a75610",
+      "teachers": [
+        {
+          "teacherId": "fdf946ef-83d8-11e7-ab58-10bef5a75610"
+        }
+      ],
+      "rooms": [
+        {
+          "roomId": "deae2dc9-3882-11ec-bb95-3cecef1f6e0d"
+        }
+      ]
+    },
+    {
+      "id": "5f8cdba0-cd4c-4e3a-ac46-2fe0a46ac984",
+      "date": "2026-12-18",
+      "period": 5,
+      "start": "15:00",
+      "end": "16:20",
+      "buildingId": "7b6c3e68-2ccf-11ec-ae94-38d547e01962",
+      "groups": [
+        {
+          "groupId": "d1664d80-7105-11f0-9fba-e029e7085e0b"
+        }
+      ],
+      "subjectId": "ff9817ee-60a1-11e7-ab52-10bef5a75610",
+      "teachers": [
+        {
+          "teacherId": "fdf946ef-83d8-11e7-ab58-10bef5a75610"
+        }
+      ],
+      "rooms": [
+        {
+          "roomId": "deae2dc9-3882-11ec-bb95-3cecef1f6e0d"
+        }
+      ]
+    },
+    {
+      "id": "74269256-31b4-4a21-a818-27897c4e20db",
+      "date": "2026-12-19",
+      "period": 1,
+      "start": "08:30",
+      "end": "09:50",
+      "buildingId": "7b6c3e68-2ccf-11ec-ae94-38d547e01962",
+      "groups": [
+        {
+          "groupId": "0c7bfabd-7106-11f0-9fba-e029e7085e0b"
+        }
+      ],
+      "subjectId": "6decdadc-6156-11e7-ab52-10bef5a75610",
+      "teachers": [
+        {
+          "teacherId": "fdf946ed-83d8-11e7-ab58-10bef5a75610"
+        }
+      ],
+      "rooms": [
+        {
+          "roomId": "e5e160dc-3882-11ec-bb95-3cecef1f6e0d"
+        }
+      ]
+    },
+    {
+      "id": "8956ac44-9253-419d-a8b0-feaf48c01b98",
+      "date": "2026-12-19",
+      "period": 1,
+      "start": "08:30",
+      "end": "09:50",
+      "buildingId": "7b6c3e68-2ccf-11ec-ae94-38d547e01962",
+      "groups": [
+        {
+          "groupId": "2ce37782-8dbf-11f1-9fc4-ef73f68b58da"
+        }
+      ],
+      "subjectId": "22f16f50-9147-11e7-ab58-10bef5a75610",
+      "teachers": [
+        {
+          "teacherId": "3e15cb6e-5dcd-11ee-9f9b-d3981511749e"
+        }
+      ],
+      "rooms": [
+        {
+          "roomId": "edc02579-3882-11ec-bb95-3cecef1f6e0d"
+        }
+      ]
+    },
+    {
+      "id": "e6a8cd7f-d5f7-4943-8454-4e5611f7d356",
+      "date": "2026-12-19",
+      "period": 2,
+      "start": "10:05",
+      "end": "11:25",
+      "buildingId": "7b6c3e68-2ccf-11ec-ae94-38d547e01962",
+      "groups": [
+        {
+          "groupId": "11c9937d-52f2-11ef-9fad-c83e5018f936"
+        }
+      ],
+      "subjectId": "6decdae1-6156-11e7-ab52-10bef5a75610",
+      "teachers": [
+        {
+          "teacherId": "110ee5c9-adc0-11f1-9fc6-8ba5f098a625"
+        }
+      ],
+      "rooms": [
+        {
+          "roomId": "deae2dc9-3882-11ec-bb95-3cecef1f6e0d"
+        }
+      ]
+    },
+    {
+      "id": "a97876cc-04ce-4a0c-b790-44b7da2ca36e",
+      "date": "2026-12-19",
+      "period": 2,
+      "start": "10:05",
+      "end": "11:25",
+      "buildingId": "7b6c3e68-2ccf-11ec-ae94-38d547e01962",
+      "groups": [
+        {
+          "groupId": "0c7bfabd-7106-11f0-9fba-e029e7085e0b"
+        }
+      ],
+      "subjectId": "6decdadc-6156-11e7-ab52-10bef5a75610",
+      "teachers": [
+        {
+          "teacherId": "fdf946ed-83d8-11e7-ab58-10bef5a75610"
+        }
+      ],
+      "rooms": [
+        {
+          "roomId": "e5e160dc-3882-11ec-bb95-3cecef1f6e0d"
+        }
+      ]
+    },
+    {
+      "id": "a03ec6d7-d7d7-47ef-83c2-101ede1c046e",
+      "date": "2026-12-19",
+      "period": 2,
+      "start": "10:05",
+      "end": "11:25",
+      "buildingId": "7b6c3e68-2ccf-11ec-ae94-38d547e01962",
+      "groups": [
+        {
+          "groupId": "14b96542-8dbf-11f1-9fc4-ef73f68b58da"
+        }
+      ],
+      "subjectId": "f474ed27-1542-11e8-ab6a-10bef5a75610",
+      "teachers": [
+        {
+          "teacherId": "5a6707ed-8fa2-11f0-9fba-e029e7085e0b"
+        }
+      ],
+      "rooms": [
+        {
+          "roomId": "f514a612-3882-11ec-bb95-3cecef1f6e0d"
+        }
+      ]
+    },
+    {
+      "id": "ca5c79c7-1e14-412b-bf04-99951096b39f",
+      "date": "2026-12-19",
+      "period": 2,
+      "start": "10:05",
+      "end": "11:25",
+      "buildingId": "7b6c3e68-2ccf-11ec-ae94-38d547e01962",
+      "groups": [
+        {
+          "groupId": "2ce37782-8dbf-11f1-9fc4-ef73f68b58da"
+        }
+      ],
+      "subjectId": "22f16f50-9147-11e7-ab58-10bef5a75610",
+      "teachers": [
+        {
+          "teacherId": "3e15cb6e-5dcd-11ee-9f9b-d3981511749e"
+        }
+      ],
+      "rooms": [
+        {
+          "roomId": "edc02579-3882-11ec-bb95-3cecef1f6e0d"
+        }
+      ]
+    },
+    {
+      "id": "91aed0d4-b155-4b98-8ed7-fb19804ba397",
+      "date": "2026-12-19",
+      "period": 3,
+      "start": "11:40",
+      "end": "13:00",
+      "buildingId": "7b6c3e68-2ccf-11ec-ae94-38d547e01962",
+      "groups": [
+        {
+          "groupId": "11c9937d-52f2-11ef-9fad-c83e5018f936"
+        }
+      ],
+      "subjectId": "6decdae1-6156-11e7-ab52-10bef5a75610",
+      "teachers": [
+        {
+          "teacherId": "110ee5c9-adc0-11f1-9fc6-8ba5f098a625"
+        }
+      ],
+      "rooms": [
+        {
+          "roomId": "deae2dc9-3882-11ec-bb95-3cecef1f6e0d"
+        }
+      ]
+    },
+    {
+      "id": "06d93833-8e27-494f-8b0f-2199bc7c0f10",
+      "date": "2026-12-19",
+      "period": 3,
+      "start": "11:40",
+      "end": "13:00",
+      "buildingId": "7b6c3e68-2ccf-11ec-ae94-38d547e01962",
+      "groups": [
+        {
+          "groupId": "14b96542-8dbf-11f1-9fc4-ef73f68b58da"
+        }
+      ],
+      "subjectId": "f474ed27-1542-11e8-ab6a-10bef5a75610",
+      "teachers": [
+        {
+          "teacherId": "5a6707ed-8fa2-11f0-9fba-e029e7085e0b"
+        }
+      ],
+      "rooms": [
+        {
+          "roomId": "f514a612-3882-11ec-bb95-3cecef1f6e0d"
+        }
+      ]
+    },
+    {
+      "id": "c0e11914-f1b2-4571-a278-b8b8cb204aa4",
+      "date": "2026-12-19",
+      "period": 3,
+      "start": "11:40",
+      "end": "13:00",
+      "buildingId": "7b6c3e68-2ccf-11ec-ae94-38d547e01962",
+      "groups": [
+        {
+          "groupId": "2ce37782-8dbf-11f1-9fc4-ef73f68b58da"
+        }
+      ],
+      "subjectId": "22f16f50-9147-11e7-ab58-10bef5a75610",
+      "teachers": [
+        {
+          "teacherId": "3e15cb6e-5dcd-11ee-9f9b-d3981511749e"
+        }
+      ],
+      "rooms": [
+        {
+          "roomId": "edc02579-3882-11ec-bb95-3cecef1f6e0d"
+        }
+      ]
+    },
+    {
+      "id": "2e664de1-c684-4a44-b255-24c9788ead8b",
+      "date": "2026-12-19",
+      "period": 4,
+      "start": "13:30",
+      "end": "14:50",
+      "buildingId": "7b6c3e68-2ccf-11ec-ae94-38d547e01962",
+      "groups": [
+        {
+          "groupId": "11c9937d-52f2-11ef-9fad-c83e5018f936"
+        }
+      ],
+      "subjectId": "6decdae1-6156-11e7-ab52-10bef5a75610",
+      "teachers": [
+        {
+          "teacherId": "110ee5c9-adc0-11f1-9fc6-8ba5f098a625"
+        }
+      ],
+      "rooms": [
+        {
+          "roomId": "deae2dc9-3882-11ec-bb95-3cecef1f6e0d"
+        }
+      ]
+    },
+    {
+      "id": "0e3ebd53-7709-4ec3-81a8-c1faf2fb677e",
+      "date": "2026-12-19",
+      "period": 4,
+      "start": "13:30",
+      "end": "14:50",
+      "buildingId": "7b6c3e68-2ccf-11ec-ae94-38d547e01962",
+      "groups": [
+        {
+          "groupId": "14b96542-8dbf-11f1-9fc4-ef73f68b58da"
+        }
+      ],
+      "subjectId": "22f16f50-9147-11e7-ab58-10bef5a75610",
+      "teachers": [
+        {
+          "teacherId": "3e15cb6e-5dcd-11ee-9f9b-d3981511749e"
+        }
+      ],
+      "rooms": [
+        {
+          "roomId": "e5e160dc-3882-11ec-bb95-3cecef1f6e0d"
+        }
+      ]
+    },
+    {
+      "id": "b81b39ed-55ee-4ce9-9ca8-f0e09f0b54ed",
+      "date": "2026-12-19",
+      "period": 4,
+      "start": "13:30",
+      "end": "14:50",
+      "buildingId": "7b6c3e68-2ccf-11ec-ae94-38d547e01962",
+      "groups": [
+        {
+          "groupId": "2ce37782-8dbf-11f1-9fc4-ef73f68b58da"
+        }
+      ],
+      "subjectId": "f474ed27-1542-11e8-ab6a-10bef5a75610",
+      "teachers": [
+        {
+          "teacherId": "5a6707ed-8fa2-11f0-9fba-e029e7085e0b"
+        }
+      ],
+      "rooms": [
+        {
+          "roomId": "edc02579-3882-11ec-bb95-3cecef1f6e0d"
+        }
+      ]
+    },
+    {
+      "id": "00bedc72-d07c-42a8-86ae-05a0bbb91add",
+      "date": "2026-12-19",
+      "period": 5,
+      "start": "15:00",
+      "end": "16:20",
+      "buildingId": "7b6c3e68-2ccf-11ec-ae94-38d547e01962",
+      "groups": [
+        {
+          "groupId": "14b96542-8dbf-11f1-9fc4-ef73f68b58da"
+        }
+      ],
+      "subjectId": "22f16f50-9147-11e7-ab58-10bef5a75610",
+      "teachers": [
+        {
+          "teacherId": "3e15cb6e-5dcd-11ee-9f9b-d3981511749e"
+        }
+      ],
+      "rooms": [
+        {
+          "roomId": "e5e160dc-3882-11ec-bb95-3cecef1f6e0d"
+        }
+      ]
+    }
+  ]
+}
