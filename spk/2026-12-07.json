@@ -24,7 +24,7 @@
       "name": "API расписания СПК",
       "url": "https://surpk.ru/api/schedule"
     },
-    "retrievedAt": "2026-12-08T13:04:24+05:00"
+    "retrievedAt": "2026-12-08T13:14:24+05:00"
   },
   "buildings": [
     {
@@ -12564,6 +12564,28 @@
     {
       "date": "2026-12-07",
       "period": 5,
+      "buildingId": "0ae1878c-1532-11e1-a851-0024bed8d4e7",
+      "groups": [
+        {
+          "groupId": "ef7a0fea-36f7-11f1-b9ef-f9763b56004d"
+        }
+      ],
+      "subjectId": "df58a774-d4c5-11e7-b9d7-00155d009401",
+      "lessonTypeId": "0c0f840a-69ee-11eb-a2ce-ac1f6bba5385",
+      "teachers": [
+        {
+          "teacherId": "4d0d615b-70bf-11e6-8db1-00155d009401"
+        }
+      ],
+      "rooms": [
+        {
+          "roomId": "85f3df89-8296-11ec-a2eb-ac1f6bba5385"
+        }
+      ]
+    },
+    {
+      "date": "2026-12-07",
+      "period": 5,
       "buildingId": "0ae1878d-1532-11e1-a851-0024bed8d4e7",
       "groups": [
         {
@@ -14163,28 +14185,6 @@
       "rooms": [
         {
           "roomId": "e8f9dbf8-3c92-11ed-a312-c1da93431dfc"
-        }
-      ]
-    },
-    {
-      "date": "2026-12-07",
-      "period": 7,
-      "buildingId": "0ae1878c-1532-11e1-a851-0024bed8d4e7",
-      "groups": [
-        {
-          "groupId": "ef7a0fea-36f7-11f1-b9ef-f9763b56004d"
-        }
-      ],
-      "subjectId": "2399dde2-5e2f-11e2-a812-000e0ca43ba5",
-      "lessonTypeId": "0c0f840a-69ee-11eb-a2ce-ac1f6bba5385",
-      "teachers": [
-        {
-          "teacherId": "8e9ca3f4-1b1f-11e1-80be-00167641f657"
-        }
-      ],
-      "rooms": [
-        {
-          "roomId": "85f3df89-8296-11ec-a2eb-ac1f6bba5385"
         }
       ]
     },
@@ -57400,28 +57400,6 @@
       "rooms": [
         {
           "roomId": "dd8d7dca-1bd4-11e1-98dd-001d608894f0"
-        }
-      ]
-    },
-    {
-      "date": "2026-12-11",
-      "period": 5,
-      "buildingId": "0ae1878c-1532-11e1-a851-0024bed8d4e7",
-      "groups": [
-        {
-          "groupId": "ef7a0fea-36f7-11f1-b9ef-f9763b56004d"
-        }
-      ],
-      "subjectId": "df58a774-d4c5-11e7-b9d7-00155d009401",
-      "lessonTypeId": "c07b4180-3cb4-11e9-8909-00155d009401",
-      "teachers": [
-        {
-          "teacherId": "4d0d615b-70bf-11e6-8db1-00155d009401"
-        }
-      ],
-      "rooms": [
-        {
-          "roomId": "3a6aeccb-1bef-11e1-801c-001d608894f0"
         }
       ]
     },
