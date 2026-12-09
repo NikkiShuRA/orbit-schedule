@@ -24,7 +24,7 @@
       "name": "API расписания СПК",
       "url": "https://surpk.ru/api/schedule"
     },
-    "retrievedAt": "2026-12-08T14:54:27+05:00"
+    "retrievedAt": "2026-12-09T12:04:50+05:00"
   },
   "buildings": [
     {
@@ -35126,16 +35126,16 @@
           "groupId": "1207646f-33f2-11f1-b9ef-f9763b56004d"
         }
       ],
-      "subjectId": "f99c907c-1533-11e1-a851-0024bed8d4e7",
+      "subjectId": "3dbcddb4-2d3d-11ef-b9b4-9286ea3a15e0",
       "lessonTypeId": "c07b4180-3cb4-11e9-8909-00155d009401",
       "teachers": [
         {
-          "teacherId": "966af7b3-478c-11e4-8de2-00155d009401"
+          "teacherId": "d912ae9d-1b1d-11e1-b018-0021856c2fb8"
         }
       ],
       "rooms": [
         {
-          "roomId": "a83d9631-9870-11e7-a8ac-00155d009401"
+          "roomId": "dd8d7dd4-1bd4-11e1-98dd-001d608894f0"
         }
       ]
     },
@@ -36868,11 +36868,11 @@
           "groupId": "1207646f-33f2-11f1-b9ef-f9763b56004d"
         }
       ],
-      "subjectId": "3dbcddb4-2d3d-11ef-b9b4-9286ea3a15e0",
+      "subjectId": "f99c907c-1533-11e1-a851-0024bed8d4e7",
       "lessonTypeId": "c07b4180-3cb4-11e9-8909-00155d009401",
       "teachers": [
         {
-          "teacherId": "d912ae9d-1b1d-11e1-b018-0021856c2fb8"
+          "teacherId": "966af7b3-478c-11e4-8de2-00155d009401"
         }
       ],
       "rooms": [
