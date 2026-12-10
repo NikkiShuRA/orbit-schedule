@@ -24,7 +24,7 @@
       "name": "API расписания СПК",
       "url": "https://surpk.ru/api/schedule"
     },
-    "retrievedAt": "2026-12-10T09:54:16+05:00"
+    "retrievedAt": "2026-12-10T10:04:16+05:00"
   },
   "buildings": [
     {
@@ -446,6 +446,11 @@
       "id": "0c2661b7-5d8c-11ec-a2e3-ac1f6bba5385",
       "name": "Дистанционное занятие",
       "code": "Дистант"
+    },
+    {
+      "id": "89fc8adc-e8ff-11ef-b9ce-eb7659da2f72",
+      "name": "Дистанционное обучение",
+      "code": "ДистСП3"
     },
     {
       "id": "1fe60984-039d-11eb-a2c1-ac1f6bba5384",
@@ -14234,6 +14239,28 @@
       "rooms": [
         {
           "roomId": "e8f9dbf8-3c92-11ed-a312-c1da93431dfc"
+        }
+      ]
+    },
+    {
+      "date": "2026-12-07",
+      "period": 7,
+      "buildingId": "0ae1878c-1532-11e1-a851-0024bed8d4e7",
+      "groups": [
+        {
+          "groupId": "ef7a0fea-36f7-11f1-b9ef-f9763b56004d"
+        }
+      ],
+      "subjectId": "2399dde2-5e2f-11e2-a812-000e0ca43ba5",
+      "lessonTypeId": "0c0f840a-69ee-11eb-a2ce-ac1f6bba5385",
+      "teachers": [
+        {
+          "teacherId": "8e9ca3f4-1b1f-11e1-80be-00167641f657"
+        }
+      ],
+      "rooms": [
+        {
+          "roomId": "85f3df89-8296-11ec-a2eb-ac1f6bba5385"
         }
       ]
     },
@@ -60413,7 +60440,7 @@
       ],
       "rooms": [
         {
-          "roomId": "3a6aecd8-1bef-11e1-801c-001d608894f0"
+          "roomId": "89fc8adc-e8ff-11ef-b9ce-eb7659da2f72"
         }
       ]
     },
@@ -60480,7 +60507,7 @@
       ],
       "rooms": [
         {
-          "roomId": "5edbf38f-32e3-11e3-b1e9-00155d009402"
+          "roomId": "89fc8adc-e8ff-11ef-b9ce-eb7659da2f72"
         }
       ]
     },
@@ -60614,7 +60641,7 @@
       ],
       "rooms": [
         {
-          "roomId": "3a6aeccd-1bef-11e1-801c-001d608894f0"
+          "roomId": "89fc8adc-e8ff-11ef-b9ce-eb7659da2f72"
         }
       ]
     },
@@ -60636,7 +60663,7 @@
       ],
       "rooms": [
         {
-          "roomId": "3a6aecc3-1bef-11e1-801c-001d608894f0"
+          "roomId": "89fc8adc-e8ff-11ef-b9ce-eb7659da2f72"
         }
       ]
     },
@@ -60749,7 +60776,7 @@
       ],
       "rooms": [
         {
-          "roomId": "3a6aecc7-1bef-11e1-801c-001d608894f0"
+          "roomId": "89fc8adc-e8ff-11ef-b9ce-eb7659da2f72"
         }
       ]
     },
@@ -61101,7 +61128,7 @@
       ],
       "rooms": [
         {
-          "roomId": "3a6aecd3-1bef-11e1-801c-001d608894f0"
+          "roomId": "89fc8adc-e8ff-11ef-b9ce-eb7659da2f72"
         }
       ]
     },
@@ -61168,7 +61195,7 @@
       ],
       "rooms": [
         {
-          "roomId": "5edbf38f-32e3-11e3-b1e9-00155d009402"
+          "roomId": "89fc8adc-e8ff-11ef-b9ce-eb7659da2f72"
         }
       ]
     },
@@ -61302,7 +61329,7 @@
       ],
       "rooms": [
         {
-          "roomId": "3a6aecc0-1bef-11e1-801c-001d608894f0"
+          "roomId": "89fc8adc-e8ff-11ef-b9ce-eb7659da2f72"
         }
       ]
     },
@@ -61324,7 +61351,7 @@
       ],
       "rooms": [
         {
-          "roomId": "3a6aecd8-1bef-11e1-801c-001d608894f0"
+          "roomId": "89fc8adc-e8ff-11ef-b9ce-eb7659da2f72"
         }
       ]
     },
@@ -61437,7 +61464,7 @@
       ],
       "rooms": [
         {
-          "roomId": "3a6aecc7-1bef-11e1-801c-001d608894f0"
+          "roomId": "89fc8adc-e8ff-11ef-b9ce-eb7659da2f72"
         }
       ]
     },
@@ -61811,7 +61838,7 @@
       ],
       "rooms": [
         {
-          "roomId": "3a6aecc7-1bef-11e1-801c-001d608894f0"
+          "roomId": "89fc8adc-e8ff-11ef-b9ce-eb7659da2f72"
         }
       ]
     },
@@ -61989,7 +62016,7 @@
       ],
       "rooms": [
         {
-          "roomId": "3a6aecd8-1bef-11e1-801c-001d608894f0"
+          "roomId": "89fc8adc-e8ff-11ef-b9ce-eb7659da2f72"
         }
       ]
     },
@@ -62011,7 +62038,7 @@
       ],
       "rooms": [
         {
-          "roomId": "85f3df89-8296-11ec-a2eb-ac1f6bba5385"
+          "roomId": "89fc8adc-e8ff-11ef-b9ce-eb7659da2f72"
         }
       ]
     },
@@ -62144,7 +62171,7 @@
       ],
       "rooms": [
         {
-          "roomId": "3a6aecc8-1bef-11e1-801c-001d608894f0"
+          "roomId": "89fc8adc-e8ff-11ef-b9ce-eb7659da2f72"
         }
       ]
     },
@@ -62324,7 +62351,7 @@
       ],
       "rooms": [
         {
-          "roomId": "3a6aecc7-1bef-11e1-801c-001d608894f0"
+          "roomId": "89fc8adc-e8ff-11ef-b9ce-eb7659da2f72"
         }
       ]
     },
@@ -62505,7 +62532,7 @@
       ],
       "rooms": [
         {
-          "roomId": "3a6aecc7-1bef-11e1-801c-001d608894f0"
+          "roomId": "89fc8adc-e8ff-11ef-b9ce-eb7659da2f72"
         }
       ]
     },
